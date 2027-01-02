@@ -1,0 +1,2 @@
+k, total, marginal, joint, covariance
+4 262144 67/256 1123/16384 3/65536

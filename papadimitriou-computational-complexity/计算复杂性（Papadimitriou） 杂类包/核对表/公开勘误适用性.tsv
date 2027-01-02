@@ -1,0 +1,108 @@
+﻿来源	所涉原页	核对对象	1995年8月修订重印本的核对结果	公开资料地址
+杜克大学课程网站所存 1994 年版勘误表	29、35	k 条带的下标	已按 k 排印。另见同类问题 E048。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	75	命题 4.1 第 (8)、(9) 式	末下标均已作 2。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	78	第 21 行多余连词	已删。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	90	函数的类型	不采纳倒转箭头。输入为 k 元组，值为论域的单个元素，印本的方向正确。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	92	复整数的表示及其后继、平行链	三处都已改成带两个整数参数的表述。零虚部的重叠仍须处理，见 E092。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	97	例中代换项	末行已作 t。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	103	群公理 GR4	已用同一变量 x。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	105	正当概括的证明	此处已是全称量化式。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	110	一致性证明的两处记号	前提集有撇，否定作用于全称式，已改。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	119	完备性定理的两个形式、代换的星号	方向与星号均已改。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	131	格局的一步转移	已按前件在左的方向排印。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	156	Blum 测度的第二个符号	已加撇。另有量化问题见 E156b。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	174	后继关系的习题号	已作 8.4.11。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	175	计算表的接受条件	已用否定拒绝的形式。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	176	模型中图的记号	已用正确的模型上标。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	179	参考文献年份	已作 1982。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	214	子图的限制	已注明诱导子图。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	244	判定对象	已明确是矩阵的行列式。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	248	561 的取样总体	正文已指定可逆剩余类。表格另按上一页的取样规则核算，见 E248a。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	258	分布名	已用二项分布。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	260	期望输入长度的分子	表列 n/2，不采纳。印本实为 2n。每试一对原位花两位，以概率 1−c 得一位，故期望耗用 2n/(1−c)。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	321、322	四处问题名	重印本均已用 MAX3SAT。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	326	13.4.9 的分问	初印第一问已删，现有两问即重编号后的 (a) 和 (b)。不再删问。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	328	倒数第二行冠词	已修正。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	363	重复的一句	已删。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	381	所指的门	已改为输入门。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	436、521	Nilsson 的拼写	两处均已改。其合著者等问题另见 E436b。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	475	交互式协议一处时态与转折	已改。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	498	双指数类的关系	文字已改成不相等，随后两组等号仍未同步，见 E498。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+杜克大学课程网站所存 1994 年版勘误表	500	书目 Ibarra	已补入，排在 Book 的两项之前。	https://courses.cs.duke.edu/spring07/cps240/books/P/PapadimitriouErrata.pdf
+Niemelä 课程补表（非官方）	9	最大流最小割习题号	E009	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	29	带下标	已修，亦见杜克表。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	30	第 13 行多余冠词、第 15 行拼字	两处旧误均不在本次印本中。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	30	暂存字母表	E030b。另按首次模拟的情形补充了读写头标记。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	33	状态数中的指数	已用 k。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	34	输入的首个格局	E034	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	35	重复冠词及带数下标	两处均已改。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	48	空间的求和上界	E048。还需使求和变量与串下标一致。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	61	开头的习题号	已作 3.4.1。它与命题 3.2 的区别见 E061b。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	61	重复系动词及命题号	E061a、E061	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	62	语言一词的拼写	E062a	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	74	析取语义	保留兼容两者同时成立的通常数学解释，在中文中明确为至少其一成立。英文 either 不单独定为误植。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	75	命题 4.1 最后两个变量下标	均已改，见杜克表。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	77	例 4.2 最后一个子句	印本的文字与联结词次序正确。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	80	图 4.2(a) 的公式	E080。另按真值复算。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	82	奇偶性电路图号	本次印本已是图 4.2。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	144	引理 7.1 模拟机的串数	保留至多四条。若需要多于四条，才须按下句增加模拟机的串数。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	144	线性加速的定理号	E144b	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	147	空间类括号	E147	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	148	格局数估计	E148	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	151	不定冠词	E151	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	153	函数自变量及证明首句	函数记号写全，分词短语按修饰语言理解。前者是惯用简写，后者不另判错。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	153	所引定理和顶点总数	E153	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	159	可满足性的出处	E159	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（1999 存档，非官方）	163	例 8.2 递推式	E163a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	168	拼字	E168c	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	171	选择串的长度	E171b	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	183	重复词	E183	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	184	变量出现次数的命题号	E184	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（非官方）	185	对补封闭的出处及重复的 to	E185	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（1999 存档，非官方）	186	假定一词拼字	E186a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	202	背包容量	E202	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	203	全一向量的位数	E203a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（非官方）	203	背包表的起始值	E203b	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（1999 存档，非官方）	220	前引归结习题号	E220	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	221	网络插图号	补表建议 1.4。按原文所指给定网络，采用图 1.3，见 E221b。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	222	割的容量	E222a。还要说明不超过该上界。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	228	第二次二分的两个预算	E228	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	246	游走练习的交叉引用	E246a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	252	Euclid 的取余	E252a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	257、258	偏硬币两面的概率	E257b	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	264	多余限定词	E264c	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	280	一次一密的复原记号	这里两把钥匙相同，印本也已把解码参数记 d。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	282	正常密钥参数	按印本核对正常运算，密钥记号另见 E282b。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	284	定义 12.1 的长度条件	E284a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	286	涉及求逆的段落	超出本次校勘技术内容，见范围说明。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	288	签名核对的公钥记号	本次印本已用公钥。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	289	保密条件的否定词	重印本仍重复，见 E289a。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	305	三角不等式方向	E305	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（非官方）	306	最小重量表的起始值	E306a	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（1999 存档，非官方）	306	重复词	E306c	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	308	同一记号两种含义	E307c	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	310	复合 L-归约的常数	E310b。还须按定义处理不等式方向。	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	311	式中代价函数	E311	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	314	定义一词的拼字	E314a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（1999 存档，非官方）	318	文献指向及拼字	E318、E318a	https://www.tcs.hut.fi/Studies/T-79.240/1999/errata.html
+Niemelä 课程补表（非官方）	167	短输入条件	印本是没有长度符号的写法，条件见 E167。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	169	局部电路最后列	E168b，另核第 170 页副本数。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	184	互补文字	明示双重否定还原为原变量。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	221	汇点字母	两处同 E221b 改为 t。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	223	just 的拼字	E223c	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	244	是否为行列式	已补，亦见杜克表。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	247	期望的记号	E246b	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	260	期望输入长度	印本已作 2n/(1−c)。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	269	例 11.3	E269	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	292	三着色协议的参数	E292a	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	301	结点数的释义	E301	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	308	独立集与顶点覆盖	E308。还校正了推论号。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	369	回引的命题号	E369c	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	374	地址和内容的有序对	E374c	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	377	最大流判定版的题号	E377	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	414	合并图的距离	E414。仅在第二个图的内部按 3 计，跨两图的私有点仍取 4。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	415	无歧义类的定义位置	E415	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	428	量词次序	E428a	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	429	from 的拼字	E429d	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	449	下标与变量	E449a	https://www.tcs.hut.fi/Studies/T-79.240/errata.html
+Niemelä 课程补表（非官方）	461	图 19.1	E461b。按三个变量的情形补一步强制移动。	https://www.tcs.hut.fi/Studies/T-79.240/errata.html

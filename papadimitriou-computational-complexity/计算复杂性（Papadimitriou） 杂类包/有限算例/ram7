@@ -1,0 +1,21 @@
+1 READ 1
+2 STORE 1 | $r_1=i_1$
+3 STORE 5 | 完成 $k$ 轮时 $r_5=i_1 2^k$，现在 $k=0$
+4 READ 2
+5 STORE 2 | 本轮开始时 $r_2$ 存当前的乘数
+6 HALF | $k$ 加一，开始第 $k$ 轮
+7 STORE 3 | $r_3=\floor{i_2/2^k}$
+8 ADD 3
+9 SUB 2
+10 JZERO 14
+11 LOAD 4 | 从低位起第 $k$ 位若为 $1$
+12 ADD 5 | 就把寄存器 $5$ 加到寄存器 $4$
+13 STORE 4 | $r_4=i_1\cdot(i_2\bmod 2^k)$
+14 LOAD 5
+15 ADD 5
+16 STORE 5 | 见第 3 条的注解
+17 LOAD 3
+18 JZERO 20 | 若 $\floor{i_2/2^k}=0$，计算完成
+19 JUMP 5 | 否则重复
+20 LOAD 4 | 取出结果
+21 HALT

@@ -1,0 +1,375 @@
+﻿原书索引页	分组	层级	原词（排印整理）	中文词条	原页标记（* 加粗）	译本标签	译本页（与标签一一对应）	定位说明
+464	符号	0	#-P	#P	*300	ix:bi001	278	
+464	A	0	agnostic learning	不可知学习	379–382	s:14.5.1~t:14.19	353–354	按 E452，收紧到原第 379–380 页
+464	A	0	arithmetic coding	算术编码	294	term:arithmeticcoding	274	
+464	A	0	Azuma–Hoeffding inequality	阿祖马–霍夫丁不等式	349	t:13.4	323	
+464	B	0	balanced allocation	均衡分配	433–442	term:balanced~s:17.3.2	404–413	
+464	B	0	ballot theorem	计票定理	345	s:13.2.1	319	
+464	B	0	balls and bins model	球箱模型	99–111	s:5.2.1~ix:bi003	94–105	
+464	B	0	balls and bins with feedback	带反馈的球箱问题	216–218	s:8.3.2~ix:bi004	199–201	
+464	B	0	Bayes' law	贝叶斯公式	10	t:1.7	8	
+464	B	0	Bernoulli random variable	伯努利随机变量	*28	term:bernoulli	24	
+464	B	1	expectation	期望	28	ix:bi005	24	
+464	B	1	variance	方差	51	ix:bi006	46	
+464	B	0	Bernoulli trials	伯努利试验	68	term:bernoulli-trials	64	
+464	B	0	binary erasure channel	二元擦除信道	296	term:bec	275	
+464	B	0	binary symmetric channel	二元对称信道	*282	d:10.4	263	
+464	B	0	binomial coefficients	二项式系数				
+464	B	1	bounds	界	272–273	s:10.2~c:10.3	254–255	
+464	B	0	binomial distribution	二项分布	*28, 176	term:binomial;ix:bi007	24、164	
+464	B	0	binomial identity	二项式恒等式	*29	ix:bi008	25	
+464	B	0	binomial random variable	二项随机变量	*28, 31	d:2.5;ix:bi009	24、27	
+464	B	1	expectation	期望	29	ix:bi010	25	
+464	B	1	variance	方差	51	ix:bi011	45	
+464	B	0	binomial theorem	二项式定理	51, 272	ix:bi012;ix:bi013	46、254	
+464	B	0	birthday paradox	生日悖论	97–99, 443	s:5.1~term:birthday;ix:bi014	92–94、414	
+464	B	0	Bit-fixing routing algorithm	逐位修正路由算法	87	alg:4.3	82	
+464	B	0	bit-fixing routing algorithm	逐位修正路由算法	81, 87, 95, 95	alg:4.1;alg:4.3;q:4.22;q:4.23	76、82、90、90	同一原页按不同出处展开
+464	B	0	Bloom filter	布隆过滤器	*116, 116–118, 407	term:bloom;s:5.5.3~ix:bi015;ix:bi016	109、109–110、379	
+464	B	0	branching process	分枝过程	32, *32	ix:bi017;term:branching	27、28	
+464	B	0	Bubblesort	冒泡排序	44, 63, 101	q:2.22;q:3.11;ix:bi018	39、59、95	
+464	B	0	Bucket sort	桶排序	101	term:bucket-sort	95	
+464	B	0	Buffon's needle	布丰投针试验	312	q:11.2	289	
+464	B	0	burst errors	突发错误	186	ix:bi019	173	
+464	B	0	butterfly	蝶形网络				
+464	B	1	wrapped	环绕蝶形网络	*85	d:4.4	80	
+464	B	2	routing algorithm	路由算法	87	alg:4.4	82	
+464	C	0	Cauchy distribution	柯西分布	268	term:cauchy	251	
+464	C	0	Cayley's formula	凯莱公式	450, 461	l:17.10;q:17.18	420、430	
+464	C	0	Central Limit Theorem	中心极限定理	*249	t:9.5	231	
+464	C	0	chain hashing	链式散列	113–114	s:5.5.1~ix:bi020	107–107	
+464	C	0	channel	信道	282	term:channel	262	
+464	C	1	binary symmetric	二元对称信道	*282	d:10.4	263	
+464	C	0	Chebyshev's inequality	切比雪夫不等式	51–52, 61, 143	t:3.6~c:3.7;ix:bi021;t:6.7	46–46、55、133	
+464	C	1	pairwise independent variables	两两独立变量	396–397	s:15.2~c:15.4	369–370	
+464	C	0	Chernoff bound	切尔诺夫界	*68, 66–288	s:4.2;term:chernoff~ix:bi022	64、62–268	
+464	C	1	geometric random variables	几何随机变量	92	q:4.12	87	
+464	C	1	Poisson random variable	泊松随机变量	104	t:5.4	98	
+464	C	1	Poisson trials	泊松试验	68–72, 93	s:4.2.1~s:4.2.2;q:4.13	64–67、87	
+464	C	1	sum of {-1,+1} random variables	{-1,+1} 值随机变量之和	73–75	t:4.7~ix:signsumend	69–70	
+464	C	1	weighted sum of Poisson trials	泊松试验的加权和	93	q:4.14	88	
+464	C	0	commute time	往返时间	*190	term:commute	176	
+464	C	0	complementary cumulative distribution function	互补累积分布函数	417	ix:bi023	388	
+464	C	0	compression	压缩	158–159, 278–281	ix:bi024~ix:bi025;s:10.4~l:10.7	148–148、260–262	
+464	C	0	compression function	压缩函数	*279	d:10.3	260	
+464	C	0	conditional density function	条件密度函数	*210	term:condpdf	194	
+464	C	0	conditional entropy	条件熵	291	term:conditionalentropy	270	
+464	C	0	conditional expectation	条件期望	*29, 29–32, 140–142, 197	term:conditional-exp;s:2.3~term:branching;s:6.3~ix:bi026;ix:bi027	25、25–28、130–131、182	
+464	C	1	random variable	作为随机变量	31	d:2.7	27	
+464	C	0	conditional expectation inequality	条件期望不等式	145–147	s:6.6~ix:bi028	135–137	
+464	C	0	conditional probability	条件概率	*6, 30, 149, 174, 209	d:1.4;ix:bi029;ix:bi030;ix:bi031;ix:bi032	5、26、138、162、193	
+464	C	0	confidence interval	置信区间	*72, 397	d:4.2;ix:bi033	68、370	
+464	C	0	connectivity algorithm	连通性算法	192	s:7.4.1	178	
+464	C	0	convergence in distribution	依分布收敛	249	d:9.1	231	
+464	C	0	convex function	凸函数	*27	d:2.4	23	
+464	C	0	Correlation Coefficient	相关系数	254	d:9.3	237	
+464	C	0	count-min filter	计数取小过滤器	407–411	term:countmin~f:15.1	379–383	
+464	C	1	conservative update	保守更新	410	term:conservative	382	
+464	C	0	coupling	耦合	317–335	ch:12~ix:bi034	293–308	
+464	C	0	coupon collector's problem	集齐优惠券问题	35–37, 53, 111–113, 125	s:2.4.1~ix:bi035;s:3.3.1;s:5.4.1~ix:bi036;ix:bi037	31–32、47、105–106、116	
+464	C	1	expectation	期望	35	ix:expcoupon	31	
+464	C	1	variance	方差	55	ix:bi038	50	
+464	C	0	covariance	协方差	*49, 144, 396	d:3.3;l:6.9;t:15.3	43、134、369	
+464	C	0	cover time	覆盖时间	*190, 191	d:7.10;l:7.15	176、177	
+464	C	0	cuckoo graph	布谷鸟图	444, 452	term:cuckoograph;ix:bi039	415、421	
+465	C	0	cuckoo hashing	布谷鸟散列	442–462	s:17.4~q:17.21	413–431	
+465	C	0	cuts	割	394–395	s:15.1.2~ix:bi040	368–368	
+465	D	0	data stream model	数据流模型	407	term:stream	379	
+465	D	0	decoding function	译码函数	*282	term:decoder	263	
+465	D	0	delay sequence	延迟序列	*88	d:4.5	83	
+465	D	0	density function	密度函数	*206	term:pdf	190	
+465	D	1	conditional	条件密度函数	210	term:condpdf	194	
+465	D	0	dependency graph	依赖图	*148	d:6.1	137	
+465	D	0	derandomization	去随机化	135	term:derand	126	
+465	D	1	conditional expectations	条件期望	140–142	s:6.3~ix:bi026	130–131	
+465	D	1	pairwise independence	两两独立性	394–395	s:15.1.2~ix:bi040	368–368	
+465	D	0	discrete probability space	离散概率空间	见 概率空间，离散	term:discrete-prob	2	参见对应术语
+465	D	0	discrete random variable	离散随机变量	见 随机变量，离散	term:drv	20	参见对应术语
+465	D	0	distribution function	分布函数	*206	term:cdf	190	
+465	D	1	joint distribution	联合分布	*208	term:jointcdf	191	
+465	D	0	DNF formula	DNF 公式	*300	term:dnf	278	
+465	D	1	approximating the number of satisfying assignments	近似计算满足赋值的个数	300–304	s:11.2~ix:bi041	278–281	原词已按 E378 订正
+465	D	0	Doob martingale	杜布鞅	*342, 422	term:doob;ix:bi042	316、394	
+465	D	0	dynamic resource allocation	动态资源分配	442	s:17.3.2	413	
+465	E	0	edge-disjoint paths	边不相交的路径	150	s:6.7.1	140	
+465	E	0	edge exposure martingale	边揭示鞅	*342	term:edgeexp	317	
+465	E	0	EM algorithm	EM 算法	261	s:9.7	244	
+465	E	0	embedded Markov chain	嵌入马尔可夫链	227	term:embedded	210	
+465	E	0	empirical	经验（概率）	13	term:empirical	11	
+465	E	0	empirical Rademacher average	经验拉德马赫平均	*384	d:14.10	357	
+465	E	0	empirical Rademacher complexity	经验拉德马赫复杂度	*384	ix:bi043	358	
+465	E	0	encoding function	编码函数	*282	term:encoder	263	
+465	E	0	entropy	熵	*269, 269–290, 419	d:10.1;ch:10~ix:bi044;ix:bi045	252、252–270、390	
+465	E	0	entropy function, binary	二元熵函数	*269	term:binaryentropy	252	
+465	E	0	(ε,δ)-approximation	(ε,δ)-近似	*298, 299	d:11.1;t:11.1	277、277	
+465	E	0	ε-net	ε-网	*369, 369–373	d:14.5;s:14.2.4~t:14.11	343、342–347	
+465	E	0	ε-sample	ε-样本	*370, 369–370, 377–379	d:14.6;term:esample~d:14.7;s:14.5~t:14.18	343、343–343、350–353	
+465	E	0	ε-uniform sample	ε-均匀样本	*304	d:11.3	281	
+465	E	0	event	事件	*3	term:event	2	
+465	E	1	set notation	集合记号	3	ix:bi046	2	
+465	E	1	simple	简单事件	*3	term:simple-event	2	
+465	E	0	expectation	期望	*24, 23–29, 137–140	d:2.3;s:2.1~ix:bi047;s:6.2~t:6.4	21、20–25、127–130	
+465	E	1	Bernoulli random variable	伯努利随机变量	28	ix:bi005	24	
+465	E	1	binomial random variable	二项随机变量	29	ix:bi010	25	
+465	E	1	conditional	条件期望	见 条件期望	term:conditional-exp	25	参见对应术语
+465	E	1	continuous random variable	连续型随机变量	207	ix:bi048	190	
+465	E	1	coupon collector's problem	集齐优惠券问题	35	ix:expcoupon	31	
+465	E	1	exponential random variable	指数随机变量	214	ix:bi049	197	
+465	E	1	geometric random variable	几何随机变量	34	ix:expgeom	30	
+465	E	1	linearity of	期望的线性性	见 期望的线性性	term:linearity	21	参见对应术语
+465	E	1	Poisson random variable	泊松随机变量	103	ix:bi050	97	
+465	E	1	product of random variables	随机变量的乘积	49	t:3.3	44	
+465	E	1	uniform random variable	均匀随机变量	211	ix:bi051	195	
+465	E	0	exponential distribution	指数分布	*213, 221	d:8.3;s:8.4.1	197、204	
+465	E	1	density	密度	214	ix:bi052	197	
+465	E	1	distribution function	分布函数	213	d:8.3	197	
+465	E	1	memoryless property	无记忆性	214	l:8.4	198	
+465	E	1	minimum	最小值	215	l:8.5	198	
+465	E	0	exponential random variable	指数随机变量				
+465	E	1	expectation	期望	214	ix:bi049	197	
+465	E	1	variance	方差	214	ix:bi053	197	
+465	E	0	extracting random bits	提取随机比特	274–278	s:10.3~ix:bi054	256–259	
+465	E	0	extraction function	提取函数	*274, 292	d:10.2;ix:bi055	256、272	
+465	F	0	factorial bounds	阶乘的界	100, 109, 166	ix:bi056;eq:5.5;q:6.16	94、103、154	
+465	F	0	fully polynomial almost uniform sampler (FPAUS)	全多项式近均匀抽样器	*304, 304–308	term:fpaus;s:11.3~t:11.6	282、281–285	
+465	F	0	fully polynomial randomized approximation scheme (FPRAS)	全多项式随机近似方案	*299, 302–308, 312	d:11.2;s:11.2.2~t:11.6;q:11.3	278、280–285、289	
+465	G	0	gambler's ruin	赌徒破产问题	181–182, 344–345	s:7.2.1~ix:bi057;ix:bi058~ix:bi059	168–169、319–319	
+465	G	0	geometric distribution	几何分布	*33, 67	term:geometric;ix:bi060	28、63	
+465	G	0	geometric random variable	几何随机变量	*33, 67	d:2.8;ix:bi060	29、63	
+465	G	1	expectation	期望	34	ix:expgeom	30	
+465	G	1	memoryless property	无记忆性	33	term:memoryless	29	
+465	G	1	variance	方差	53	ix:bi061	48	
+465	G	0	girth	围长	143	term:girth	132	
+465	H	0	Hamiltonian cycle	哈密顿圈	121	term:hamiltonian-cycle	114	
+465	H	1	algorithm	算法	123, 123	alg:5.1;alg:5.2	115、115	同一原页按不同出处展开
+465	H	0	harmonic number	调和数	*36	term:harmonic	31	
+465	H	0	hashing	散列	113–119, 441–442	s:5.5~term:leader-election;s:17.3.1~term:twoway	107–112、412–413	
+465	H	1	fingerprint	指纹	115	term:fingerprint	108	
+465	H	1	perfect hashing	完美散列	404–406	s:15.3.3~t:15.11	377–378	
+465	H	1	universal hash functions	全域散列函数	399–406	s:15.3~t:15.11	372–378	
+465	H	0	heavy hitters	高频项	411	f:15.1;term:heavyhitter;c:15.13	383、379、382	原索引列图 15.1，后两项增补定义（原第 407 页）及推论 15.13（原第 410 页）
+465	H	0	heavy hitters algorithm	寻找高频项的算法	407	s:15.4	379	
+465	H	0	hitting time	首达时间	*190	term:hitting	176	
+465	H	0	Hoeffding Bound	霍夫丁界	77	t:4.12	72	
+465	H	0	hypercube	超立方体	*80	d:4.3	75	
+465	H	1	routing algorithm	路由算法	82	alg:4.2	76	
+465	I	0	inclusion-exclusion principle	容斥原理	*4, 4, 19, 19	term:inc-exc;l:1.3;q:1.7;q:1.8	3、3、16、16	同一原页按不同出处展开
+465	I	0	independence	独立性	*6, 24, 208	d:1.3;d:2.2;d:8.2	4、20、192	
+465	I	1	k-wise	k 重独立	*393	term:kwise	366	
+465	I	1	mutual	相互独立	*6, 24, 147, 392	d:1.3;d:2.2;ix:bi062;s:15.1	4、20、137、366	
+465	I	1	pairwise	两两独立	*393	term:pairwise	366	
+465	I	0	independent set	独立集	142–143	s:6.4.1~ix:bi063	132–132	
+465	I	1	approximate counting	近似计数	304	ix:bi064	282	
+465	I	1	sampling	抽样	323–324, 332–335	s:12.2.3~ix:bi065;s:12.6~ix:bi034	298–299、306–308	
+465	I	0	indicator random variable	指示随机变量	*28, 29	term:indicator;ix:bi047	24、25	
+465	J	0	Jensen's inequality	詹森不等式	26–27, 57	s:2.1.2~t:2.4;ix:bi066	23–23、52	
+465	K	0	Kraft inequality	克拉夫特不等式	294	term:kraft	273	
+465	K	0	k-SAT	k-可满足性	151–155, 158–161, 171	s:6.7.2~t:6.16;s:6.10~ix:bi067;s:7.1.1	140–145、147–149、159	
+465	L	0	large cuts	大割	138–139	s:6.2.1~ix:bi068	128–129	
+465	L	0	Las Vegas algorithm	拉斯维加斯算法	*62, 137, 139	term:las-vegas;ix:bi069;ix:bi070	57、127、129	
+465	L	0	law of total probability	全概率公式	9	t:1.6	7	
+465	L	0	leader election	首领选举	119	term:leader-election	112	
+465	L	0	linear insertion sort	线性插入排序	44, 101	q:2.23;ix:bi018	39、95	
+465	L	0	linearity of expectations	期望的线性性	*25, 29, 36, 102, 146, 173, 197	term:linearity;ix:bi071;ix:bi072;ix:bi073;ix:bi074;ix:bi075;ix:bi076	21、25、31、96、136、161、182	
+465	L	0	Little's result	利特尔公式	232	term:little	215	
+465	L	0	log–log plot	双对数图	417	term:loglog	388	
+466	L	0	log-likelihood	对数似然	259	term:loglikelihood	242	
+466	L	0	lognormal distribution	对数正态分布	427	term:lognormal	398	
+466	L	0	Lovász Local Lemma	洛瓦兹局部引理	147–157	s:6.7~ix:bi077	137–147	
+466	L	1	algorithmic	算法形式	158–162	s:6.10~t:6.20	147–151	
+466	L	1	general case	一般情形	155, 157	s:6.9;ix:bi077	145、147	
+466	L	1	explicit constructions	显式构造	152	s:6.8	141	
+466	L	1	symmetric version	对称形式	148–150	t:6.11~ix:bi078	138–140	
+466	M	0	marginal distribution function	边缘分布函数	*208	term:marginalcdf	192	
+466	M	0	Markov chain	马尔可夫链	*168, 168–226	d:7.1;ch:7~s:8.5	157、157–209	
+466	M	1	aperiodic	非周期的	*180	term:aperiodic	168	
+466	M	1	communicating states	互通的状态	*179	term:communicate	166	
+466	M	1	coupling	耦合	*320, 317–335	d:12.3;ch:12~ix:bi034	296、293–308	
+466	M	1	directed graph representation	有向图表示	170	ix:bi079	159	
+466	M	1	embedded	嵌入链	227	term:embedded	210	
+466	M	1	equilibrium distribution	均衡分布	*182	term:equilibrium	169	
+466	M	1	ergodic	遍历的	*181	d:7.7	168	
+466	M	1	irreducible	不可约的	*179	d:7.3	166	
+466	M	1	Markov property	马尔可夫性	169	term:markovprop	157	
+466	M	1	memoryless property	无记忆性	169	term:memoryless-chain	157	
+466	M	1	mixing time	混合时间	*320	d:12.2	295	
+466	M	1	null recurrent	零常返	*180	term:null-recurrent	167	
+466	M	1	path coupling	路径耦合	332–335	s:12.6~ix:bi034	306–308	
+466	M	1	periodic	周期的	*180	term:periodic	168	
+466	M	1	positive recurrent	正常返	*180	term:positive-recurrent	167	
+466	M	1	rapidly mixing	快速混合的	*320	term:rapidmixing	295	
+466	M	1	recurrent	常返	*179	term:recurrent	166	
+466	M	1	skeleton	骨架链	227	term:skeleton	210	
+466	M	1	state	状态	*168	term:state	157	
+466	M	1	stationary distribution	平稳分布	*182, 182–187	d:7.8;s:7.3~t:7.11	169、169–174	
+466	M	1	time-reversible	时间可逆的	187, 200, 200, 310, 311	term:time-reversible;q:7.13;q:7.14;ix:bi080;ix:bi081	174、185、185、287、288	同一原页按不同出处展开
+466	M	1	transient	暂态	*179	term:transient	166	
+466	M	1	transition matrix	转移矩阵	*169	term:transition-matrix	157	
+466	M	1	transition probability	转移概率	*169	term:transition-prob	157	
+466	M	2	n-step	n 步转移概率	*169	ix:bi082	158	
+466	M	0	Markov chain Monte Carlo method	马尔可夫链蒙特卡罗方法	*308	s:11.4	286	
+466	M	0	Markov processes	马尔可夫过程	*227	d:8.5	209	
+466	M	0	Markov's inequality	马尔可夫不等式	47–48, 174, 287	t:3.1~ix:bi083;ix:bi084;ix:bi085	42–43、162、267	
+466	M	0	martingale	鞅	*341, 341–355	d:13.1;ch:13~s:13.5.4	316、316–329	
+466	M	1	Azuma–Hoeffding inequality	阿祖马–霍夫丁不等式	349	t:13.4	323	
+466	M	1	edge exposure	边揭示	342	term:edgeexp	317	
+466	M	1	stopping theorem	停止定理	344	t:13.2	319	
+466	M	1	vertex exposure	顶点揭示	343	term:vertexexp	317	
+466	M	0	Matthews' theorem	马修斯定理	191	l:7.16	177	
+466	M	0	maximum a posteriori estimation	最大后验估计	258	ix:bi086	241	原词已按 E377 订正
+466	M	0	maximum cut	最大割	140–142	s:6.3~ix:bi026	130–131	
+466	M	0	maximum likelihood	极大似然	*259	d:9.4	241	
+466	M	0	maximum log-likelihood	极大对数似然	259	ix:bi087	242	
+466	M	0	maximum satisfiability	最大可满足性	139–140	s:6.2.2~t:6.4	129–130	
+466	M	0	mean	均值	*24	term:mean	21	
+466	M	0	median	中位数	*55, 55–57	term:median;s:3.4~t:3.10	50、50–52	
+466	M	0	median algorithm	中位数算法	57–62	s:3.5~t:3.15	52–57	
+466	M	0	memoryless property	无记忆性	33, 214	term:memoryless;l:8.4	29、198	
+466	M	0	Metropolis scheme	梅特罗波利斯算法	*310	s:11.4.1	287	
+466	M	0	min-cut algorithm	最小割算法	15–17	s:1.5~ix:bi088	13–14	
+466	M	0	minimum cut-set	最小割集	*15	term:mincut	13	
+466	M	0	moment generating function	矩母函数	*66, 66–68	d:4.1;s:4.1~ix:bi089	62、62–63	
+466	M	1	Poisson distribution	泊松分布	103	l:5.3	97	
+466	M	0	moments	矩	*48	d:3.1	43	
+466	M	0	monkeys typing randomly	猴子随机打字	420, 430, 430	ix:bi090;q:16.8;q:16.9	391、401、401	同一原页按不同出处展开
+466	M	0	monotone graph properties	单调图性质	448	ix:bi091	417	
+466	M	0	monotone graph property	单调图性质	*120	ix:bi092	112	
+466	M	0	Monte Carlo algorithm	蒙特卡罗算法	*62, 137, 413	term:monte-carlo;ix:bi093;q:15.11	57、127、385	
+466	M	0	Monte Carlo method	蒙特卡罗方法	297–312	ch:11~ix:bi094	276–289	
+466	N	0	Naïve Bayesian Classifier	朴素贝叶斯分类器	12–15	s:1.4~ix:bi095	10–13	
+466	N	0	negative binomial random variable	负二项随机变量	*42	term:neg-binomial	37	
+466	N	0	normal Distribution	正态分布	*242	term:normal	224	
+466	N	0	normal distribution, bivariate normal	正态分布，二元正态	254	ix:bi096	237	
+466	O	0	order statistics	次序统计量	*224	term:orderstats	207	
+466	O	1	uniform random variables	均匀随机变量	224	t:8.14	207	
+466	P	0	packet routing	数据包路由	79–90	s:4.6~ix:bi097	74–85	
+466	P	1	hypercube	超立方体	82	alg:4.2	76	
+466	P	1	wrapped butterfly	环绕蝶形网络	87	alg:4.4	82	
+466	P	0	pairwise independence	两两独立性	*393	term:pairwise	366	
+466	P	1	constructions	构造	393–396	s:15.1.1~ix:bi098	367–369	
+466	P	1	sampling	抽样	397–399	s:15.2.1~ix:bi099	370–372	
+466	P	0	Pareto distribution	帕累托分布	*416	term:pareto	387	
+466	P	1	moments	矩	416	ix:bi100	387	
+466	P	0	Parrondo's paradox	帕隆多悖论	193	s:7.5	179	
+466	P	0	PASTA principle	PASTA 原理	232	term:pasta	214	
+466	P	0	perfect hashing	完美散列	404–406	s:15.3.3~t:15.11	377–378	
+466	P	0	permutation	排列	43	q:2.20	38	
+466	P	0	Poisson approximation	泊松近似	107–112, 118	t:5.6~ix:bi101;ix:bi102	101–105、111	
+466	P	0	Poisson distribution	泊松分布	*102, 219	d:5.1;t:8.7	96、202	
+466	P	1	moment generating function	矩母函数	103	l:5.3	97	
+466	P	0	Poisson process	泊松过程	*218, 218–226	d:8.4;s:8.4~ix:bi103	201、201–209	
+466	P	1	combining	合并	222–224	s:8.4.2~ix:bi104	205–206	
+466	P	1	interarrival distribution	到达间隔分布	221	s:8.4.1	204	
+466	P	1	splitting	拆分	222–224	s:8.4.2~ix:bi104	205–206	
+466	P	0	Poisson random variable	泊松随机变量	68, *102	ix:bi105;term:poisson-rv	64、96	
+466	P	1	Chernoff bound	切尔诺夫界	104	t:5.4	98	
+466	P	1	expectation	期望	103	ix:bi050	97	
+466	P	1	sums	和	103	l:5.2	97	
+466	P	1	variance	方差	104	ix:bi106	98	
+466	P	0	Poisson trial	泊松试验	68	term:poisson-trials	64	
+466	P	0	power law	幂律	416	s:16.1	387	
+466	P	1	with exponential cutoff	带指数截断的幂律	428	term:powercut	399	
+466	P	0	power law distribution	幂律分布	*417	ix:bi107	388	
+466	P	1	asymptotic	渐近幂律分布	417	ix:bi108	388	
+466	P	0	preferential attachment	优先连接	420–425	s:16.3~ix:bi109	391–396	
+466	P	0	prefix code	前缀码	279, 294, 294	term:prefixcode;q:10.15;q:10.16	260、273、273	同一原页按不同出处展开
+466	P	0	principle of deferred decisions	延迟决定原理	9, 124	term:deferred;ix:bi110	7、116	
+466	P	0	priority queue	优先队列	241	ix:bi111	223	
+466	P	0	probabilistic analysis	概率分析	xviii	term:prob-analysis	xi	
+466	P	0	probabilistic method	概率方法	135–157, 286	ch:6~ix:bi077;ix:bi112	126–147、266	
+466	P	1	counting argument	计数论证	135–137	s:6.1~ix:bi113	126–127	
+466	P	1	expectation argument	期望论证	137–140	s:6.2~t:6.4	127–130	
+466	P	1	Lovász local lemma	洛瓦兹局部引理	147–157	s:6.7~ix:bi077	137–147	
+466	P	1	sample and modify	抽样与修改	142–143	s:6.4~t:6.6	131–132	
+466	P	1	second moment method	二阶矩方法	143–145	s:6.5~ix:bi114	133–135	
+466	P	0	probability function	概率函数	*3	term:prob-function	2	
+466	P	0	probability space	概率空间	*3	term:prob-space	2	
+466	P	1	discrete	离散概率空间	*3	term:discrete-prob	2	
+467	P	0	Probably Approximately Correct (PAC) learning	可能近似正确学习	*374, 374–377	term:pac;s:14.4~ix:bi115	347、347–350	原词已按 E379 订正
+467	Q	0	quantum mechanics	量子力学	xvii	ix:bi116	xi	
+467	Q	0	queues	队列	188–189, 229–235	s:7.3.1~ix:bi117;s:8.6~ix:bi118	174–175、212–218	
+467	Q	1	M/M/1	M/M/1	230–233	s:8.6.1~ix:bi119	212–215	
+467	Q	1	M/M/1/K	M/M/1/K	233	s:8.6.2	215	
+467	Q	1	M/M/∞	M/M/∞	233–235	s:8.6.3~ix:bi118	216–218	
+467	Q	1	notation	记号	229	ix:bi120	212	
+467	Q	0	Quicksort	快速排序	37–40	s:2.5~t:2.12	33–35	
+467	Q	1	pivot	枢轴	*37	term:pivot	33	
+467	R	0	Rademacher average	拉德马赫平均	*385	d:14.11	358	
+467	R	0	Rademacher complexity	拉德马赫复杂度	382, *385	s:14.6;ix:bi121	356、358	
+467	R	0	random graphs	随机图	119–121, 342, 443	s:5.6~t:5.15;ix:bi122;ix:bi123	112–114、317、414	
+467	R	1	threshold function	阈值函数	*144, 144–147	term:threshold;s:6.5.1~ix:bi028	133、133–137	
+467	R	0	random variable	随机变量	*23, 23–29	term:rv;s:2.1~ix:bi047	20、20–25	
+467	R	1	continuous	连续型	*206, 205–210	term:continuous-rv;s:8.1~term:condpdf	190、189–194	
+467	R	1	discrete	离散型	*23	term:drv	20	
+467	R	0	random walk	随机游走	*189, 189–193, 430	d:7.9;s:7.4~t:7.17;q:16.7	176、176–179、400	
+467	R	1	cover time	覆盖时间	*190, 190	d:7.10;ix:bi124	176、176	
+467	R	1	stationary distribution	平稳分布	190	t:7.13	176	
+467	R	0	randomized algorithms	随机化算法	xvii–xviii	term:randomized~ix:bi125	xi–xi	
+467	R	0	randomized routing	随机化路由	79–90	s:4.6~ix:bi097	74–85	
+467	R	1	hypercube	超立方体	82	alg:4.2	76	
+467	R	1	wrapped butterfly	环绕蝶形网络	87	alg:4.4	82	
+467	R	0	range space	范围空间	*363	d:14.1	337	
+467	R	1	projection	投影	364	d:14.2	337	
+467	R	0	reservoir sampling	蓄水池抽样	*43	term:reservoir	38	
+467	R	0	Riemann zeta function	黎曼泽塔函数	418	ix:bi126	389	
+467	S	0	sample space	样本空间	*3	term:sample-space	2	
+467	S	0	sampling	抽样	*5	term:sampling	4	
+467	S	1	pairwise independence	两两独立性	397–399	s:15.2.1~ix:bi099	370–372	
+467	S	1	with replacement	有放回	*5	term:replacement	4	
+467	S	1	without replacement	无放回	*5	term:no-replacement	4	
+467	S	0	satisfiability	可满足性	*139, 151–155	term:sat;s:6.7.2~t:6.16	129、140–145	
+467	S	0	second moment method	二阶矩方法	143–145	s:6.5~ix:bi114	133–135	
+467	S	0	set balancing	集合平衡	*76	ix:bi127	71	
+467	S	0	set membership problem	集合成员查询问题	*115	term:approx-member	108	
+467	S	0	Shannon's theorem	香农定理	281–290	s:10.5~ix:bi044	262–270	
+467	S	0	skeleton Markov chain	骨架马尔可夫链	227	term:skeleton	210	
+467	S	0	standard deviation	标准差	*48	term:sd	43	
+467	S	0	stationary distribution	平稳分布	196, 227	ix:bi128;ix:bi129	181、210	
+467	S	1	continuous time Markov processes	连续时间马尔可夫过程	227–228	ix:bi129~term:rateequations	210–211	
+467	S	0	s–t connectivity algorithm	s–t 连通性算法	192	s:7.4.1	178	
+467	S	0	Stirling's formula	斯特林公式	177, 291	l:7.3;q:10.7	165、271	
+467	S	0	stochastic counting process	随机计数过程	*218	term:counting	201	
+467	S	0	stochastic domination	随机支配	*448	d:17.1	418	
+467	S	0	stochastic process	随机过程	*168	term:stochproc	157	
+467	S	0	stopping time	停时	343–346	s:13.2~ix:bi130	317–321	
+467	S	0	symmetry breaking	打破对称性	118–119	s:5.5.4~term:leader-election	111–112	
+467	S	0	2-SAT	2-可满足性	171	s:7.1.1	159	
+467	S	1	algorithm	算法	171–174	alg:7.1~t:7.2	159–162	
+467	S	0	3-SAT	3-可满足性	174	s:7.1.2	162	
+467	S	1	algorithm	算法	176	ix:bi131	164	
+467	T	0	tail index	尾指数	416	term:tailindex	387	
+467	T	0	training	训练	12–15	ix:bi132~ix:bi095	10–13	
+467	T	0	triangle listing	列举三角形	425	t:16.4	396	
+467	U	0	unbiased estimator	无偏估计量	260	d:9.5	243	
+467	U	0	uniform convergence property	一致收敛性	*370	d:14.8	343	
+467	U	0	uniform distribution	均匀分布	*210, 224	term:uniform-dist;t:8.14	194、207	
+467	U	1	conditional probability	条件概率	211	s:8.2.1	195	
+467	U	1	density function	密度函数	211	ix:bi133	195	
+467	U	1	distribution function	分布函数	211	ix:bi134	195	
+467	U	0	uniform random variable	均匀随机变量	*210	s:8.2	194	
+467	U	1	expectation	期望	211	ix:bi051	195	
+467	U	1	variance	方差	211	ix:bi135	195	
+467	U	0	union bound	并集界	*4, 55, 136	term:union-bound;ix:bi136;ix:bi137	3、50、126	
+467	U	0	universal hash functions	全域散列函数	399–406	s:15.3~t:15.11	372–378	
+467	V	0	Vapnik–Chervonenkis (VC) Dimension	瓦普尼克–切尔沃年基斯（VC）维	363, *364	s:14.2;d:14.3	337、337	
+467	V	0	variance	方差	*48	d:3.2	43	
+467	V	1	Bernoulli random variable	伯努利随机变量	51	ix:bi006	46	
+467	V	1	binomial random variable	二项随机变量	51	ix:bi011	45	
+467	V	1	continuous random variable	连续型随机变量	207	ix:bi138	191	
+467	V	1	exponential random variable	指数随机变量	214	ix:bi053	197	
+467	V	1	geometric random variable	几何随机变量	53	ix:bi061	48	
+467	V	1	sum	和	49	t:3.2	44	
+467	V	1	sum of pairwise independent variables	两两独立变量之和	396	t:15.3	369	
+467	V	1	uniform random variable	均匀随机变量	211	ix:bi135	195	
+467	V	0	variation distance	变差距离	*318, 324	d:12.1;s:12.3	294、299	
+467	V	0	verifying	验证				
+467	V	1	matrix multiplication	矩阵乘法	8–12	s:1.3~ix:bi139	6–9	
+467	V	1	polynomial identities	多项式恒等式	1–8	s:1.1~ix:bi140	1–6	
+467	V	0	vertex coloring	顶点着色				
+467	V	1	sampling	抽样	328–332	s:12.5~ix:bi141	303–306	
+467	V	0	vertex exposure martingale	顶点揭示鞅	*343	term:vertexexp	317	
+467	W	0	Wald's equation	瓦尔德等式	346–349	s:13.3~ix:bi142	321–323	
+467	W	0	weak law of large numbers	弱大数定律	65	term:weak-law	61	
+467	Z	0	zeta distribution	泽塔分布	418	ix:bi143	389	
+467	Z	0	Zipf's law	齐普夫定律	418	term:zipf	389	
+467	Z	0	Zipf–Mandelbrot law	齐普夫–曼德尔布罗定律	418	ix:bi144	389	

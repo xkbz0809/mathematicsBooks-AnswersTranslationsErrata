@@ -1,0 +1,14 @@
+row 1 nonzero states 512
+row 2 nonzero states 9842
+row 3 nonzero states 16004
+row 4 nonzero states 16778
+row 5 nonzero states 16796
+row 6 nonzero states 16796
+row 7 nonzero states 16796
+row 8 nonzero states 16796
+row 9 nonzero states 16796
+row 10 nonzero states 16796
+exact count 64845761976281868811430501350339763694723330235138107451185100283175191714838157616033894970
+estimate 6.618653721097961e+91
+signed relative error 0.020676374119686543
+within 10%: True

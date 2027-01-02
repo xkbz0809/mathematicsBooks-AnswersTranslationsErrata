@@ -1,0 +1,4 @@
+ordered pairs 13404 13850
+heavy/light collision 11/276
+lower bound tail 602973199/1000000000 upper bound total 505944227/200000000
+strict violation verified

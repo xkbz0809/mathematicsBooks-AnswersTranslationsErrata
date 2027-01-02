@@ -242,3 +242,15 @@
 - [基础数学](lang-basic-mathematics/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
 - [GTM121](gtm121-cyclotomic-fields-i-and-ii/GTM121%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
 - [GTM123](gtm123-numbers/GTM123%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+
+
+### 此前已交付书目的补齐资料
+
+以下书目的正式复核及查阅资料与现有公开版相对应，已按书目分别保存；公开筛选不包括原书、内部工作存档、旧压缩包或隐私材料。
+
+- [计算复杂性（Papadimitriou）](papadimitriou-computational-complexity/%E8%AE%A1%E7%AE%97%E5%A4%8D%E6%9D%82%E6%80%A7%EF%BC%88Papadimitriou%EF%BC%89%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [计算复杂性：一种现代方法](arora-barak-computational-complexity/%E8%AE%A1%E7%AE%97%E5%A4%8D%E6%9D%82%E6%80%A7%EF%BC%9A%E4%B8%80%E7%A7%8D%E7%8E%B0%E4%BB%A3%E6%96%B9%E6%B3%95%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [逻辑与结构](van-dalen-logic-and-structure/%E9%80%BB%E8%BE%91%E4%B8%8E%E7%BB%93%E6%9E%84%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [数理逻辑（修订版）](hamilton-logic-for-mathematicians/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%EF%BC%88%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [概率与计算（第二版）](mitzenmacher-upfal-probability-and-computing/%E6%A6%82%E7%8E%87%E4%B8%8E%E8%AE%A1%E7%AE%97%EF%BC%88%E7%AC%AC%E4%BA%8C%E7%89%88%EF%BC%89%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [数学中的定理与反例](gelbaum-olmsted-theorems-and-counterexamples/%E6%95%B0%E5%AD%A6%E4%B8%AD%E7%9A%84%E5%AE%9A%E7%90%86%E4%B8%8E%E5%8F%8D%E4%BE%8B%20%E6%9D%82%E7%B1%BB%E5%8C%85/)

@@ -1,0 +1,59 @@
+1 READ 1
+2 STORE 3 | 寄存器 $3$ 存 $n$
+3 ADD =9
+4 STORE 8 | 寄存器 $8$ 存 $n+9$
+5 ADD =1 | 即栈顶指针的地址在 $8$ 中
+6 STORE @8 | 栈顶设为 $n+10$
+7 STORE 7
+8 LOAD =1
+9 STORE @7 | 把结点 $1$ 压栈
+9a STORE 9 | 标记起点
+9b SUB 3
+9c JZERO 54 | $n=1$ 直接接受
+10 LOAD @8 | 开始新一轮
+11 STORE 6
+12 LOAD @6 | 取出栈顶元素
+13 SUB 3 | 若它大于 $n$
+14 JPOS 52 | 则栈空，拒绝
+14a ADD 3 | 还原栈顶的结点号
+15 STORE 1 | 寄存器 $1$ 存 $i$
+16 LOAD 6
+17 SUB =1
+18 STORE @8 | 栈顶下移一格
+19 LOAD =1
+20 STORE 2 | 寄存器 $2$ 存 $j$，初值 $1$
+21 LOAD 1
+22 SUB =1
+23 MPLY 3 | 用图 2.7 的乘法程序
+24 ADD 2 | 求 $(i-1)n+j$
+25 ADD =1 | 再加一即矩阵项地址
+26 STORE 4
+27 READ @4 | 读入第 $(i,j)$ 项
+28 JZERO 45 | 零则转至行末检查
+29 LOAD 2
+30 SUB 3
+31 JZERO 54 | $j=n$ 则接受
+32 LOAD 2
+33 ADD =8 | 求 $j$ 的标记位地址
+34 STORE 5
+35 LOAD @5
+36 JPOS 48 | 已标记且 $j<n$，递增 $j$
+37 LOAD =1
+38 STORE @5 | 把 $j$ 标记为 $1$
+39 LOAD @8
+40 ADD =1
+41 STORE 7
+42 STORE @8 | 栈顶上移一格
+43 LOAD 2
+44 STORE @7 | 把 $j$ 压栈
+45 LOAD 2
+46 SUB 3
+47 JZERO 10 | 到行末，开始新一轮
+48 LOAD 2
+49 ADD =1
+50 STORE 2
+51 JUMP 21 | 否则 $j$ 加一，重复
+52 LOAD =0
+53 HALT | 拒绝
+54 LOAD =1
+55 HALT | 接受

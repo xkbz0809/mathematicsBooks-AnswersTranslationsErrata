@@ -1,0 +1,6 @@
+P 1 degree 7 sum at 1 0.8571428571428571
+P 2 degree 22 sum at 1 0.18319620870704215
+P 3 degree 67 sum at 1 0.0005416384751544883
+P 4 degree 202 sum at 1 4.521881268098339e-12
+P 5 degree 607 sum at 1 8.679906612664834e-37
+Both rational bounds passed.

@@ -1,0 +1,5 @@
+6d6dc30c7c1ee00d11119d72b6cf879496d1fb21952c7aca232eacec627f2f1f  [(Dirk van Dalen)逻辑与结构] 历轮复核变化.pdf
+7eb3071bdb655c1bae35c24d45b28b7787ef9b011f9cd4a8bf607b15ee1b7730  交付说明.txt
+9cf19b4573fdf383bd6fbce04dc82bd90d2e55270bee745c68ffdc677500e7ba  勘误与待核事项定位.tsv
+51e02d99a195b5d2171b7f5225e1baac39d810cb4d784e8f3dc6eed6809c4601  原书与译本逐页对照.tsv
+75002bee1275b369a13cea7a48ac5570eace3f856a6f411988ef51ee88fbb280  编号条目与习题定位.tsv

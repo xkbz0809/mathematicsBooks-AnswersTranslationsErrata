@@ -1,0 +1,280 @@
+﻿中文	英文	标签	索引PDF顺序页	显示页码	实际PDF顺序页	纵坐标pt
+图	graph	term:graph	439	2	13	234.0
+结点	node	term:node	439	2	13	234.0
+边	edge	term:edge	439	2	13	234.0
+路径	path	term:path	439	2	13	266.5
+可达性	REACHABILITY	term:reach	439	2	13	282.8
+实例	instance	term:instance	439	2	13	335.6
+判定问题	decision problem	term:decision	439	2	13	384.4
+搜索算法	search algorithm	term:search	439	2	13	558.8
+邻接矩阵	adjacency matrix	term:adjmat	439	3	14	66.6
+广度优先搜索	breadth-first search	term:bfs	439	3	14	228.8
+深度优先搜索	depth-first search	term:dfs	439	3	14	245.1
+增长率	rate of growth	term:growth	439	3	14	527.7
+难解的	intractable	term:intractable	439	4	15	185.4
+输入分布	input distribution	term:inputdist	439	4	15	495.9
+网络	network	term:network	439	5	16	300.7
+源点	source	term:source	439	5	16	333.2
+汇点	sink	term:sink	439	5	16	333.2
+容量	capacity	term:capacity	439	5	16	349.5
+流	flow	term:flow	439	5	16	349.5
+最大流	MAX FLOW	term:maxflow	439	5	16	398.3
+最优化问题	optimization problem	term:optimization	439	5	16	620.5
+最大流最小割定理	max-flow min-cut theorem	term:mfmc	439	6	17	114.3
+瓶颈	bottleneck	term:bottleneck	439	7	18	286.6
+二分图	bipartite graph	term:bipartite	439	7	18	602.4
+完美匹配	perfect matching	term:perfectmatch	439	7	18	651.2
+归约	reduction	term:reduction	439	8	19	184.5
+旅行商问题	traveling salesman problem, TSP	term:tsp	439	8	19	591.4
+割	cut	term:cut	440	11	22	523.9
+图灵机	Turing machine	term:tm	440	13	24	321.3
+状态	state	term:state	440	13	24	337.6
+字母表	alphabet	term:alphabet	440	13	24	353.8
+转移函数	transition function	term:transition	440	13	24	370.1
+读写头	cursor	term:cursor	440	13	24	426.5
+输入	input	term:input	440	13	24	575.9
+停机	halt	term:halt	440	13	24	754.8
+输出	output	term:output	440	14	25	82.8
+格局	configuration	term:config	440	14	25	626.6
+回文	palindrome	term:palindrome	440	16	27	387.5
+语言	language	term:language	440	17	28	532.5
+判定	decide	term:decide	440	17	28	565.0
+递归语言	recursive language	term:recursive	440	17	28	581.3
+接受	accept	term:accept	440	17	28	630.1
+递归可枚举的	recursively enumerable	term:re	440	17	28	630.1
+递归函数	recursive function	term:recfun	440	18	29	159.9
+k 串图灵机	k-string Turing machine	term:multitm	440	19	30	343.1
+时间界	time bound	term:timebound	440	21	32	180.5
+复杂性类	complexity class	term:class	440	21	32	248.5
+带输入和输出的 k 串图灵机	k-string Turing machine with input and output	term:iotm	440	25	36	684.7
+空间界	space bound	term:spacebound	440	26	37	476.2
+Church 论题	Church's Thesis	term:church	440	26	37	751.0
+随机存取机	random access machine, RAM	term:ram	440	27	38	245.5
+寄存器	register	term:register	440	27	38	261.8
+累加器	accumulator	term:acc	440	27	38	657.1
+寻址方式	mode of addressing	term:addressing	440	27	38	673.4
+非确定性图灵机	nondeterministic Turing machine	term:ntm	440	33	44	669.3
+Kolmogorov 复杂性	Kolmogorov complexity	term:kolmogorov	440	38	49	363.0
+越界序列	crossing sequence	term:crossseq	440	38	49	709.1
+无知型图灵机	oblivious Turing machine	term:oblivious	440	40	51	82.8
+双向有限自动机	two-way finite automaton	term:twoway	441	40	51	183.2
+正规语言	regular language	term:regular	441	40	51	211.7
+通用图灵机	universal Turing machine	term:utm	441	43	54	336.0
+不可判定问题	undecidable problem	term:undecidable	441	44	55	418.3
+停机问题	HALTING	term:halting	441	44	55	564.7
+完备问题	complete problem	term:rcomplete	441	45	56	99.1
+对角化	diagonalization	term:diag	441	45	56	414.6
+枚举	enumerate	term:enumerate	441	46	57	596.9
+交错调度	dovetailing	term:dovetail	441	46	57	689.7
+递归不可分语言	recursively inseparable languages	term:inseparate	441	48	59	393.0
+文法	grammar	term:grammar	441	49	60	452.6
+上下文有关文法	context-sensitive grammar	term:csg	441	50	61	127.5
+上下文无关文法	context-free grammar	term:cfg	441	50	61	281.9
+算术层级	arithmetical hierarchy	term:arith	441	51	62	392.6
+布尔变量	Boolean variable	term:boolvar	441	55	66	280.6
+真值	truth value	term:truthvalue	441	55	66	296.9
+布尔表达式	Boolean expression	term:boolexpr	441	55	66	351.7
+否定	negation	term:negation	441	55	66	445.0
+析取	disjunction	term:disjunction	441	55	66	445.0
+合取	conjunction	term:conjunction	441	55	66	461.3
+文字	literal	term:literal	441	55	66	461.3
+句法	syntax	term:syntax	441	55	66	480.6
+语义	semantics	term:semantics	441	55	66	496.8
+真值赋值	truth assignment	term:assignment	441	55	66	584.2
+满足	satisfy	term:satisfy	441	55	66	665.5
+等价	equivalent	term:equiv	441	56	67	183.0
+合取范式	conjunctive normal form	term:cnf	441	56	67	738.5
+子句	clause	term:clause	441	56	67	754.8
+析取范式	disjunctive normal form	term:dnf	441	57	68	66.6
+蕴涵项	implicant	term:implicant	441	57	68	82.8
+可满足	satisfiable	term:satisfiable	441	57	68	464.7
+永真	valid	term:valid	441	57	68	480.9
+重言式	tautology	term:tautology	442	57	68	480.9
+可满足性问题	SATISFIABILITY, SAT	term:sat	442	58	69	359.5
+Horn 子句	Horn clause	term:horn	442	58	69	559.5
+布尔函数	Boolean function	term:boolfun	442	59	70	328.1
+布尔电路	Boolean circuit	term:circuit	442	59	70	695.6
+门	gate	term:gate	442	59	70	711.9
+电路可满足性	CIRCUIT SAT	term:csat	442	61	72	369.6
+电路求值	CIRCUIT VALUE	term:cval	442	61	72	418.5
+奇偶性	parity	term:parity	442	61	72	613.5
+归结式	resolvent	term:resolvent	442	64	75	195.0
+单调布尔函数	monotone Boolean function	term:monotone	442	64	75	608.0
+词汇表	vocabulary	term:vocab	442	65	76	323.5
+函数符号	function symbol	term:funcsym	442	65	76	323.5
+关系符号	relation symbol	term:relsym	442	65	76	339.8
+元数	arity	term:arity	442	65	76	339.8
+常量	constant	term:const	442	65	76	388.6
+项	term	term:term	442	65	76	459.8
+原子表达式	atomic expression	term:atom	442	65	76	524.9
+一阶表达式	first-order expression	term:foexpr	442	65	76	541.2
+量词	quantifier	term:quant	442	65	76	624.6
+元语言	metalanguage	term:metalanguage	442	65	76	738.5
+出现	occurrence	term:occ	442	66	77	552.8
+自由变量	free variable	term:free	442	66	77	634.1
+句子	sentence	term:sentence	442	66	77	650.4
+模型	model	term:model	442	67	78	147.9
+论域	universe	term:universe	442	67	78	164.2
+标准模型	standard model	term:standard	442	68	79	546.2
+非标准模型	nonstandard model	term:nonstandard	442	68	79	562.4
+主子式	principal subexpression	term:principal	442	71	82	499.4
+布尔形式	Boolean form	term:bform	442	71	82	663.3
+分离规则	modus ponens	term:mp	442	72	83	115.4
+前束范式	prenex normal form	term:prenex	442	74	85	99.1
+母式	matrix	term:matrix	443	74	85	643.2
+逻辑公理	logical axiom	term:logicalax	443	75	86	207.5
+证明	proof	term:proof	443	75	86	689.7
+一阶定理	first-order theorem	term:folth	443	75	86	689.7
+定理性问题	THEOREMHOOD	term:theoremhood	443	76	87	431.2
+永真性问题	VALIDITY	term:validity	443	76	87	543.2
+公理化方法	axiomatic method	term:axiomatic	443	76	87	754.8
+语义后承	valid consequence	term:consequence	443	77	88	514.5
+非逻辑公理	nonlogical axiom	term:nonlogic	443	77	88	719.7
+矛盾式	contradiction	term:contradiction	443	78	89	428.9
+不一致	inconsistent	term:inconsistent	443	78	89	477.7
+一致	consistent	term:consistent	443	78	89	494.0
+存在二阶逻辑	existential second-order logic	term:eso	443	86	97	181.0
+Hamilton 路径问题	HAMILTON PATH	term:hampath	443	87	98	82.8
+Herbrand 展开	Herbrand expansion	term:herbrand	443	90	101	735.5
+不动点表达式	fixpoint expression	term:fixpoint	443	91	102	624.6
+无变量句子	variable-free sentence	term:varfree	443	94	105	603.5
+有界量词	bounded quantifier	term:boundedq	443	95	106	645.8
+有界句子	bounded sentence	term:boundeds	443	95	106	733.3
+正规复杂性函数	proper complexity function	term:proper	443	107	118	516.6
+精确的	precise	term:precise	443	108	119	380.5
+可达性方法	reachability method	term:reachmethod	443	114	125	533.9
+格局图	configuration graph	term:configgraph	443	115	126	206.5
+复杂性测度	complexity measure	term:measure	443	121	132	151.7
+可归约到	is reducible to	term:reducible	443	125	136	155.6
+用推广作归约	reduction by generalization	term:generalization	443	127	138	494.0
+完备的	complete	term:complete	443	129	140	82.8
+对归约封闭	closed under reductions	term:closedred	443	129	140	281.1
+表方法	table method	term:tabmethod	443	129	140	522.5
+计算表	computation table	term:comptable	443	129	140	555.0
+多项式时间多对一归约	polynomial-time many-one reduction	term:karpr	443	138	149	444.6
+多项式时间图灵归约	polynomial-time Turing reduction	term:cookr	443	138	149	489.3
+多项式时间真值表归约	polynomial-time truth-table reduction	term:ttr	444	138	149	548.3
+结构复杂性	structural complexity	term:structcomp	444	138	149	680.1
+多项式时间可判定的	polynomially decidable	term:poldec	444	142	153	282.8
+多项式平衡的	polynomially balanced	term:polbal	444	142	153	299.1
+简短证书	succinct certificate	term:certificate	444	142	153	592.0
+多项式见证	polynomial witness	term:polywit	444	142	153	592.0
+构件法	gadget construction	term:gadget	444	146	157	650.3
+不全相等可满足性	not-all-equal SAT, NAESAT	term:nae	444	146	157	731.7
+独立集	independent set	term:indset	444	147	158	549.8
+团	clique	term:clique	444	149	160	147.9
+补图	complement	term:complementgraph	444	149	160	196.7
+顶点覆盖	node cover	term:cover	444	149	160	229.3
+最大平分割	MAX BISECTION	term:bisection	444	150	161	629.7
+三部匹配	TRIPARTITE MATCHING	term:tripart	444	155	166	714.4
+整数规划	INTEGER PROGRAMMING	term:ip	444	157	168	414.2
+线性规划	LINEAR PROGRAMMING	term:lp	444	157	168	567.7
+背包问题	knapsack problem	term:knap	444	157	168	665.2
+强 NP-完备的	strongly NP-complete	term:strongnp	444	159	170	587.3
+核	kernel	term:kernel	444	162	173	611.6
+简短否证	succinct disqualification	term:disqual	444	172	183	234.0
+对偶	dual	term:dual	444	174	185	198.6
+原根	primitive root	term:primroot	444	176	187	263.4
+Euler 函数	Euler's function	term:eulerphi	444	176	187	312.3
+阶	exponent	term:order	444	177	188	618.2
+函数问题	function problem	term:funprob	444	179	190	158.6
+自归约性	self-reducibility	term:selfred	444	179	190	538.2
+随机化	randomization	term:randomization	444	189	200	254.3
+Gauss 消元法	Gaussian elimination	term:gaussian	444	189	200	673.4
+多项式 Monte Carlo 算法	polynomial Monte Carlo algorithm	term:montecarlo	444	191	202	545.3
+随机游走算法	random walk algorithm	term:walk	444	192	203	559.8
+Carmichael 数	Carmichael number	term:carm	444	195	206	130.6
+Legendre 符号	Legendre symbol	term:legendre	444	195	206	510.1
+随机化多项式时间	randomized polynomial time	term:rptime	445	199	210	723.6
+语义类	semantic class	term:semantic	445	200	211	747.7
+句法类	syntactic class	term:syntactic	445	201	212	66.6
+Las Vegas 算法	Las Vegas algorithm	term:lasvegas	445	201	212	568.9
+二项随机变量	binomial random variable	term:binomial	445	203	214	307.7
+完美随机源	perfect random source	term:perfsource	445	204	215	348.5
+重合概率	coincidence probability	term:coincidence	445	204	215	736.4
+伪随机数生成器	pseudorandom number generator	term:prng	445	205	216	131.6
+δ-随机源	δ-random source	term:dsource	445	205	216	355.6
+弱随机源	slightly random source	term:slight	445	205	216	509.2
+电路族	family of circuits	term:family	445	211	222	66.6
+一致的	uniform	term:uniform	445	212	223	82.8
+一次一密	one-time pad	term:otp	445	221	232	594.0
+公钥密码体制	public-key cryptosystem	term:pkc	445	222	233	152.9
+单向函数	one-way function	term:owf	445	222	233	289.1
+无歧义的	unambiguous	term:unambiguous	445	224	235	257.1
+陷门函数	trapdoor function	term:trapdoor	445	226	237	421.5
+协议	protocol	term:protocol	445	227	238	264.3
+交互式证明系统	interactive proof system	term:ipsys	445	229	240	235.3
+零知识证明	zero-knowledge proof	term:zerokn	445	230	241	673.4
+平均多项式时间	average polynomial time	term:avgpoly	445	235	246	420.0
+ε-近似算法	ε-approximation algorithm	term:approx	445	237	248	525.5
+近似阈值	approximation threshold	term:threshold	445	238	249	66.6
+多项式时间近似方案	polynomial-time approximation scheme	term:ptas	445	243	254	321.4
+完全多项式的	fully polynomial	term:fptas	445	243	254	370.2
+L-归约	L-reduction	term:lredu	445	245	256	641.2
+严格 NP	strict NP, SNP	term:snp	445	247	258	410.5
+放大器	amplifier	term:amplifier	445	251	262	278.9
+δ-扩张图	δ-expander	term:expander	445	252	263	66.6
+验证器	verifier	term:verifier	445	256	267	132.8
+(log n,1)-受限验证器	(log n,1)-restricted verifier	term:pcpver	445	256	267	504.2
+多项式同构	polynomially isomorphic	term:piso	445	268	279	148.5
+多项式时间同构	polynomial-time isomorphism	term:ptiso	446	268	279	239.8
+填充函数	padding function	term:padfunc	446	268	279	473.2
+密度	density	term:density	446	271	282	274.6
+稀疏语言	sparse language	term:sparse	446	271	282	434.6
+稠密语言	dense language	term:dense	446	271	282	434.6
+一元语言	unary language	term:unarylang	446	271	282	450.8
+带预言机的图灵机	Turing machine with oracle	term:oracletm	446	273	284	614.9
+询问串	query string	term:querystr	446	273	284	631.1
+粗电路	crude circuit	term:crude	446	277	288	566.6
+向日葵	sunflower	term:sunflower	446	278	289	328.6
+花瓣	petal	term:petal	446	278	289	328.6
+摘掉向日葵	plucking a sunflower	term:pluck	446	278	289	754.8
+正例	positive example	term:posex	446	279	290	397.2
+负例	negative example	term:negex	446	279	290	413.5
+隔离集	segregator	term:segregator	446	285	296	676.9
+多对数	polylogarithmic	term:polylog	446	289	300	738.5
+工作量	amount of work	term:work	446	290	301	413.8
+Brent 原理	Brent's principle	term:brent	446	290	301	673.8
+前缀和问题	prefix sums problem	term:prefixsums	446	291	302	722.2
+进位产生位	carry generate bit	term:generatebit	446	292	303	522.1
+进位传播位	carry propagate bit	term:propagatebit	446	292	303	538.4
+以二代三的技巧	two for three trick	term:two3	446	293	304	538.8
+von Neumann 性质	von Neumann property	term:vonNeumann	446	297	308	606.1
+深度	depth	term:depth	446	298	309	439.1
+并行时间	parallel time	term:ptime	446	298	309	487.9
+并行随机存取机	parallel random access machine	term:pram	446	299	310	337.1
+并行计算论题	parallel computation thesis	term:pcthesis	446	304	315	444.3
+标准流	standard flow	term:stdflow	446	306	317	523.5
+扇入	fan-in	term:fanin	446	312	323	546.0
+扇出	fan-out	term:fanout	446	312	323	560.3
+比较器门	comparator gate	term:comparator	446	316	327	324.7
+Krom 句子	Krom sentence	term:krom	446	322	333	733.1
+交替	alternation	term:alternation	447	323	334	247.6
+交替图灵机	alternating Turing machine	term:atm	447	323	334	433.5
+最终接受格局	eventually accepting configuration	term:evaccept	447	323	334	482.3
+通用遍历序列	universal traversal sequence	term:uts	447	330	341	471.4
+多项式层级	polynomial hierarchy	term:ph	447	345	356	164.5
+累积多项式层级	cumulative polynomial hierarchy	term:phc	447	345	356	273.7
+平移	translation	term:translate	447	349	360	410.8
+布尔层级	Boolean hierarchy	term:bh	447	352	363	638.8
+缺省规则	default	term:default	447	354	365	174.9
+缺省理论	default theory	term:defaulttheory	447	354	365	424.1
+扩张	extension	term:extension	447	354	365	454.6
+积和式	permanent	term:permanent	447	357	368	640.0
+圈覆盖	cycle cover	term:cyclecover	447	358	369	82.8
+可靠度	reliability	term:reliability	447	358	369	203.6
+计数问题	counting problem	term:countprob	447	358	369	475.4
+保数归约	parsimonious reduction	term:parsimonious	447	358	369	689.7
+决策周期	decision cycle	term:decisioncycle	447	379	390	738.5
+随机可满足性	stochastic satisfiability	term:ssat	447	380	391	438.0
+概率交替图灵机	probabilistic alternating Turing machine	term:patm	447	380	391	602.0
+简单表达式	simple expression	term:simpleq	447	385	396	545.7
+算术化	arithmetization	term:arithmetization	447	386	397	144.8
+进程	process	term:process	447	391	402	265.8
+通信进程系统	system of communicating processes	term:commproc	447	391	402	282.0
+死锁状态	deadlock system state	term:deadlock	447	391	402	493.6
+简洁表示	succinct representation	term:succinct	447	400	411	209.7
+正规表达式	regular expression	term:regex	447	409	420	329.0
+叶语言	leaf language	term:leaflang	447	410	421	319.3
+多证明者交互式证明系统	multiprover interactive proof system	term:multipp	447	411	422	602.2
+预言机证明系统	oracle proof system	term:oracleproof	447	411	422	616.4

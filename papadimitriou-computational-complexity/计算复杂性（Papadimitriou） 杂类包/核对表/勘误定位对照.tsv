@@ -1,0 +1,710 @@
+﻿编号	原书印刷页	原书位置	勘误排印页	勘误PDF顺序页	译本排印页	译本PDF顺序页	参考资料
+E000	未标页码（版权页）	美国国会图书馆在版编目首行	1	4	i	2	
+E000a	原书第 xi 页	目录，第 3 章	1	4	vi	7	
+E000b	原书第 xii 页	目录，4.1 的页码	1	4	vi	7	
+E000c	原书第 xii 页	目录，5.5 的页码	1	4	vi	7	
+E000d	原书第 xii 页	目录，6.2 的节题	1	4	vi	7	
+E003	3	1.1 首段	2	5	2	13	
+E006	6–7	1.1 多项式时间算法	2	5	4	15	
+E007	5–7	定义 1.1 后的次数估计及对数	2	5	5	16	
+E008	8–10	1.2，流值、残余网络和增广	2	5	5	16	
+E009	9	1.2 最大流最小割定理	2	5	6	17	Niemelä 补表
+E013	13	1.3，枚举的巡回数	2	5	8	19	
+E014c	14	1.4.4(a)	2	5	9	20	
+E014a	14	1.4.5(a)	2	5	9	20	
+E014b	14	1.4.6 文献	2	5	10	21	苏黎世联邦理工学院课程文献页（https://vs.inf.ethz.ch/edu/HS2019/I2/slides/Info2-ITET-05.pdf#page=47）
+E015d	15	1.4.7，von Neumann 论文	3	6	10	21	普林斯顿文集（https://www.jstor.org/stable/j.ctt1b9x1zv.5）
+E015e	15	1.4.7，Rabin 第二篇	3	6	10	21	希伯来大学论文记录（https://cris.huji.ac.il/en/publications/mathematical-theory-of-automata/）
+E015f	15	1.4.7，Cobham 论文	3	6	10	21	主办方历届记录（https://dlmps.org/pages/past-congresses.php）
+E015a	15	1.4.7 文献	3	6	10	21	NBS 原刊（https://nvlpubs.nist.gov/nistpubs/jres/71B/jresv71Bn4p241_A1b.pdf）
+E015g	15	1.4.7，Trakhtenbrot 论文	3	6	10	21	IEEE 第 6 卷第 4 期（https://www.computer.org/csdl/magazine/an/1984/04）
+E015b	15	1.4.9	3	6	11	22	
+E015c	15	1.4.10 首句及 (j)	3	6	11	22	
+E016	16、522	1.4.11 及作者索引	3	6	11	22	IEEE 题录（https://ieeexplore.ieee.org/document/1056816/）
+E016a	16	1.4.13，Dinic 论文	3	6	12	23	英译版书目（https://lsv.ens-paris-saclay.fr/~goubault/AlgoI/graphs-flow_compressed.pdf#page=49）和CiNii 题录（https://cir.nii.ac.jp/crid/1571980075765160320）
+E016b	16	1.4.13，Malhotra 等	3	6	12	23	Maheshwari 论文目录（https://dblp.org/pid/54/4484.html）
+E020a	20、24–25、29–30、42–43、45–46、48	初始串、定义 2.3、2.5 与非确定性输入	4	7	13	24	
+E020	20–21、25、51	例 2.1、习题 2.8.2	4	7	14	25	
+E021	21	格局定义	4	7	15	26	
+E022a	22	定义 2.2	4	7	15	26	
+E022b	22–23	例 2.2	4	7	16	27	
+E023	23–24	图 2.3、例 2.3	4	7	16	27	
+E024a	24	例 2.3，输入 0010	4	7	17	28	
+E024b	24	例 2.3，输入 101	4	7	17	28	
+E025	25	定义 2.3 之后的后继函数	4	7	18	29	
+E028	28	2.3 一步关系	5	8	20	31	
+E029	29–30	例 2.5	5	8	21	32	
+E030a	30–31、35	定理 2.1、命题 2.2 的时间前提	5	8	21	32	
+E030b	30–31	定理 2.1 证明的字母表	5	8	22	33	Niemelä 补表
+E031a	31	定理 2.1 证明末段	5	8	22	33	
+E031b	31	2.3 末段	5	8	23	34	
+E032	32–33	定理 2.2 证明	5	8	24	35	
+E033	33	定理 2.2 证明中部	5	8	24	35	
+E033b	33	定理 2.2 证明末句	6	9	24	35	
+E033a	33	脚注，次线性空间	6	9	25	36	
+E034	34	2.5 首个格局	6	9	25	36	Niemelä 补表
+E035a	34–35	例 2.6 空间估计	6	9	25	36	
+E035	35	命题 2.2	6	9	26	37	
+E038a	38	RAM 计算函数的定义	6	9	28	39	
+E038b	38	2.6 单位代价讨论	6	9	28	39	
+E039a	39	图 2.7 第 11–12 条注释	6	9	29	40	
+E040	40	例 2.7 循环次数及不变式	6	9	29	40	
+E041a	40–41	图 2.8 初始化	6	9	31	42	
+E041b	41	图 2.8 第 13–15 条	7	10	31	42	
+E041c	41–42	图 2.8 第 28 条	7	10	31	42	
+E043a	43	定理 2.4 证明第一段	7	10	31	42	
+E043b	42–43	定理 2.4 证明	7	10	32	43	
+E043c	43–45	定理 2.5	7	10	32	43	
+E044	44	断言及其证明	7	10	33	44	
+E045	45、49	2.7 首段及例 2.10 结语	7	10	33	44	
+E047	47	例 2.9	7	10	35	46	
+E048	48	2.7 空间界	8	11	36	47	Niemelä 补表
+E049	49	例 2.10	8	11	36	47	
+E051c	51	2.8.1，Post 论文	8	11	37	48	原刊第 103 页（https://www.wolframscience.com/prizes/tm23/images/Post.pdf#page=2）
+E051a	51	2.8.1，Church 专著	8	11	37	48	出版社题录（https://press.princeton.edu/books/ebook/9781400881932/the-calculi-of-lambda-conversion-am-6-volume-6）
+E051b	51	2.8.1，手册卷号与页码	8	11	38	49	MIT Press 卷目（https://mitpress.mit.edu/9780262220385/handbook-of-theoretical-computer-science-volume-a/）、出版者所列第 1 章（https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780444880710500060）
+E052c	52	2.8.4，手册卷号	8	11	38	49	MIT Press 卷目（https://mitpress.mit.edu/9780262220385/handbook-of-theoretical-computer-science-volume-a/）
+E052a	52	2.8.4(a)	8	11	38	49	
+E052b	52	2.8.5 越界定义	8	11	39	50	
+E053	53	2.8.5 唯一性论证	8	11	39	50	
+E053a	53–54	2.8.9 的双串模拟	8	11	39	50	
+E055	54–55	2.8.11(d) 提示	9	12	40	51	
+E055a	55	2.8.11(d) 后的常数空间结论	9	12	40	51	
+E055c	55、154、521	2.8.12、7.4.2 与作者索引	9	12	41	52	会议论文（https://doi.org/10.1109/FOCS.1965.11）、会议目录（https://dblp.org/rec/conf/focs/StearnsHL65.html）
+E055e	55	2.8.15，寄存器机的出处	9	12	41	52	前文第 219 页（https://www.cs.cmu.edu/~15455/resources/ShepherdsonSturgis1963.pdf#page=3）、后文第 355–356 页（https://www.cs.utoronto.ca/~sacook/homepage/rams.pdf#page=2）
+E055b	55	2.8.15 文献	9	12	41	52	作者所存原刊论文（https://www.cs.utoronto.ca/~sacook/homepage/rams.pdf）
+E055d	55–56	2.8.16 后所引 Sipser 的定理	9	12	41	52	原刊第 335–336 页（https://www.sciencedirect.com/science/article/pii/0304397580900535）
+E056	56	2.8.18(b) 提示	9	12	42	53	
+E057	57–58	3.1 编码位宽	10	13	43	54	
+E058	58	3.1 模拟一步	10	13	44	55	
+E060	60	对角化段首	10	13	45	56	
+E061b	61、66	命题 3.2 后回指 3.4.1	10	13	46	57	
+E061a	61	命题 3.4 前一段末句	10	13	46	57	Niemelä 补表
+E061	61	命题 3.4 证明	10	13	46	57	Niemelä 补表
+E062	62	命题 3.5 证明	10	13	47	58	
+E062b	61–62	命题 3.5 前后的枚举判据	10	13	47	58	
+E062a	62	定理 3.2 前的设定	11	14	47	58	Niemelä 补表
+E064	64	3.3，递归不可分性第一段	11	14	48	59	
+E066a	66	3.4.2 文献	11	14	49	60	期刊论文页面（https://www.sciencedirect.com/science/article/pii/S0019995859903626）
+E066b	66–67	3.4.2(c)、(e)	11	14	50	61	
+E068b	68	3.4.8，递归定理的等号	11	14	51	62	
+E068	68	3.4.9(a)	11	14	51	62	
+E068a	68	3.4.9 末 Mostowski 论文	11	14	52	63	原刊题录（https://www.impan.pl/pl/wydawnictwa/czasopisma-i-serie-wydawnicze/fundamenta-mathematicae/all/34/0/93552/on-definable-sets-of-positive-integers）
+E069	69、433	3.4.10、17.3.1，Rogers 专著	11	14	52	63	出版社书目（https://mitpress.mit.edu/9780262680523/theory-of-recursive-functions-and-effective-computability/）
+E074	74	4.1 等价定义	12	15	56	67	
+E079	79	命题 4.3 证明	12	15	59	70	
+E080	80–82	例 4.3 及图 4.2	12	15	60	71	Niemelä 补表
+E084c	84	4.4.2，Wittgenstein 文献前	12	15	62	73	Peirce 原刊第 191 页（https://www.informationphilosopher.com/solutions/philosophers/peirce/Peirce_Logic1.pdf#page=13）
+E084a	84	4.4.2，Boole 副书名	12	15	63	74	剑桥大学出版社（https://www.cambridge.org/core/books/abs/mathematical-analysis-of-logic/mathematical-analysis-of-logic/CBE2D2C421D559DFAEB216ECD55939B0）
+E084b	84	4.4.6，Kowalski 论文	12	15	63	74	作者书目（https://www.doc.ic.ac.uk/~rak/）、1979 年卷目（https://dblp.org/db/journals/cacm/cacm22.html）
+E085a	85	4.4.7(iii)	12	15	63	74	
+E085b	85	4.4.9 提示	12	15	64	75	
+E086	86	4.4.11(c)	13	16	64	75	
+E086a	86	4.4.14，Shannon 论文	13	16	64	75	Shannon 原文第 77–79 页（https://deeplearning.cs.cmu.edu/S21/document/readings/Shannon49.pdf#page=19）
+E091	91	命题 5.1 证明首段	14	17	67	78	
+E092	92、111	数论模型 N'	14	17	69	80	对照杜克表并核算
+E093	93–94	5.2 传递性例句	14	17	69	80	
+E098	98	命题 5.6 之后	14	17	73	84	
+E099	99–100	例 5.3	14	17	74	85	
+E100	100–102、118	逻辑公理集、命题 5.11 及 5.8.6	14	17	75	86	
+E101a	101	图 5.4 下首段	14	17	75	86	
+E101b	101、104	证明的定义	15	18	75	86	
+E102	102	命题 5.11 证明	15	18	76	87	
+E107	107–109	定理 5.7 第二形式的证明	15	18	80	91	
+E108	108–109	定理 5.7，情形 2、4	15	18	81	92	
+E110a	110	定理 5.7 第二形式，项模型的良定义性	15	18	82	93	
+E110	110	完备性证明的量词步骤	15	18	83	94	
+E110b	110	5.6 首句	15	18	83	94	
+E111	111	推论 3 证明	15	18	84	95	
+E112a	112	推论 6 前的回指	16	19	84	95	
+E112b	112–113	推论 6 的证明	16	19	85	96	
+E114a	114	例 5.10	16	19	86	97	
+E114b	114	例 5.11 跨行公式	16	19	86	97	
+E115	115	例 5.12 式 (1) 及传递性	16	19	87	98	
+E116a	116–117	定理 5.8、5.9 及式 (2)、(3)	16	19	88	99	
+E116	116	定理 5.8 后删文字的例子	16	19	88	99	
+E118	118、522	5.8.1 及作者索引	16	19	89	100	英国国家书目（https://obnb.uk/p10307976-mathematical-logic）
+E119a	119	5.8.9，Henkin 论文	16	19	90	101	原刊题录（https://doi.org/10.2307/2267044）
+E119b	119	5.8.11，Skolem 论文	17	20	90	101	剑桥哲学史书目，Skolem 条（https://www.cambridge.org/core/books/abs/cambridge-history-of-philosophy-18701945/bibliography/F0F177F7B70ED7F7C3880926BAAAF7DB）
+E119	119–120	习题 5.8.12	17	20	91	102	
+E120b	120	5.8.13，Fagin 论文	17	20	91	102	作者自存原刊（https://s3.us.cloud-object-storage.appdomain.cloud/res-files/500-zeit75a.pdf）和作者论文表（https://ronfagin.com/papers/）
+E120c	120	5.8.13(a) 的历史说明	17	20	91	102	Ajtai 与 Fagin 原刊（https://doi.org/10.2307/2274958）、Fagin 综述（https://s3.us.cloud-object-storage.appdomain.cloud/res-files/500-tcs93.pdf#page=21）
+E120	120–121	5.8.14 不动点语义	17	20	92	103	
+E121a	121	5.8.14(c)	17	20	92	103	
+E121b	121	5.8.14(f)	17	20	92	103	
+E124	124、127	6.1 例 6.1 前	18	21	94	105	
+E125	125	定理 6.1 证明	18	21	95	106	
+E126	126–127	定理 6.2 及有界量词	18	21	96	107	
+E127	127	6.2 状态编号	19	22	97	108	
+E129	129	图 6.3 后，输入 aa 的八进制序列	19	22	98	109	
+E129a	128–130	图 6.3 及产生关系	19	22	99	110	
+E130a	130	yields_M、state_M	19	22	99	110	
+E130b	130	pads_M	19	22	99	110	
+E130c	130–133	余数与商的缩写	19	22	100	111	
+E131	127、129–131	引理 6.1 前的 comp_M	19	22	100	111	
+E132	132	定理 6.3 证明	19	22	102	113	
+E133c	133	定理 6.3 接受情形，第二个满足式	20	23	102	113	
+E133a	133	定理 6.3 末段	20	23	103	114	
+E133b	133	推论 1(a) 的证明	20	23	103	114	
+E135	135	6.4.1 首段	20	23	104	115	圣安德鲁斯大学 MacTutor 传记（https://mathshistory.st-andrews.ac.uk/Biographies/Godel/）
+E135a	135	6.4.1，Gödel 论文	20	23	104	115	Springer 原刊（https://link.springer.com/article/10.1007/BF01700692）
+E140a	140	定义 7.1	21	24	107	118	
+E140b	140	例 7.1	21	24	108	119	
+E141	141	命题 7.1 及证明	21	24	109	120	
+E144a	144	引理 7.1，准备阶段	21	24	111	122	
+E144b	144	引理 7.1 证明末句	21	24	111	122	Niemelä 补表
+E145a	144–145	引理 7.2	21	24	112	123	
+E145b	145	定理 7.2	22	25	112	123	
+E146a	145–146	定理 7.3 证明	22	25	113	124	
+E146b	146	定理 7.3 计数	22	25	113	124	
+E147	147–148	定理 7.4(b)、(c)	22	25	114	125	对照 Niemelä 补表
+E148	148	格局计数	22	25	115	126	Niemelä 补表
+E150	150	定理 7.5 递归实现	22	25	116	127	
+E151	151	定理 7.6 前的空间约定	22	25	117	128	Niemelä 补表
+E152	152–153	定理 7.6 证明，内层循环	23	26	118	129	
+E153	153	定理 7.6 的推论	23	26	118	129	Niemelä 补表
+E154a	154	7.4.1 文献	23	26	119	130	NBS 原刊（https://nvlpubs.nist.gov/nistpubs/jres/71B/jresv71Bn4p241_A1b.pdf）
+E154b	154	7.4.3(a)	23	26	119	130	
+E155a	155	7.4.8	23	26	120	131	
+E155c	155	7.4.10，Seiferas 等	23	26	120	131	1973 年会议目录（https://dblp.org/db/conf/focs/focs73.html）
+E156a	156	7.4.12(b)、(c)	23	26	121	132	
+E156b	156	7.4.12(e)	23	26	121	132	
+E157a	157	7.4.14，手册卷号	24	27	122	133	MIT Press 卷目（https://mitpress.mit.edu/9780262220385/handbook-of-theoretical-computer-science-volume-a/）
+E157b	157	7.4.16，Savitch 论文	24	27	122	133	JCSS 原刊（https://www.sciencedirect.com/science/article/pii/S002200007080006X）
+E159	159	8.1 首段，SAT 的出处	25	28	124	135	Niemelä 补表
+E160	160	8.1 开头的反面例子	25	28	124	135	
+E162	162–163	例 8.2，与门的入度	25	28	126	137	
+E163a	163	例 8.2，归纳段	25	28	127	138	参照 Niemelä 补表（1999）
+E163b	163	例 8.3，非门情形	25	28	127	138	
+E165	165	8.2 首段，对可归约性的描述	25	28	128	139	
+E167	167–168	8.2，计算表的宽度和右端	25	28	130	141	参照 Niemelä 补表
+E168c	168	命题 8.5 前一行	26	29	130	141	Niemelä 补表（1999）
+E168a	168	定理 8.1，第一行取值	26	29	131	142	
+E168b	168–169	定理 8.1，局部函数的指标	26	29	132	143	参照 Niemelä 补表
+E171a	171	定理 8.2，把分支数降到二	26	29	133	144	
+E171b	171–172	定理 8.2，选择串及图 8.6 的下标	26	29	133	144	参照 Niemelä 补表（1999）
+E173a	173	8.3 首两段，图论性质	26	29	135	146	
+E173b	173	定理 8.3 证明，关系的合并	26	29	135	146	
+E174a	174	后继关系的递推	26	29	136	147	
+E174b	174	末段的二阶前缀	26	29	136	147	
+E175a	173–175	定理 8.3，输入铺排与 (a)	27	30	136	147	
+E175c	175	定理 8.3 证明 (b)，五元组的解释	27	30	137	148	
+E175b	175	定理 8.3 证明结尾	27	30	137	148	
+E176	176	带后继的 Horn 定义及定理 8.4	27	30	137	148	
+E177a	177	8.4.1，Ladner、Lynch、Selman 的论文	27	30	138	149	论文首页（https://groups.csail.mit.edu/tds/papers/Lynch/tcs75.pdf#page=1）、出版方题录（https://www.sciencedirect.com/science/article/pii/030439757590016X）
+E177	177、519	8.4.1 末条书目	27	30	139	150	Springer，卷 II（https://link.springer.com/book/10.1007/978-3-642-75357-2）、出版社第一卷题录（https://link.springer.com/book/10.1007/978-3-642-79235-9）
+E178a	178	8.4.6，Cook 的论文	27	30	139	150	Cook 论文首页（https://www.cs.toronto.edu/~sacook/homepage/1971.pdf）
+E178e	178、207、487	8.4.6、9.5.1、19.4.1，Karp 论文所在文集	27	30	139	150	出版者所载卷目（https://link.springer.com/book/10.1007/978-1-4684-2001-2）、馆藏题录（https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809802419922）
+E178b	178	8.4.6，Levin 的论文	28	31	139	150	Math-Net.Ru，ppi914（https://www.mathnet.ru/eng/ppi914）
+E178d	178	8.4.7，Goldschlager 论文	28	31	140	151	ACM 原刊（https://doi.org/10.1145/1008354.1008356）
+E178c	178	8.4.7(b) 的文献归属	28	31	140	151	Dymond、Cook（https://www.sciencedirect.com/science/article/pii/0890540189900096），Barrington 等，脚注 2（https://doi.org/10.1109/CCC.1999.766259）及Limaye 等，ECCC 稿定理 17（https://www.cse.iitm.ac.in/~jayalal/research/papers/mpcvp/MPCVP-ECCC.pdf#page=20）
+E179a	179	8.4.9，Sipser 论文	28	31	140	151	论文第 603 页（https://www.cs.princeton.edu/courses/archive/spring09/cos522/SipserNP.pdf#page=1）
+E179b	179	8.4.10，关于 PROLOG 的短文	28	31	141	152	EATCS 目录（https://dblp.uni-trier.de/db/journals/eatcs/eatcs26.html）
+E179	179	8.4.10，PROLOG 一句	28	31	141	152	
+E180a	180	8.4.13 的引用	28	31	141	152	
+E180b	180	8.4.13 的类名	28	31	141	152	Immerman，1982 年会议版，定理 1（https://people.cs.umass.edu/~immerman/pub/RelationalQueriesSTOC82.pdf#page=3）
+E183	183–184	命题 9.3	29	32	143	154	参照 Niemelä 补表（1999）
+E184	184	2SAT 之前的括注	29	32	144	155	参照 Niemelä 补表（1999）
+E185	185	定理 9.1 的推论	29	32	145	156	参照 Niemelä 补表
+E186	186–187	定理 9.2，MAX2SAT 的输入	29	32	146	157	
+E186a	186	定理 9.2 证明，三个变量全真时	29	32	146	157	Niemelä 补表（1999）
+E187	187–188	定理 9.3，从短子句到 NAESAT	29	32	147	158	
+E191a	191–192	定理 9.5 的归约	29	32	149	160	
+E191b	191–193	定理 9.5 至定理 9.6，图的类型	30	33	150	161	
+E193a	193	引理 9.1 后的旁证	30	33	151	162	
+E193b	193	定理 9.6 证明	30	33	151	162	
+E198	198	定理 9.8，正向证明末句	30	33	155	166	
+E199	199	定理 9.9 证明起首	30	33	156	167	
+E200	200	定理 9.9 证明，变量装置	30	33	156	167	
+E201	201–202	集合覆盖的整数规划	30	33	157	168	
+E202	202	背包问题的优化版	30	33	158	169	参照 Niemelä 补表（1999）
+E203a	203	定理 9.10 的初步二进制方案	31	34	158	169	参照 Niemelä 补表（1999）
+E203b	203	命题 9.4，动态规划的初值	31	34	159	170	参照 Niemelä 补表
+E203c	203	命题 9.4 的运行代价	31	34	159	170	
+E204	204–205	定理 9.11，第一次出现的定义	31	34	160	171	
+E205	205	定理 9.11，单箱余数	31	34	160	171	
+E207a	207	9.5.1，Karp 论文所证结果	31	34	161	172	Karp 原刊，第 93–95 页（https://link.springer.com/chapter/10.1007/978-1-4684-2001-2_9）、重印本第 232–234 页及归约图（https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Karp.pdf#page=14）
+E207b	207	9.5.1，Johnson 专栏	31	34	161	172	DBLP，第 2 卷目录（https://dblp.uni-trier.de/db/journals/jal/jal2.html）
+E208a	208	9.5.8 起首	31	34	162	173	
+E208b	208	9.5.8(a)	31	34	162	173	
+E208d	208	9.5.8，Papadimitriou 与 Yannakakis 论文	32	35	162	173	IEEE 原刊（https://ieeexplore.ieee.org/document/336545/）、第 8 届会议目录（https://dblp.uni-trier.de/db/conf/coco/coco93.html）
+E208c	208	9.5.10(b)、(c)	32	35	163	174	
+E209a	209	9.5.12，末段书目及历史说明	32	35	163	174	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0132072），Prömel 与 Steger（https://link.springer.com/book/10.1007/978-3-322-80291-0）
+E209b	209	9.5.12，欧氏版本的分类	32	35	163	174	原论文摘要（https://epubs.siam.org/doi/10.1137/0132072），同作者的几何问题论文（https://www.math.ucsd.edu/~ronspubs/76_01_np_geometry.pdf）
+E209c	209	9.5.13	32	35	163	174	
+E210a	210	9.5.15(c) 文献	32	35	164	175	Itai、Papadimitriou 与 Szwarcfiter（https://doi.org/10.1137/0211056）
+E210b	210	9.5.15(d)	32	35	164	175	Papadimitriou，第 239 页（https://doi.org/10.1016/0304-3975(77)90012-3）及Garey、Graham、Johnson，第 11 页（https://mathweb.ucsd.edu/~ronspubs/76_01_np_geometry.pdf#page=2）
+E210c	210	9.5.16 文献	32	35	164	175	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0211025）
+E211	211	9.5.19 附带说明	33	36	165	176	
+E213a	213	9.5.26(a)	33	36	166	177	
+E213c	213	9.5.27(a) 后的完美消去序	33	36	166	177	
+E214	214	9.5.28，四色定理文献	33	36	167	178	Haken 书目第 18、19 项（https://celebratio.org/Haken_W/article/740/）
+E215a	214–215	9.5.29(f) 和 (g) 的分类	33	36	168	179	
+E215b	215	9.5.29(f) 的图子式定义	33	36	168	179	
+E215c	215	9.5.30(a)	33	36	168	179	
+E215d	215	9.5.30(b) 的提示	34	37	169	180	
+E216a	216	9.5.31 末段的 NUM	34	37	169	180	
+E216b	216	9.5.32(c)，Garey、Johnson 论文	34	37	169	180	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0204035）
+E217	217	9.5.34 第一篇论文	34	37	170	181	DBLP 论文记录（https://www.sigmod.org/publications/dblp/db/journals/jacm/Papadimitriou81.html）
+E218	218	9.5.34(c) 的括注	34	37	171	182	
+E219	219	10.1 首段	35	38	172	183	
+E220	220	讨论短证明的一段	35	38	173	184	参照 Niemelä 补表（1999）
+E221a	220–221	例 10.2，合数和非素数	35	38	173	184	
+E221b	221	10.1 末段的网络	35	38	174	185	参照 Niemelä 补表（1999）
+E222a	221–222	10.1 末段的最大流最小割对偶	35	38	174	185	参照 Niemelä 补表（1999）
+E222b	222–223	定理 10.1	35	38	174	185	
+E223c	223	说明 91 的例子	35	38	175	186	Niemelä 补表
+E223a	223	Pratt 定理的证书长度及式 (1)	35	38	175	186	
+E223b	223	式 (1) 后第一句	36	39	175	186	
+E224a	224	Pratt 定理证明末段	36	39	176	187	
+E224b	224	模素数的原根，Φ 的范围	36	39	176	187	
+E227a	227	引理 10.4 后，计数 R(k)	36	39	178	189	
+E227b	227	命题 10.3 前，原根的推广定义	36	39	178	189	
+E228	228–229	例 10.4，第二次二分询问	36	39	179	190	参照 Niemelä 补表（1999）
+E229	228–229	例 10.4，最优值给定后的禁边	36	39	180	191	
+E230	230	定理 10.2 前，函数归约的封闭性	36	39	180	191	
+E232a	232	例 10.6 迭代估计	37	40	182	193	
+E232b	232	例 10.7，困难性类别	37	40	182	193	
+E236a	236	10.4.2	37	40	185	196	参看D. S. Johnson，1990 年，第 90 页（https://www.dbai.tuwien.ac.at/staff/pichler/complexity/johnson1990.pdf#page=23）
+E236e	236	10.4.2 题后举例	37	40	185	196	Johnson，手册第 2 章，第 90 页（https://www.dbai.tuwien.ac.at/staff/pichler/complexity/johnson1990.pdf#page=23）
+E236b	236	10.4.4，归结深度的递推	37	40	185	196	
+E236c	236	10.4.5，对偶性定义	37	40	185	196	
+E236d	236	10.4.5(b) 的最优性证书	37	40	186	197	
+E237a	237	10.4.6	37	40	186	197	
+E237b	237	10.4.7、10.4.8，运算的定义域	38	41	186	197	
+E239a	239	10.4.14，Schnorr 的论文	38	41	187	198	ICALP 1976 目录（https://dblp.dagstuhl.de/db/conf/icalp/icalp76.html）
+E239b	239	10.4.17，局部搜索论文	38	41	187	198	STOC 书目（https://ftp.math.utah.edu/pub/tex/bib/stoc1990.pdf）
+E239c	239、521	10.4.17，神经计算专著	38	41	187	198	出版者书目（https://www.routledge.com/Introduction-To-The-Theory-Of-Neural-Computation/Hertz-Krogh-Palmer/p/book/9780201515602）
+E239d	239–240	10.4.19，EQUAL OUTPUTS 的输入	38	41	188	199	
+E240	240	10.4.19(b)	38	41	188	199	
+E241	241	11.1 首段，完美匹配	39	42	189	200	
+E242	242	图 11.1 前的 Gaussian 消元	39	42	190	201	
+E243b	242–243	图 11.1 后，单项式系数	39	42	190	201	
+E243a	243	图 11.2，右下角	39	42	190	201	
+E244	244–245	匹配算法的取样区间	39	42	191	202	
+E245a	245	独立重复的解释	39	42	192	203	
+E245b	245–246	随机游走伪代码末行	39	42	192	203	
+E246a	246	第一段，指数时间成功率	39	42	192	203	参照 Niemelä 补表（1999）
+E246b	246–247	定理 11.1 证明，t(i)	40	43	193	204	参照 Niemelä 补表
+E247a	247	引理 11.2	40	43	194	205	
+E247b	247	Fermat 检验	40	43	194	205	
+E248a	247–248	图 11.3 的比例	40	43	195	206	参照杜克表，本次另核图表
+E248b	248–249	模素数的平方根及引理 11.3	40	43	195	206	
+E249a	249	引理 11.4、11.5 的素数条件	40	43	195	206	
+E249b	249	引理 11.4 末句	40	43	196	207	
+E250a	250	图 11.4 的第八个位置	40	43	196	207	
+E250b	250	式 (1) 上下的两个等差和	40	43	197	208	
+E251	251	引理 11.6(c)	41	44	197	208	
+E252a	252	Euclid 算法首句	41	44	198	209	参照 Niemelä 补表（1999）
+E252b	252	引理 11.7 前后	41	44	198	209	
+E252c	252	引理 11.8 证明，第一种情形	41	44	198	209	
+E252d	252–253	引理 11.8 证明，含平方因子时	41	44	199	210	
+E254a	253–254	定义 11.1 后，模拟非二进随机选择	41	44	200	211	
+E254b	254–255	RP 放大的末段	41	44	200	211	
+E255	255–256	句法类的通用完备语言	41	44	201	212	
+E257b	257–258	偏硬币的例子	41	44	202	213	参照 Niemelä 补表（1999）
+E258a	258	引理 11.9 证明开头	42	45	203	214	
+E258b	258–259	Chernoff 界的推论及 BPP 放大	42	45	203	214	
+E259a	259	定义 11.2 后，关于重复运行的引用	42	45	204	215	
+E259b	259	RP 包含于 BPP	42	45	204	215	
+E261	261	例 11.2，物理随机源	42	45	205	216	
+E262	262	例 11.2，唯一满足赋值与指数时间	42	45	206	217	
+E263	263	定义 11.3，叶概率求和	42	45	207	218	
+E264b	264–266	定理 11.4，块长	42	45	207	218	
+E264c	264	定理 11.4 证明，第一块的偏差	42	45	208	219	Niemelä 补表（1999）
+E265a	264–265	定理 11.4，测试序列与表决	42	45	208	219	
+E265b	265	引理 11.10 及平方展开	43	46	209	220	
+E266a	266	引理 11.11 证明	43	46	209	220	
+E266b	266–267	定理 11.4 末段的偏差与概率乘积	43	46	210	221	
+E268	268	命题 11.2 证明	43	46	211	222	
+E269	269	例 11.3（续）	43	46	212	223	参照 Niemelä 补表
+E270	270–271	定理 11.6 的断言和并集界	43	46	213	224	
+E272a	242、272	11.1 的消元说明及 11.5.3(a)	43	46	214	225	
+E272b	272	11.5.5	43	46	214	225	
+E273a	273	11.5.6	44	47	215	226	
+E273d	273	11.5.7 三篇论文的起讫页	44	47	215	226	JACM 第 27 卷（https://dblp.org/db/journals/jacm/jacm27.html）、SIAM J. Comput. 第 6 卷（https://dblp.org/db/journals/siamcomp/siamcomp6.html）、STOC 1987（https://dblp.org/db/conf/stoc/stoc87.html）
+E273b	273–274	11.5.7 与 11.5.10(b)	44	47	215	226	Miller 原文第 302、306 页（https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf#page=3）、剑桥讲义定理 2.2（https://www.dpmms.cam.ac.uk/study/II/NumberTheory/2008-2009/hangzhou.pdf#page=4）、Conrad 讲义第 4 页（https://kconrad.math.uconn.edu/blurbs/ugradnumthy/millerrabin.pdf#page=4）
+E273c	273	11.5.8(a) 提示	44	47	216	227	
+E274a	274	11.5.9	44	47	216	227	
+E274b	274	11.5.10 起首	44	47	216	227	
+E274d	274	11.5.10(c) 末括注	44	47	216	227	印度统计研究所讲义第 14 页（https://www.isibang.ac.in/~sury/qrl4.pdf#page=14）
+E274c	274	11.5.11 的引文	44	47	216	227	Gill 的原刊记录（https://doi.org/10.1137/0206049）
+E275a	275	11.5.17	45	48	217	228	
+E275b	275	11.5.19、11.5.20，年份与副题	45	48	217	228	Zachos（https://dblp.uni-trier.de/rec/journals/jcss/Zachos88.html），Blum（https://dblp.org/pid/b/ManuelBlum.html）、1984 年会议目录（https://dblp.org/db/conf/focs/focs84.html）
+E275c	275	11.5.20，两个独立弱源	45	48	217	228	Vazirani，1985，第 366–367 页（https://people.eecs.berkeley.edu/~vazirani/pubs/2com.pdf）
+E275d	275	11.5.20，四篇文献的题名	45	48	218	229	NIST 书目（https://xlinux.nist.gov/dads/HTML/vonNeumannCoinFlip.html）、STOC 1985 作者稿（https://people.eecs.berkeley.edu/~vazirani/pubs/2com.pdf）、FOCS 1985（https://www.computer.org/csdl/proceedings/1985/focs/12OmNBaT5ZG）、FOCS 1991（https://dblp.org/db/conf/focs/focs91.html）
+E276a	276	11.5.21 第一条文献	45	48	218	229	FOCS 1982 目录（https://dblp.dagstuhl.de/db/conf/focs/focs82.html）
+E276c	276	11.5.22，Pippenger 与 Fischer 的论文	45	48	218	229	MIT 书目（https://projects.csail.mit.edu/jacm/References/pippengerf1979%3A361.html）、论文题录（https://scholarship.claremont.edu/hmc_fac_pub/597/）
+E276b	276	11.5.22	45	48	218	229	
+E277	277	11.5.24(c)	45	48	219	230	
+E277a	277	11.5.26，出版地与手册卷号	46	49	219	230	馆藏书目（https://catalog.library.tamu.edu/Record/in00000602791）、MIT Press 卷目（https://mitpress.mit.edu/9780262220385/handbook-of-theoretical-computer-science-volume-a/）
+E278a	278	11.5.27，式 (1) 后	46	49	220	231	
+E278b	278	11.5.27，启发式微分方程	46	49	220	231	
+E278c	278	11.5.27(c)	46	49	220	231	
+E279	279–280	12.1，一次一密的密钥	47	50	221	232	
+E282a	282	例 12.3，输入范围	47	50	223	234	RFC 8017，第 5.1.1 节（https://www.rfc-editor.org/rfc/rfc8017.html#section-5.1.1）
+E282b	282–283	例 12.3 及其后一段	47	50	223	234	密钥字母参照 Niemelä 补表（1999）
+E283	283–286	例 12.3 的结语与陷门的说明	47	50	224	235	
+E284a	283–284	定理 12.1	47	50	224	235	参照 Niemelä 补表（1999）
+E284b	281、284	定义 12.1(i) 与定理 12.1 的有限短串	47	50	225	236	
+E285	284–285	语义类的括注	47	50	225	236	
+E287	287	随机化加密的消息代表范围	48	51	226	237	
+E289a	289	纸牌协议开头的条件 (iii)	48	51	228	239	Niemelä 补表（1999）
+E289	289	纸牌协议，密钥条件	48	51	228	239	
+E290	290–291	定义 12.3 和例 12.4 的消息次序与轮数	48	51	230	241	
+E291	291	例 12.4 末段的第二个图	48	51	230	241	
+E292a	292	三着色协议的编码	48	51	231	242	参照 Niemelä 补表
+E292b	292–293	三着色协议的可靠性与零知识结论	48	51	231	242	Cornell 零知识证明讲义（https://www.cs.cornell.edu/courses/cs6810/2009sp/scribe/lecture18.pdf）
+E294a	294	12.3.1，Diffie 与 Hellman 论文	48	51	232	243	IEEE 原刊（https://doi.org/10.1109/TIT.1976.1055638）
+E294c	294	12.3.1，手册卷号	48	51	232	243	MIT Press 卷目（https://mitpress.mit.edu/9780262220385/handbook-of-theoretical-computer-science-volume-a/）
+E294b	294	12.3.2，(a)、(b) 之间	49	52	232	243	
+E295a	295、520	12.3.3 的书目和作者索引	49	52	232	243	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0217018）
+E295d	295、453	12.3.3、18.3.6，Cai 与 Hemachandra 论文	49	52	233	244	Springer 论文题录（https://link.springer.com/chapter/10.1007/BFb0028987）、会议卷册（https://link.springer.com/book/10.1007/BFb0028968）
+E295b	295、519–520	12.3.4 的书目和作者索引	49	52	233	244	DBLP 题录（https://dblp.org/rec/journals/siamcomp/AlexiCGS88）
+E295c	295	12.3.5，Blum 与 Micali 的论文	49	52	233	244	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0213053）
+E296	296	12.3.5，Yao 的题名	49	52	233	244	FOCS 1982 题录（https://dblp.org/rec/conf/focs/Yao82a.html）
+E296a	296	12.3.6，Mental Poker 所在文集	49	52	233	244	出版社章节题录（https://link.springer.com/chapter/10.1007/978-1-4684-6686-7_5）、编者说明（https://link.springer.com/book/10.1007/978-1-4684-6686-7）
+E297a	297	12.3.9(b) 的论文题名	49	52	234	245	原刊题录（https://www.sciencedirect.com/science/article/abs/pii/002001909290029U）
+E297	297	12.3.9(a)	49	52	234	245	
+E298a	297–298	12.3.10，分布和空串	49	52	235	246	
+E298b	298	12.3.10(a)	49	52	235	246	
+E298c	298	12.3.10，Gurevich 的论文题名	50	53	236	247	作者成果表（https://www.microsoft.com/en-us/research/publication/matrix-decomposition-problem-complete-average-case/）
+E298d	298、522	12.3.10 末条书目与作者索引	50	53	236	247	ACM 论文题录（https://doi.org/10.1145/129712.129774）、会议目录（https://dblp.dagstuhl.de/db/conf/stoc/stoc92.html）
+E300	300	定义 13.1 及其后	51	54	237	248	
+E301	301	顶点覆盖贪心法	51	54	238	249	参照 Niemelä 补表
+E302	302	定理 13.2 前后的期望法与误差界	51	54	239	250	
+E303	303	局部改进的一般说明	51	54	240	251	
+E304	304–305	定理 13.4 证明	51	54	241	252	
+E305	305	旅行商特例	51	54	242	253	参照 Niemelä 补表（1999）
+E306a	306	定理 13.5，背包最小重量表	51	54	242	253	参照 Niemelä 补表
+E306c	306	定理 13.5 证明，下界 V	52	55	243	254	Niemelä 补表（1999）
+E306b	306	定理 13.5 末段	52	55	243	254	
+E307a	307	定义 13.3 后	52	55	243	254	
+E307b	307	引理 13.1 证明	52	55	244	255	
+E307c	307–308	定理 13.6 的假设和复杂性	52	55	244	255	参照 Niemelä 补表（1999）
+E308	308	定理 13.6 后两段	52	55	245	256	参照 Niemelä 补表
+E309	309	定义 13.4，回顾函数问题归约	52	55	245	256	
+E310a	310	例 13.1 的反方向	52	55	246	257	
+E310b	310	命题 13.1 的证明	53	56	246	257	参照 Niemelä 补表（1999）
+E311	310–311	命题 13.2 的假设及证明末式	53	56	247	258	参照 Niemelä 补表（1999）
+E312	312–313	例 13.2 的 MAX2SAT 表示	53	56	248	259	
+E313	313	例 13.2 的有界度独立集	53	56	248	259	
+E314	314	定理 13.8 后的推广	53	56	249	260	
+E314a	314	定理 13.9 证明首句	54	57	250	261	Niemelä 补表（1999）
+E315a	315	定理 13.9 的证明	54	57	250	261	
+E315b	315–316	蕴涵圈的反例	54	57	251	262	
+E316a	316	定义 13.6	54	57	251	262	
+E316b	316	放大器的大小和误差计算	54	57	251	262	
+E317a	317	定义 13.7	54	57	252	263	
+E317b	317	由扩张图到放大器的段落	54	57	252	263	
+E317c	317–318	引理 13.2 证明的计数	55	58	252	263	
+E317d	317–318	引理 13.2，取 δ=1/10,k=8	55	58	253	264	
+E318	318	引理 13.2' 的出处	55	58	254	265	参照 Niemelä 补表（1999）
+E318a	318	定理 13.11(b) 证明末句	56	59	255	266	Niemelä 补表（1999）
+E319	319	定理 13.11(e)，最后一句	56	59	255	266	
+E320a	319–320	命题 13.4 的逆向	56	59	256	267	
+E320b	320	定义 13.8 与定理 13.12	56	59	256	267	Arora 等，1992，会议论文（https://people.csail.mit.edu/madhu/papers/1992/almss-conf.pdf）
+E320c	320	定义 13.8 后的脚注	57	60	257	268	
+E323a	323	13.4.1(a)、(c)	57	60	259	270	
+E323c	323	13.4.1，Chvátal 论文	57	60	259	270	期刊题录（https://pubsonline.informs.org/doi/10.1287/moor.4.3.233）
+E323d	323	13.4.1，Lund 与 Yannakakis 的页码	57	60	259	270	MIT 书目（https://projects.csail.mit.edu/jacm/References/lundy1994%3A960.html）
+E323e	323	13.4.1 末，集合覆盖的对数下界	57	60	259	270	1993 年原文（https://courses.cs.tau.ac.il/368-1118/06a/urinadav/discrete06a/exercises/p286-lund.pdf#page=6）、Dinur 与 Steurer，推论 1.5（https://arxiv.org/pdf/1305.1979#page=4）
+E323b	323	13.4.3	57	60	259	270	
+E324a	323–324	13.4.4 的定义与 (b)	57	60	260	271	
+E324b	324	13.4.5(a)	58	61	260	271	
+E324c	324–325	13.4.6，舍入和模式	58	61	260	271	
+E325d	325	13.4.7，无向核	58	61	261	272	
+E325a	325	13.4.8，度量 TSP	58	61	261	272	原报告题名页（https://www.ibr.cs.tu-bs.de/courses/ss21/na/uebungen/ADA025602.pdf#page=3）
+E325b	325–326	13.4.8(d) 前的 MAXSAT 提示	58	61	261	272	
+E325c	325–326	13.4.8(d)、13.4.9(a) 的成员资格	58	61	261	272	旅行商原论文（https://doi.org/10.1287/moor.18.1.1），Khanna 等关于 E-归约的定义 3、第 3 节及定理 4（https://people.csail.mit.edu/madhu/papers/1994/kmsv-journ.pdf#page=5）
+E326a	326	13.4.8(d) 文献介绍	58	61	262	273	Papadimitriou 与 Yannakakis，1993（https://doi.org/10.1287/moor.18.1.1）
+E326b	326、523	13.4.9(b) 文献	59	62	262	273	Algorithmica 原刊（https://doi.org/10.1007/BF01187035）
+E326c	326	13.4.10，Kann 的博士论文	59	62	262	273	学位论文题名页（https://www.csc.kth.se/~viggo/papers/phdthesis.pdf#page=1）
+E327c	327	13.4.12，Gabber 与 Galil 的论文	59	62	262	273	JCSS 论文（https://www.sciencedirect.com/science/article/pii/0022000081900404）
+E327a	327	13.4.13(b) 的提示	59	62	263	274	
+E327b	327–328	13.4.14，类的等价	59	62	263	274	Arora 等，1992 年，定义 1.1–1.2（https://people.seas.harvard.edu/~madhusudan/papers/1992/almss-conf.pdf#page=2）
+E328	327–328	13.4.14(b) 的数位约定及脚注	59	62	264	275	
+E329a	329–330	14.1 第二段及图 14.1(c)	60	63	265	276	
+E332a	332	式 (3) 后的续文	60	63	267	278	
+E332b	331–332	定理 14.1 末两段	60	63	267	278	
+E333	333–334	例 14.3 路径后的度数	60	63	269	280	
+E335a	335	定理 14.2 证明首句	60	63	270	281	
+E335b	335–336	定理 14.2 证明所引定义分项	60	63	271	282	
+E336	336	一元语言的密度上界	60	63	271	282	
+E337	337	定理 14.3 第二段伪代码末三行	60	63	272	283	
+E338a	338	定理 14.3 的计时变量和键数	61	64	272	283	
+E338b	338–339	定理 14.3 构造反链 T	61	64	273	284	
+E341a	341	定理 14.5 对长串的回答	61	64	275	286	
+E341b	341–342	定理 14.5 的查询总数	61	64	275	286	
+E344	344	14.4 首个完整段落	61	64	277	288	
+E346a	345–346	引理 14.2 的归纳步	61	64	278	289	
+E346b	346–348	摘花、近似 AND 与引理 14.4	61	64	279	290	
+E346c	346	近似 AND 的定义式	61	64	279	290	
+E347a	347	引理 14.3 前 AND 的第二种错误	62	65	279	290	
+E347b	347–348	引理 14.3 条件概率式后	62	65	280	291	
+E348a	347–348	引理 14.3，摘花的计数	62	65	280	291	
+E348b	348–349	引理 14.4 及证明收尾的组合数	62	65	281	292	
+E349a	349	引理 14.5	62	65	281	292	
+E349b	349	定理 14.6 收尾的两处下界	62	65	281	292	
+E350a	350	14.5.2 题干的“即”	62	65	282	293	
+E350c	350	14.5.2，Landweber 等论文	62	65	282	293	期刊题录（https://dblp.org/rec/journals/tcs/LandweberLR81.html）
+E350b	350–351	14.5.4 同构猜想	63	66	283	294	
+E350d	350	14.5.4，Berman 与 Hartmanis 的论文	63	66	283	294	SIAM 原刊（https://epubs.siam.org/doi/10.1137/0206023）
+E351a	351	14.5.4，Mahaney 论文	63	66	283	294	原刊题录（https://www.sciencedirect.com/science/article/pii/0022000082900022）
+E351b	351	14.5.4，Berman 会议文献	63	66	283	294	LNCS 62 卷目录（https://link.springer.com/book/10.1007/3-540-08860-1）、ICALP 1978 会议目录（https://dblp.uni-trier.de/db/conf/icalp/icalp78.html）
+E351	351	14.5.7 Bennett、Gill 论文	63	66	283	294	SIAM（https://epubs.siam.org/doi/10.1137/0210008），DBLP（https://dblp1.uni-trier.de/rec/journals/siamcomp/BennettG81.html）
+E352	352	14.5.7 的续文	63	66	284	295	SIAM（https://epubs.siam.org/doi/10.1137/0210008）
+E352b	352	14.5.7 Fenner 等会议论文	63	66	284	295	IEEE 目录（https://www.computer.org/csdl/proceedings/1992/focs/12OmNBqMDAX），Fenner 书目（https://cse.sc.edu/~fenner/papers/index.html）
+E352c	352	14.5.8，空间受限计算的相对化	63	66	284	295	作者存档（https://userpages.cs.umbc.edu/chang/papers/log/l-book.pdf）、作者履历（https://www.cs.cornell.edu/people/hartmanis/HARTMANIS%20CV_08-05.pdf#page=11）
+E353a	353	14.5.11 Boppana、Sipser 一章	63	66	285	296	手册目录（https://dblp.org/db/books/collections/leeuwen90.html）
+E353b	353	14.5.11 匹配例	63	66	285	296	
+E353c	353–354	14.5.12 隔离集定义	64	67	285	296	Paul 等原文（https://trotter.math.gatech.edu/papers/34.pdf）
+E354a	354	14.5.13 第二段	64	67	286	297	Yannakakis，第 445–446 页（https://www.sciencedirect.com/science/article/pii/002200009190024Y）
+E354b	354	14.5.13 Yannakakis 论文	64	67	286	297	期刊记录（https://www.sciencedirect.com/science/article/pii/002200009190024Y）
+E355	355	14.5.13 首段末	64	67	286	297	
+E360	360	15.1 矩阵乘法末段处理器下标	65	68	290	301	
+E361a	361	15.1 第三段的并行时间下界	65	68	290	301	
+E361b	361	处理器轮班倒数第二段	65	68	290	301	
+E362	362	固定处理器数首段	65	68	291	302	
+E363a	363	算术运算第一行求和式	65	68	292	303	
+E363b	363	前缀和第二段	65	68	292	303	
+E363c	363–364	二进制加法跨页处	65	68	292	303	
+E364a	364	式 (2) 后两处前缀向量列	66	69	293	304	
+E364b	364	二进制乘法的六个加数	66	69	293	304	
+E365a	365	以二代三	66	69	293	304	
+E365b	365	三元组迭代的规模	66	69	294	305	
+E365c	365	最大流第二段	66	69	294	305	
+E366a	366	旅行商问题的等式	66	69	294	305	
+E366b	366	旅行商问题等式后的推断	66	69	294	305	
+E367a	367	式 (4) 后的截断与幂	66	69	296	307	
+E367b	367	最后一个行间式	67	70	296	307	
+E367c	367	末段有关常数项的括注	67	70	296	307	
+E369a	369	行列式算法第一阶段	67	70	297	308	
+E369b	369	整数系数的位长及总工作	67	70	297	308	
+E369c	369	15.2 第 2、3 段回指	67	70	298	309	参照 Niemelä 补表
+E369d	369、371、373	奇数页眉	67	70	298	309	
+E370	370	例 15.2 两处的参数	67	70	298	309	
+E372	372	定义 15.2 程序族	67	70	299	310	
+E372a	372	定义 15.2，共同写入段	68	71	300	311	
+E372b	372、374–375	定义 15.2 末段和定理 15.2	68	71	300	311	
+E373a	373	定理 15.1 的处理器数	68	71	300	311	
+E373b	373–374	定理 15.1 证明中的分层	68	71	300	311	
+E374d	374	页首，定理 15.1 证明末句	68	71	301	312	
+E374a	374	定理 15.2 的界函数	68	71	301	312	
+E374c	374	格局的地址和内容	68	71	302	313	Niemelä 补表
+E374b	374	格局编码的位数	69	72	302	313	
+E375a	374–375	定理 15.2 单步规模及定理中的 k	69	72	303	314	
+E375b	375–376	类 NC 和 NC_j 的两个定义式	69	72	304	315	
+E377	377	15.3 本页首段及定理 15.4 前对 MAX FLOW (D) 的说明	69	72	305	316	参照 Niemelä 补表
+E379	379	图 15.2 及证明中的回源弧	69	72	305	316	
+E379a	379–381	定理 15.4，满门、空门和标准流	69	72	306	317	
+E380	380–381	定理 15.4 割的分类 (a)	69	72	307	318	
+E381a	380–381	定理 15.4 证明最后一段	70	73	307	318	
+E382a	382	最小权完美匹配，边权的取值范围	70	73	308	319	
+E382	382	删去指定边的两个端点后求权	70	73	309	320	
+E383	383	引理 15.1 的证明，定义临界差值时	70	73	309	320	
+E384	383–384	小容量首段	70	73	310	321	
+E384a	384	图 15.4 后首段，回边方向	70	73	310	321	
+E385a	385	15.5.2 Karp、Ramachandran 书目	70	73	311	322	手册目录（https://dblp.org/db/books/collections/leeuwen90.html），出版方（https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780444880710500229）
+E385b	385	15.5.2 Chistov 论文	70	73	311	322	论文集目录（https://link.springer.com/book/10.1007/BFb0028784）
+E385c	385	15.5.2 Leighton 书名、出版者	71	74	312	323	出版方记录（https://shop.elsevier.com/books/introduction-to-parallel-algorithms-and-architectures/leighton/978-1-4832-0772-8）
+E386a	386	15.5.4，Spira 论文	71	74	312	323	CCC 2023 论文文献 28（https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2023.28）、1971 年会议录（https://books.google.com/books/about/Proceedings_Fourth_Hawaii_International.html?id=Y0zVjwEACAAJ）
+E387a	387	15.5.6(c) Stockmeyer、Vishkin 论文	71	74	313	324	SIAM（https://epubs.siam.org/doi/10.1137/0213027）
+E387	387	15.5.6 奇偶语言前的括注	71	74	313	324	
+E387b	387	15.5.6 末项书目	71	74	313	324	出版方书目（https://www.routledge.com/Introduction-To-The-Theory-Of-Neural-Computation/Hertz-Krogh-Palmer/p/book/9780201515602）
+E388a	388	15.5.8，Dymond 与 Ruzzo 的论文	71	74	314	325	会议目录（https://dblp.org/db/conf/icalp/icalp86.html）
+E388b	388	15.5.9(b)，提示首句	71	74	314	325	
+E388c	388	15.5.10，Pratt、Stockmeyer 的论文	71	74	314	325	期刊题录（https://www.sciencedirect.com/science/article/pii/S0022000076800372）
+E389a	389	15.5.10，Trahan 等论文	71	74	314	325	作者所在校题录（https://repository.lsu.edu/eecs_pubs/1773/）
+E389b	389	15.5.10，Dymond 与 Cook 论文	71	74	314	325	IEEE 会议论文（https://doi.org/10.1109/SFCS.1980.22）
+E389	389	15.5.10 手册两条书目	72	75	315	326	手册目录（https://dblp.org/db/books/collections/leeuwen90.html）、出版者所列第 1 章（https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780444880710500060）
+E390a	389–390	15.5.12 算法与论文的区别	72	75	315	326	Luby 原文（https://www.cs.cmu.edu/~guyb/paralg/papers/Luby86.pdf）
+E390b	390	15.5.12，Luby 两篇论文	72	75	316	327	SIAM 1986（https://epubs.siam.org/doi/10.1137/0215074）、FOCS 1988（https://dblp.org/db/conf/focs/focs88.html）
+E391a	390–391	15.5.13 比较器的线和扇出	72	75	316	327	Mayr 与 Subramanian（https://www.sciencedirect.com/science/article/pii/002200009290024D）
+E391d	391	15.5.13(c) 后的并行求值界	72	75	316	327	Mayr 与 Subramanian，1992，第 312 页（https://www.sciencedirect.com/science/article/pii/002200009290024D）
+E391b	391	15.5.14 第一条书目	72	75	316	327	期刊原文（https://www.sciencedirect.com/science/article/pii/0304397582900925）
+E391e	391	15.5.15，Cook 论文	72	75	317	328	STOC 1973（https://dblp.org/db/conf/stoc/stoc73.html）、期刊原文（https://www.sciencedirect.com/science/article/pii/S0022000074800462）
+E391c	391	15.5.15 Jones、Laaser 论文	72	75	317	328	期刊记录（https://www.sciencedirect.com/science/article/pii/0304397576900682）
+E392a	392	15.5.16 的限制 (1)	73	76	317	328	
+E392b	392	15.5.17(b) 会议条目	73	76	317	328	会议论文（https://doi.org/10.1109/SFCS.1989.63493），会议目录（https://dblp.org/db/conf/focs/focs89.html）
+E392c	392	15.5.18 Karloff 论文	73	76	318	329	期刊目录（https://dblp.dagstuhl.de/db/journals/combinatorica/combinatorica6.html）
+E393c	392–393	15.5.19 开头与 (a)(2)	73	76	318	329	
+E393a	393	15.5.19，Yao 论文	73	76	318	329	ACM 原文（https://doi.org/10.1145/800135.804414）
+E393	393	15.5.19 的 VLSI Theory 书目	73	76	318	329	手册目录（https://dblp.org/db/books/collections/leeuwen90.html）
+E393b	393	15.5.19(c) 后的通信模型	73	76	319	330	Papadimitriou 与 Sipser，1984，模型、非确定性协议两节及定理 3（https://www.sciencedirect.com/science/article/pii/0022000084900692）
+E394a	394	15.5.19(d) 的退化情形	74	77	319	330	
+E394b	394	15.5.19(d) 后第一篇论文	74	77	319	330	Claremont 记录（https://scholarship.claremont.edu/hmc_fac_pub/648/）
+E398a	398	16.1 并行计算论题的推广	75	78	321	332	
+E398b	398	首段的工作量指数	75	78	322	333	
+E398c	398	定理 16.3 证明	75	78	322	333	
+E398d	398	16.1 页末的完备性断言	75	78	322	333	
+E399a	399	Krom 句子前的交叉引用	75	78	323	334	
+E399b	399	页眉	75	78	323	334	
+E399c	399	16.2 节开头	75	78	323	334	
+E401a	401	定理 16.5 第二方向	75	78	324	335	
+E401b	401	定理 16.5 电路的步号和边界	76	79	324	335	
+E401c	401–402	随机化对数空间的定义	76	79	325	336	
+E402	402–404	引理 16.1、偏差量与返回时间	76	79	325	336	
+E403a	403	引理 16.1 正负偏差选点	76	79	326	337	
+E403b	403	引理之后的收敛及返回时间	76	79	326	337	
+E403c	403–404	沿路径等待下一条边	77	80	327	338	
+E404	404	定理 16.6 末尾的程序和概率	77	80	327	338	
+E406a	406	16.4.3 定义深度	77	80	329	340	
+E406b	406	16.4.3(c) 宽度刻画	77	80	329	340	
+E406d	406、521	16.4.4 两篇论文及作者索引	77	80	329	340	第一篇原刊（https://link.springer.com/article/10.1007/BF01683259）、第二篇作者存档（https://www.cs.utoronto.ca/~sacook/homepage/cook_mckenzie.pdf）
+E406c	406	16.4.5 第一段	78	81	329	340	
+E407a	406–407	16.4.5 的机器与电路约定	78	81	330	341	Ruzzo，1981（https://www.sciencedirect.com/science/article/pii/0022000081900386）
+E407b	407	16.4.6 锤形图起点	78	81	330	341	
+E407c	407	16.4.8 字母表与递推	78	81	330	341	
+E407d	407	16.4.8 所求长度	78	81	330	341	Borodin、Ruzzo、Tompa，第 2 节（https://www.cs.toronto.edu/~bor/Papers/lower-bounds-on-length-of-universal-traversal-sequences.pdf）
+E408	408	16.4.10 中 Las Vegas 算法的回指	78	81	331	342	
+E412a	411–412	TSP (D) 到 EXACT TSP 的说明	79	82	333	344	
+E413a	413	定理 17.1 证明第二段	79	82	334	345	
+E414	414–415	定理 17.2 合并图的距离	79	82	335	346	参照 Niemelä 补表
+E415	415	UNIQUE SAT 与 UP 的比较	79	82	336	347	参照 Niemelä 补表
+E416a	416	MAX OUTPUT 的时间条件	79	82	337	348	
+E416b	416	定理 17.3 证明首句	79	82	337	348	
+E417	417–418	定理 17.3 成功分支的编码	80	83	338	349	
+E419a	418–419	定理 17.5 从加权子句到三个文字	80	83	339	350	
+E419b	419、422	定理 17.5 非边距离	80	83	339	350	
+E422a	421–422	定理 17.5 收尾的开关状态	80	83	342	353	
+E422b	419–422	定理 17.5 和求费用的推论	80	83	342	353	
+E423a	423	定理 17.6	81	84	343	354	
+E423b	423–424	定理 17.6 前后两类限制	81	84	344	355	
+E425	425–426	定理 17.8 证明跨页段落	81	84	346	357	
+E426	426	定理 17.8 推论 1 后	81	84	346	357	
+E427	427	定理 17.9 推论下第一句	81	84	347	358	
+E428a	428	QSAT 的开头	81	84	347	358	参照 Niemelä 补表
+E429d	429	命题 17.1 之前	81	84	348	359	Niemelä 补表
+E429a	429	命题 17.1 前	81	84	348	359	
+E429b	429	命题 17.1 后	82	85	348	359	
+E429c	429	定理 17.12 首段	82	85	349	360	
+E430	430	随机平移的遗漏概率	82	85	349	360	
+E431	431	定理 17.13 证明末段	82	85	350	361	
+E432a	432	自检判据 (a)	82	85	351	362	
+E432b	431–432	自检判据中的量词界	82	85	351	362	
+E433a	433	17.3.1 第一篇会议论文	82	85	352	363	STOC 1982（https://dblp.org/db/conf/stoc/stoc82.html）
+E433b	433	17.3.1 Papadimitriou、Wolfe 论文	82	85	352	363	会议目录（https://dblp.org/db/conf/focs/focs85.html），期刊版（https://www.sciencedirect.com/science/article/pii/0022000088900426）
+E434a	434	17.3.7，Papadimitriou 的论文	82	85	353	364	会议目录（https://dblp.org/db/conf/focs/focs82.html），期刊目录（https://projects.csail.mit.edu/jacm/jacm84.html）
+E434b	434	17.3.7 Krentel 会议版	83	86	353	364	会议目录（https://dblp.org/db/conf/stoc/stoc86.html）
+E434c	434	17.3.9，Stockmeyer 论文	83	86	353	364	期刊原文（https://www.sciencedirect.com/science/article/pii/030439757690061X）
+E435c	435	17.3.9，Wrathall 论文	83	86	353	364	原刊题录（https://www.sciencedirect.com/science/article/pii/0304397576900621）
+E435d	435	17.3.12，等价合取范式的子句预算	83	86	353	364	对比Schaefer 与 Umans 的综述，条目 *L9（https://ovid.cs.depaul.edu/documents/phcom.pdf#page=5），该条用一元预算，计文字出现总数
+E435a	435	17.3.13 缺省规则的三部分	83	86	354	365	
+E435b	435	17.3.13 规则的直观解释	83	86	354	365	
+E436a	435–436	17.3.13(b) 限制的范围	83	86	354	365	对照Papadimitriou 与 Sideri，例 4（https://www2.aueb.gr/users/sideri/papers/extensions.pdf#page=5）及定理 9 的证明（https://www2.aueb.gr/users/sideri/papers/extensions.pdf#page=10），两处构造均取初始式为真
+E436b	436、520	17.3.13 Genesereth 与 Nilsson 的书	84	87	355	366	出版方记录（https://shop.elsevier.com/books/logical-foundations-of-artificial-intelligence/genesereth/978-0-934613-31-6）及杜克表
+E436d	436	17.3.13，ICDT 的会议名	84	87	355	366	会议论文集（https://link.springer.com/book/10.1007/3-540-56039-4）
+E436c	436	17.3.14，Yao、Ko 及 Cai 的论文	84	87	356	367	FOCS 1985（https://dblp.org/db/conf/focs/focs85.html）、Ko 原刊（https://epubs.siam.org/doi/10.1137/0218027）、STOC 1986（https://dblp.org/db/conf/stoc/stoc86.html）、期刊记录（https://www.sciencedirect.com/science/article/pii/0022000089900330）
+E437a	437	17.3.15 Lautemann 论文	84	87	356	367	期刊记录（https://www.sciencedirect.com/science/article/pii/0020019083900443）
+E437b	437	17.3.15 最后一篇论文的引句	84	87	356	367	
+E437c	437	17.3.15 Karp、Lipton 改题版	84	87	356	367	原刊扫描件（https://www.e-periodica.ch/cntmng?pid=ens-001%3A1982%3A28%3A%3A71）
+E440	440	例 18.2 关于行列式的回指	85	88	357	368	
+E441	440–441	例 18.3 可靠度	85	88	358	369	
+E442	442–443	定理 18.2 指定端点	85	88	359	370	
+E446a	446	图 18.4(c) 后的首段末句	85	88	362	373	
+E446b	446	总权 4^m s 的说明	86	89	362	373	
+E447	446–447	定理 18.3，圈覆盖总权及证明末段	86	89	363	374	
+E448a	448	Toda 定理的引言	86	89	364	375	
+E448b	448	接受计算数的位	86	89	364	375	
+E448c	448	⊕P 的第一个定义	86	89	364	375	
+E449	449	PERMANENT MOD 2 的括注	86	89	364	375	
+E449a	449	定理 18.6 证明，超平面条件	87	90	365	376	Niemelä 补表
+E450	449–451	定理 18.6 断言末段	87	90	366	377	
+E452a	452	18.3.2 Dyer、Frieze 论文	87	90	366	377	SIAM（https://epubs.siam.org/doi/10.1137/0217060）
+E452b	452	18.3.4 Babai、Fortnow 论文	87	90	367	378	FOCS 目录（https://dblp.org/db/conf/focs/focs90.html）
+E452c	452	18.3.4，Papadimitriou 与 Zachos 的论文	87	90	367	378	出版社章节（https://link.springer.com/chapter/10.1007/BFb0036487）、会议录（https://link.springer.com/book/10.1007/BFb0036464）、DBLP 会议目录（https://dblp.uni-trier.de/db/conf/tcs/tcs1983.html）
+E455a	455	19.1 首段的量词顺序	88	91	368	379	
+E455b	455	QSAT 与各有限层的关系	88	91	368	379	
+E457a	457	定理 19.1 基础情形	88	91	369	380	
+E458a	457–458	定理 19.1 构造末句	88	91	370	381	
+E458b	458	定理 19.1 最后一段	88	91	370	381	
+E461a	460–462	定理 19.3 谁作首次选择	88	91	373	384	
+E461b	461–462	图 19.1 文字标号和末次选句	88	91	373	384	参照 Niemelä 补表
+E463	462–463	图 19.2 下第一段	89	92	374	385	
+E465a	464–465	当前城市的二分与决策方	89	92	375	386	
+E465b	465–466	五种结点的分类	89	92	376	387	
+E466a	466–469	所造围棋局面的规模	89	92	376	387	
+E466b	464–469	轮到谁走与最终胜者	89	92	377	388	
+E468	468	图 19.7(d) 末次检验	89	92	378	389	
+E469	469、515	19.2 调度模型中的任务时间	89	92	379	390	
+E470	470	完成时间的期望公式	90	93	380	391	
+E471b	471–472	定义 19.1 和定理 19.5，精确步数和多数	90	93	381	392	
+E471	471–472	定理 19.5 中的回退	90	93	381	392	
+E473a	473	图 19.8 子句任务的前驱	90	93	382	393	
+E473b	473–474	定理 19.7 末端的接受叶数	90	93	383	394	
+E474a	474	定理 19.7 周期计数	90	93	383	394	
+E474b	474	定理 19.7 困难性归约的逆向	90	93	383	394	
+E475a	475	命题 19.1 前的误差缩减	91	94	385	396	
+E477a	477	引理 19.3 引用的中国剩余定理	92	95	387	398	
+E478a	478	引理 19.3 末尾断言的筛法	92	95	387	398	
+E478b	478	定理 19.8 的次数估计	92	95	388	399	
+E479a	479–480	相乘因子、最末校验	92	95	389	400	
+E480a	479–480	定理 19.8 可靠性的归纳	92	95	389	400	
+E480b	480	定理 19.9 空间与步数	92	95	390	401	
+E480c	480	定理 19.9 填充串	93	96	390	401	
+E481	481	原地发散的推论	93	96	390	401	
+E482a	482	定理 19.10 初始系统状态	93	96	392	403	
+E482b	482–483	定理 19.10 拒绝自环及指标	93	96	392	403	
+E485	485	定理 19.11 相同的相邻赋值对	93	96	394	405	
+E486a	486	定理 19.12 着色的周期	93	96	395	406	
+E486b	486	定理 19.12 套用定理 9.3	93	96	395	406	
+E487e	487	19.4.1，Schaefer 论文后	93	96	396	407	Schaefer 第 187、194–195 页（https://doi.org/10.1016/0022-0000(78)90045-4）、Lichtenstein 与 Sipser，定义 3（https://personal.utdallas.edu/~dxd056000/cs6382/Lichtenstein_Sipser_go.pdf#page=2）
+E487c	487	19.4.1，Even 与 Tarjan 的题名	94	97	396	407	作者机构题录（https://collaborate.princeton.edu/en/publications/a-combinatorial-problem-which-is-complete-in-polynomial-space/）
+E487a	487、522	19.4.1 GEOGRAPHY 及西洋跳棋两篇书目	94	97	396	407	JCSS 原文（https://doi.org/10.1016/0022-0000(78)90045-4）、FOCS 论文（https://doi.org/10.1109/SFCS.1978.36）
+E487b	487	19.4.1 西洋跳棋的复杂性	94	97	396	407	初报摘要（https://weizmann.elsevierpure.com/en/publications/the-complexity-of-checkers-on-an-n-x-n-board-preliminary-report/）
+E487d	487	19.4.1，Fraenkel 与 Lichtenstein 的国际象棋论文	94	97	396	407	期刊原文（https://www.sciencedirect.com/science/article/pii/0097316581900169）
+E488a	488	19.4.2 置石子论文	94	97	396	407	SIAM 期刊记录（https://epubs.siam.org/doi/10.1137/0209038）
+E488b	488	19.4.2 搬运问题两条书目	94	97	397	408	Duke 书目（https://scholars.duke.edu/publication/754206）、原刊题录（https://journals.sagepub.com/doi/10.1177/027836498400300405）
+E488c	488	19.4.4，Lund 等的会议论文	94	97	397	408	IEEE 的题名及说明（https://tc.computer.org/tcmf/test-time-1990-awards/）、会议目录（https://dblp.org/rec/conf/focs/LundFKN90）
+E492	492	引理 20.1 证明	95	98	399	410	
+E493a	493	芯片设计应用举例	95	98	399	410	
+E493b	493	有 2^b 个点的简洁图	95	98	400	411	
+E494a	494	子句和文字的寻址	95	98	400	411	
+E494b	494–495	定理 20.2 推论 1 证明首句	95	98	401	412	
+E495a	495	推论 1 的电路到子句归约	95	98	401	412	
+E495b	495	推论 1 的结点总数	96	99	402	413	
+E496a	496	引理 20.2 的小模型界和关系的元数	96	99	403	414	
+E496b	496	定理 20.3 成员资格的时间	96	99	403	414	
+E497a	497	定理 20.3 模拟二进制	96	99	403	414	
+E497b	497	定理 20.3 计算表的约束	96	99	404	415	
+E497c	497–498	两种指数层级	96	99	404	415	Hemachandra，1989 年原文摘要（https://www.sciencedirect.com/science/article/pii/0022000089900251）
+E498	498	首段双指数类的关系	96	99	404	415	杜克表，第 498 页项，重印本部分已改
+E500	500	20.2.8(b) 稀疏集论文的署名	97	100	406	417	原刊第 158 页（https://cics.umass.edu/~immerman/HIS85.pdf）
+E501a	501	20.2.9 末条参考文献	97	100	407	418	出版社章节页（https://link.springer.com/chapter/10.1007/978-1-4615-3422-8_30）
+E501b	501	20.2.10 铺砖的相容性条件	97	100	407	418	
+E501c	501	20.2.11 前缀类及永真性	97	100	407	418	Goldfarb 的带等号结果（https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/unsolvability-of-the-godel-class-with-identity/ECF04414A74E779A1B67F6E1AFCA0633）
+E501d	501–502	20.2.11 三条参考文献	97	100	407	418	两书书评（https://web.eecs.umich.edu/~gurevich/Opera/39.pdf）、Lewis 论文（https://doi.org/10.1016/0022-0000(80)90027-6）
+E502a	502	20.2.12(a) 原子式的形式	97	100	408	419	
+E502b	502	20.2.12(b) 消去全称量词	97	100	408	419	
+E502c	502–503	20.2.12(d) 的 ξₙ	97	100	408	419	
+E502d	502	20.2.12 中 βₙ 的界	98	101	408	419	
+E503a	503	20.2.12 Berman 论文	98	101	409	420	Theoretical Computer Science 11(1)（https://doi.org/10.1016/0304-3975(80)90037-7）
+E503b	503	20.2.12 二次方程的例子	98	101	409	420	
+E503c	503	20.2.12 Fischer 与 Rabin 的书目	98	101	409	420	论文题录（https://cris.huji.ac.il/en/publications/super-exponential-complexity-of-presburger-arithmetic-2/）
+E503d	503	20.2.13 标题与句法	98	101	409	420	
+E504a	504	20.2.13(g) 的提示	98	101	410	421	
+E505a	505	20.2.14(a) 确定性时间的叶语言	98	101	410	421	
+E505b	505	20.2.14(d) 分块长度	98	101	410	421	
+E505c	505	20.2.14(f) 任意完备叶语言	98	101	410	421	
+E506a	506–507	20.2.16 证明者的计算资源	99	102	411	422	Babai、Fortnow 与 Lund，第 2 节（https://cse.ucdenver.edu/~cscialtman/complexity/Non-deterministic%20Exponential%20Time.pdf）
+E506b	506	20.2.16 预言机证明系统	99	102	412	423	
+E507a	507	20.2.16(b) 后的多线性	99	102	412	423	
+E507b	507	20.2.17 构造顶点集及其大小	99	102	412	423	
+E508	508	20.2.17 最后一段	99	102	413	424	
+E510	509–512、516–517	词汇表、项和原子表达式的索引页	100	103	415	426	
+E511a	511	EQUAL OUTPUTS 条	100	103	416	427	
+E511b	511	Fermat witness 条	100	103	416	427	
+E512	512	graph 的 periodic 子条	100	103	417	428	
+E513	513	LINEAR PROGRAMMING 条	100	103	418	429	
+E514a	514	oracle results 条	100	103	419	430	
+E514b	514	带预言机的图灵机下的 robust 子条	100	103	419	430	
+E515	515	PLS 条	100	103	420	431	
+E516	516	SPACE(f(n)) 条	101	104	422	433	
+E517a	517	SUCCINCT BISECTION WIDTH 条	101	104	422	433	
+E517b	517	trapdoor predicate 条	101	104	422	433	
+E517c	517	standard flow 条	101	104	422	433	
+E517d	517	TSP 条	101	104	422	433	
+E518b	518	UP 条	101	104	423	434	
+E519	519–523	作者索引中多余的第 172–183 页记录	101	104	424	435	
+E522	522	Seiferas 两条	102	105	427	438	作者书目（https://dblp.org/pid/s/JoelISeiferas.html）

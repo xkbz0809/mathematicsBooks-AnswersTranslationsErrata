@@ -1,0 +1,333 @@
+
+== tmchecks.py ==
+0 2 4
+1 4 7
+2 7 10
+101 [('s', '>', '101'), ('s', '>1', '01'), ('q1', '>>0', '1'), ('q1', '>>01', ''), ('q1', '>>01_', ''), ("q1'", '>>01', '_'), ('q', '>>0', '__'), ('q', '>>', '0__'), ('s', '>>0', '__'), ('q0', '>>>_', '_'), ("q0'", '>>>', '__'), ('yes', '>>>_', '_')]
+3 11 13
+0010 [('s', '>', '0010'), ('s', '>0', '010'), ('q0', '>>0', '10'), ('q0', '>>01', '0'), ('q0', '>>010', ''), ('q0', '>>010_', ''), ("q0'", '>>010', '_'), ('q', '>>01', '__'), ('q', '>>0', '1__'), ('q', '>>', '01__'), ('s', '>>0', '1__'), ('q0', '>>>1', '__'), ('q0', '>>>1_', '_'), ("q0'", '>>>1', '__'), ('no', '>>>1', '__')]
+4 16 16
+5 22 19
+6 29 22
+7 37 25
+8 46 28
+9 56 31
+10 67 34
+11 79 37
+12 92 40
+
+== ramcheck.py ==
+16384 multiplication cases OK
+1 2 graphs OK
+2 16 graphs OK
+3 512 graphs OK
+4 65536 graphs OK
+
+== boolchecks.py ==
+0 0 0 00000001100 1111001
+0 0 1 00010101100 1111001
+0 1 0 10010000100 1101001
+0 1 1 10010110100 1101011
+1 0 0 10110000111 1011010
+1 0 1 10110110111 1011111
+1 1 0 11110100011 1110001
+1 1 1 11111110011 1110011
+['00111111', '00000011', '00001111', '01111111', '00000001', '01010111', '00010101', '11000000', '11111100', '00001111', '00001111']
+
+== ntcheck.py ==
+Sampled elements: 72 all tested recurrence and remainder pairs pass
+Noncommutativity (2, 0) (-1, 0)
+
+== blocks7.py ==
+7.4.17(e) 机器与输入共 800 组，限时内停机 427 组
+枚举 957690 份记录，通过 1036 份，其中在越界步停机 186 份。结果与整带直接模拟一致。
+
+== strict7.py ==
+Palindrome exact worst-case checked for all 16383 binary inputs of length 0..13
+LCM layers and clipping checked for five candidate families
+Retreat anchor and integer-quotient bounds checked
+
+== fixpoint8.py ==
+Single assignment: 747 all passed
+Universal closure: 8039 all passed
+Order games: 9600 all passed
+
+== circuit8.py ==
+1 至 4 点外平面布线与各类赋值、输出位置，共核对 68770 例
+5 至 128 点随机图、扇形共享与单链，共核对 724 例
+
+== outer8.py ==
+8.4.7(b) 在凸多边形上的连通不交叉边集，点数从 2 到 7，重编号后还原 [1, 4, 23, 156, 1162, 9192]
+8.4.7(b) 枚举长度至 12 的位串，用直接运算核对分界的复制、删除、与、或，共 344076 例。
+
+== bits8.py ==
+16382 single circles and 180228 pairs of circles all passed.
+
+== rotations8.py ==
+exhaustive 1
+{'total': 1, 'planar': 1}
+exhaustive 2
+{'total': 1, 'planar': 1, 'skip': 1}
+exhaustive 3
+{'total': 2, 'planar': 2, 'skip': 2, 'fresh': 2, 'dropped': 0}
+exhaustive 4
+{'total': 10, 'planar': 10, 'skip': 10, 'fresh': 16, 'dropped': 1, 'join': 4}
+exhaustive 5
+{'total': 168, 'planar': 112, 'skip': 128, 'fresh': 216, 'dropped': 46, 'join': 78, 'same': 26, 'nonbimodal-join': 4}
+exhaustive 6
+{'total': 7978, 'planar': 2290, 'skip': 3524, 'fresh': 4874, 'dropped': 1908, 'join': 1994, 'same': 1058, 'nonbimodal-join': 168}
+exhaustive 7
+{'total': 769364, 'planar': 67620, 'skip': 141808, 'fresh': 152956, 'dropped': 87564, 'join': 66602, 'same': 44354, 'nonbimodal-join': 7180}
+random 8
+{'total': 20000, 'planar': 12327, 'fresh': 18443, 'skip': 62045, 'dropped': 5450, 'join': 4833, 'same': 968, 'nonbimodal-join': 94}
+random 12
+{'total': 20000, 'planar': 6851, 'skip': 59826, 'fresh': 11812, 'dropped': 4795, 'join': 3148, 'same': 575, 'nonbimodal-join': 82}
+random 18
+{'total': 20000, 'planar': 2706, 'skip': 38766, 'fresh': 5472, 'dropped': 2801, 'join': 1549, 'same': 215, 'nonbimodal-join': 42}
+
+== tables8.py ==
+1 Counter()
+2 Counter({'projections': 69, 'tree': 69})
+3 Counter({'projections': 2375, 'context': 2126, 'tree': 249})
+4 Counter({'projections': 7892, 'context': 7380, 'tree': 512})
+5 Counter({'projections': 15358, 'context': 14542, 'tree': 816})
+6 Counter({'projections': 24439, 'context': 23244, 'tree': 1195})
+8 Counter({'projections': 43656, 'context': 41926, 'tree': 1730})
+12 Counter({'projections': 86503, 'context': 83904, 'tree': 2599})
+16 Counter({'projections': 153004, 'context': 149200, 'tree': 3804})
+24 Counter({'projections': 283092, 'context': 277486, 'tree': 5606})
+
+== compact8.py ==
+exhaustive 2 Counter({'inputs': 1752, 'swaps': 1490, 'phases': 438, 'events': 214, 'uniform': 150})
+exhaustive 3 Counter({'inputs': 35332, 'swaps': 29762, 'phases': 7154, 'events': 3922, 'uniform': 1413})
+exhaustive 4 Counter({'inputs': 368116, 'swaps': 277489, 'phases': 57996, 'events': 33918, 'uniform': 6977})
+random 2 Counter({'inputs': 372116, 'swaps': 285817, 'phases': 58996, 'events': 35093, 'uniform': 7975})
+random 3 Counter({'inputs': 378096, 'swaps': 305112, 'phases': 59996, 'events': 37074, 'uniform': 8966})
+random 4 Counter({'inputs': 387604, 'swaps': 341002, 'phases': 60996, 'events': 39806, 'uniform': 9946})
+random 6 Counter({'swaps': 416312, 'inputs': 412352, 'phases': 61996, 'events': 43884, 'uniform': 10896})
+random 8 Counter({'swaps': 543925, 'inputs': 484600, 'phases': 62996, 'events': 49219, 'uniform': 11790})
+random 16 Counter({'swaps': 655382, 'inputs': 558800, 'phases': 63996, 'events': 54708, 'uniform': 12475})
+random 30 Counter({'swaps': 720069, 'inputs': 632584, 'phases': 64996, 'events': 58501, 'uniform': 12816})
+
+== composed8.py ==
+1 Counter({'composition checks': 40})
+2 Counter({'composition checks': 280, 'events': 19, 'uniform': 11})
+3 Counter({'composition checks': 1080, 'events': 51, 'uniform': 18})
+4 Counter({'composition checks': 3320, 'events': 111, 'uniform': 42})
+5 Counter({'composition checks': 9080, 'events': 183, 'uniform': 62})
+6 Counter({'composition checks': 23160, 'events': 293, 'uniform': 99})
+7 Counter({'composition checks': 56440, 'events': 426, 'uniform': 140})
+8 Counter({'composition checks': 133240, 'events': 593, 'uniform': 201})
+9 Counter({'composition checks': 307320, 'events': 810, 'uniform': 257})
+
+== reduction9.py ==
+degree + acyclicity, local modes of 9.5: {(0, 5), (6, 11)}
+((1, 2, 2), (-1, 2, 2)) edges 10 opt 8 sizes [1, 2, 3]
+((1, 2, 2), (1, -3, -3), (-1, -2, 3)) edges 16 opt 15 sizes [3]
+MAX2SAT, NAESAT and 3-colorability tables verified
+junctions [(0, 0, 1, 1, 1, 1, 0, 1), (1, 1, 1, 1, 0, 1, 0, 1), (1, 1, 1, 1, 1, 0, 1, 0)]
+pentagon {(1, 1, 0, 0), (0, 0, 1, 1), (0, 1, 1, 0), (1, 1, 1, 1)} paired ports {(1, 0, 0, 1), (0, 1, 1, 0)}
+SAT bound, grid turns at clusters, packing sums and exact cover sample OK
+planar crossover 9 terminal colorings
+switch outcomes [('BabD', 'CdcA', ['WefX']), ('BceD', 'CfaA', ['YbdZ'])]
+planar OR all eight port configurations verified
+
+== radicals9.py ==
+9.5.15(d) 根式和的正负号乘积判据与整数区间法对比 30185 例，其中第一组精确相等 70 例。
+9.5.15(d) 以至多三个基本根式表示多种边长，重排及消元另检验 960 例。
+
+== polygon9.py ==
+Exhausted polygon tours for 49 vector-list inputs.
+Checked the congruence on all tours of 456 grid subsets.
+
+== budget9.py ==
+k, M bits [(2, 110), (3, 279), (4, 559), (5, 961), (6, 1496), (7, 2170), (8, 2992), (9, 3967), (10, 5100), (11, 6396), (12, 7859), (13, 9494), (14, 11303), (15, 13290), (16, 15458), (17, 17811), (32, 76765), (64, 369098)]
+Simple triangles, r=1..499 passed.
+window tuples: 72439
+
+== precision9.py ==
+k= 4, sigma=-1, N=  4, gap_lt_detour=True, perimeter_min_p=2030
+ a,b,w,lead = ([4, 8, 12, 16], [-12, 4, -44, 4], [352, 8448, 1248, 6336], 1013760)
+k= 4, sigma=+1, N=  4, gap_lt_detour=True, perimeter_min_p=2026
+ a,b,w,lead = ([4, 8, 12, 16], [4, -28, 4, -60], [23520, 7680, 36960, 448], 10321920)
+k= 5, sigma=-1, N=  4, gap_lt_detour=True, perimeter_min_p=2521
+k= 5, sigma=+1, N=  8, gap_lt_detour=True, perimeter_min_p=2515
+k= 6, sigma=-1, N=  8, gap_lt_detour=True, perimeter_min_p=3003
+k= 6, sigma=+1, N=  8, gap_lt_detour=True, perimeter_min_p=2999
+k= 7, sigma=-1, N=  8, gap_lt_detour=True, perimeter_min_p=3479
+k= 7, sigma=+1, N=  8, gap_lt_detour=True, perimeter_min_p=3491
+k= 8, sigma=-1, N= 16, gap_lt_detour=True, perimeter_min_p=3929
+k= 8, sigma=+1, N=  8, gap_lt_detour=True, perimeter_min_p=3960
+k= 9, sigma=-1, N= 16, gap_lt_detour=True, perimeter_min_p=4385
+k= 9, sigma=+1, N= 16, gap_lt_detour=True, perimeter_min_p=4391
+k=10, sigma=-1, N= 16, gap_lt_detour=True, perimeter_min_p=4846
+k=10, sigma=+1, N= 16, gap_lt_detour=True, perimeter_min_p=4842
+k=11, sigma=-1, N= 16, gap_lt_detour=True, perimeter_min_p=5289
+k=11, sigma=+1, N=  4, gap_lt_detour=True, perimeter_min_p=5415
+k=12, sigma=-1, N= 32, gap_lt_detour=True, perimeter_min_p=5658
+k=12, sigma=+1, N= 16, gap_lt_detour=True, perimeter_min_p=5728
+
+== pruning10.py ==
+t = 0 admissible patterns = 6
+t = 1 admissible patterns = 64
+t = 2 admissible patterns = 1059
+t = 3 admissible patterns = 24220
+
+== random11.py ==
+Fig 11.1--11.2 verified
+Fermat table [(2, 1), (3, 2), (4, 1), (5, 4), (6, 1), (7, 6), (8, 1), (9, 2), (10, 1), (11, 10), (12, 1), (13, 12), (14, 1), (15, 4), (16, 1), (17, 16), (18, 1), (19, 18), (20, 1), (561, 320)]
+Quadratic reciprocity, symbols, odd composite samples: OK
+π and theta finite bounds verified through 262144 π = 23000
+Chebyshev floor remainders [0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+
+== approx13.py ==
+[(1,)] n 14 opt2 1 lost 0
+[(1,), (-1,)] n 20 opt2 2 lost 1
+[(1,), (-1,), (1,)] n 26 opt2 2 lost 1
+[(1, 1), (-1,)] n 26 opt2 2 lost 1
+[(1, 2), (-1,), (-2,)] n 36 opt2 2 lost 1
+[(1, 2), (-1, -2), (1,), (-2,)] n 48 opt2 1 lost 0
+[(1, 2, 3), (-1,), (-2,), (-3,)] n 52 opt2 2 lost 1
+[(1, 2), (-1, -2), (3,), (-3,), (4,), (-4,)] n 68 opt2 3 lost 2
+[(2, 3), (2,), (-3,), (-1,), (1,), (-1,), (-3, 2)] n 70 opt2 2 lost 1
+[(1, 4, 2), (-3,), (-3, 4), (1, 4), (-2, 2, 1), (3,)] n 92 opt2 2 lost 1
+[(1, -2), (-2, 3, -3), (4, -3, 1), (-1,), (-2, 4, 4)] n 92 opt2 1 lost 0
+[(2, 4, 1), (2, 4, 3), (-3, -4, -2), (-1, -1), (-3,)] n 92 opt2 1 lost 0
+[(-5,), (-4, 1), (2, -1, 3), (-4, -4), (1, -3, -2), (5,), (-5,), (-3,), (-2,)] n 114 opt2 2 lost 1
+[(-2, 3, 4), (2,), (-1,), (-3, -2), (1, 1), (-3,), (-4,), (-4,)] n 92 opt2 3 lost 2
+[(3,), (2, 1, -2), (-3,), (1, -1), (-3, -2)] n 70 opt2 2 lost 1
+[(-2,), (2, -2, 1), (-3,), (-3,), (3, 1), (-1,)] n 70 opt2 2 lost 1
+all exact path-cover optima and decoder bounds passed
+
+== batch13.py ==
+Set cover OR 240 batches, 142 yes
+Hamilton OR 256 on 177 vertices, 175 yes
+Hamilton OR 80 on 289 vertices, 25 yes
+
+== recheck13.py ==
+13.4.8(d) 城市重编号后仅由单位边恢复公式，共 4812 例。全部赋值的得分分布一致。
+13.4.9(a) 单位关联数至多 2m 的一、二距离实例，按可选点集核算 279712 棵树。
+
+== scores13.py ==
+all local functions 1 4
+all local functions 2 16
+all local functions 3 256
+all local functions 4 65536
+mixed tests 400
+identity decoding and parity for n=2..15
+
+== tour13.py ==
+port paths 44850
+rotation systems, oriented test cycles (2398, 16840)
+tour/packet tests 948522
+
+== cover13.py ==
+exact encoding tests 1461
+malformed table tests 60992
+
+== selector13.py ==
+selector paths 5047
+directed repairs 8192
+
+== steiner13.py ==
+三部匹配选择器核查 976 批通过
+矩形分组合成 240 批通过
+双排选择器 296675 例通过
+变量圈、子句与三正则补件 720 例通过
+一般单位图的分量恒等式 262144 例通过
+
+== plane_steiner13.py ==
+筛选与最小树费，至五点全部标号图及六点各同构类 32767 9828
+逐一核验局部得分与最优分可达性 306480 另验星、轮、棱柱和二分图 8000
+
+== parallel15.py ==
+Parallel reductions and ordered prefix sums for lengths 1..511, all 64 associative tests passed
+All 87380 addition/multiplication pairs up to 8 bits and 622 * 723 = 449706 passed
+Determinants by truncated powers agree with permutation expansion for example 15.1 and 273 integer matrices, including singular cases.
+15.5.4 contraction: both subrounds disjoint and survivors correct for 23714 ordered full binary trees with 1..11 leaves
+15.5.12 independent 1/d: all 33861 nonempty labelled graphs up to 6 vertices with fixed tie-breaking passed; minimum exact expected fraction (0.737856, [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)])
+
+== flow15.py ==
+15.2/3: flow=9; parity theorem and new threshold construction agree for 540 circuits.
+15.5.17: tested 162 graph 3-cores; nonempty iff circuit accepts, all 103 nonempty cores are 3-connected.
+
+== width16.py ==
+200 circuits passed serialization, fan-out and frontier checks, 2362 truth-table rows
+1050 negative graph instances passed leaf bounds for all loopless graphs on 2 to 4 vertices
+
+== walk16.py ==
+Hammer and directed hitting times 1..20, stationary return identity for 772 connected graphs, and 160 port-labelled traversal counterexamples verified.
+
+== examples.py ==
+E272a、E274d　第二主元 13/3，n=9 的漏检底数 [1, 8]
+E298b　短串复合的质量比 5/4
+E306b　舍去 3 位，原价 1052 相对误差 0
+E306b　舍去 4 位，原价 1008 相对误差 11/263
+E315b　目标最优 11，解码得分 3，原最优 4
+E403c　由格局方程求得期望 9712
+7.4.17　对齐与回扫的首末边界通过 59808 组
+
+== verify17.py ==
+17.2: all 4 endpoint cases. 17.3-17.4 diamond path pairs: Counter({'EW': 1, 'NS': 1})
+17.3.6 weighted tour insertions (0 two optimum tours, 1 one): Counter({0: 160, 1: 160})
+17.3.13 default theory fixed points: all 8 clause cases and 16 two-variable counterexample sets
+
+== subcubes17.py ==
+16 two-by-two graphs agree
+6 four-by-four graphs agree: [72, 68, 65, 54, 48, 44]
+
+== layers17.py ==
+Binary: all subcubes spanned by <=3 words through d=4: 6293
+Unary: all counterexample families through N=3: 276
+Exact layer checks on full truth tables, term and literal minima: 240
+
+== defaults17.py ==
+checked all 2 antitone independent systems on 1 rules
+checked all 9 antitone independent systems on 2 rules
+checked all 216 antitone independent systems on 3 rules
+three-rule DP reduction verified on all 9 output ranges
+unit-refutation reduction verified on 256 cases in both semantics
+positive disjoint QBF reduction verified on all 16 matrices in both semantics
+one-rule semantics example verified
+empty-background clause reductions verified on 64 ordered clauses (both direct and paired positive heads)
+nonaffine ternary extraction verified for all 16 tables
+
+== counts18.py ==
+Cycle covers verified: Fig. 18.1: 4. Fig. 18.3: 7 distinct external patterns, each multiplicity 1. Fig. 18.4: 0,0,0,0,4,4; with g total 8.
+First-true witness mapping checked across 4096 assignments.
+n= 1 all 3 nonempty sets incl. 0; min isolation probability 1/4
+n= 2 all 15 nonempty sets incl. 0; min isolation probability 7/32
+n= 3 all 255 nonempty sets incl. 0; min isolation probability 105/512
+n= 4 all 65535 nonempty sets incl. 0; min isolation probability 3255/16384
+
+== schedule19.py ==
+EA ((1, 2), (-1, -2)) False states 15532 lower bound 4 opt 33/8 gap 1/8
+figure as printed 65/16 old threshold 19/4
+EAE ((1, 2), (-1, -2), (3, -2)) False states 1192240 lower bound 11/2 opt 45/8 gap 1/8
+198 additional instances, 3875388 states
+
+== theory20.py ==
+20.2.12 65816 multiplier decompositions, 372 powers and 1080 bit tests
+20.2.13 399 repeat ranges and 65536 comparisons
+20.2.14 ordered blocks t=1..7, marker i=4
+20.2.15 1024 two-round scheduling traces
+20.2.16 10000 affine interpolation and 4096 Boolean weight tests
+
+== padding20.py ==
+20.2.3 近似门槛搜索的终点数 497321
+压栈指令表示的集合数 12948
+三邻块分组不交叉的头位置轨迹数 6045
+两种增长范围的截断及选择 30030
+
+== leaves20.py ==
+OK: numeric literal through 16 bits, adjacent involution and block counts p=8..17, all answer vectors through 5 decisions, sample clocks and residues
+OK: mod-6 polynomials through degree 3, marker counts, virtual prefix distance and carried index formula
+
+== localchecks.py ==
+9.5.30(a) 逐个根检验 46234 棵递增树，可分作三点路径的有 9782 棵。
+13.4.9(a) 全长指示表的多数票差，含缺票、反票及两种平局规则，核对 397256 例。
+15.5.9(b) 四个规范步的互斥写构造，输出单元在全零处受 21 位影响。
+16.4.10 检验局部可逆规则及两两可达性，共 1099 张简单无向图。
+E447 两个公式的满足数为 64 和 1，中间值都为 16777216
+
+核算全部通过。

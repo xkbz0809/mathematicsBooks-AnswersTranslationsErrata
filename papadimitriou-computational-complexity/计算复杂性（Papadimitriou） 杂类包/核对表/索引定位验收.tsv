@@ -1,0 +1,1868 @@
+﻿原索引页	条次	中文	词头或姓名	原列页	译稿锚点	译本排印页	译本PDF顺序页	纵坐标pt	定位方式
+509	s001-1		ABPP	474	ix:s001-1	384	395	722.21	链接
+509	s001-2		ABPP	475	ix:s001-2	385	396	66.55	链接
+509	s001-3		ABPP	480	r19-8	389	400	563.43	链接
+509	s002-1		AC	385	ix:s002-1	311	322	117.8	链接
+509	s002-2		AC	386	ix:s002-2	312	323	633.92	链接
+509	s003-1	接受叶语言	accepting language	504	ix:s003-1	410	421	319.31	链接
+509	s004-1	建议串	advice string	277	n11.5.24	219	230	142.7	链接
+509	s005-1		AL	400	ix:s005-1	323	334	628.79	链接
+509	s005-2		AL	401	r16-5a	324	335	661.89	链接
+509	s006-1	算法	algorithm	1	ix:s006-1	1	12	263.33	链接
+509	s006-2	算法	algorithm	3	ix:s006-2	2	13	146.56	链接
+509	s006-3	算法	algorithm	4	ix:s006-3	2	13	558.83	链接
+509	s006-4	算法	algorithm	24	s2.2	17	28	463.93	链接
+509	s007-1	近似算法	approximation	300	ix:s007-1	237	248	525.54	链接
+509	s008-1	ε-近似算法	ε-approximate	300	ix:s007-1	237	248	525.54	链接
+509	s009-1	Las Vegas 算法	Las Vegas	256	ix:s009-1	201	212	568.87	链接
+509	s010-1	局部改进	local improvement	303	ix:s010-1	240	251	120.35	链接
+509	s011-1	Monte Carlo 算法	Monte Carlo	244	ix:s011-1	191	202	545.33	链接
+509	s011-2	Monte Carlo 算法	Monte Carlo	247	ix:s011-2	194	205	224.1	链接
+509	s011-3	Monte Carlo 算法	Monte Carlo	253	r11-2	199	210	318.85	链接
+509	s012-1		NC	376	ix:s012-1	303	314	690.92	链接
+509	s013-1	并行算法	parallel	359	s15.1	289	300	203.48	链接
+509	s014-1	多项式时间算法	polynomial-time	6	ix:s014-1	4	15	90.44	链接
+509	s014-2	多项式时间算法	polynomial-time	11	ix:s014-2	7	18	483.79	链接
+509	s014-3	多项式时间算法	polynomial-time	13	ix:s014-3	8	19	738.48	链接
+509	s014-4	多项式时间算法	polynomial-time	137	ix:s014-4	106	117	262.91	链接
+509	s015-1	伪多项式算法	pseudopolynomial	203	ix:s015-1	158	169	716.14	链接
+509	s015-2	伪多项式算法	pseudopolynomial	216	ix:s015-2	169	180	156.71	链接
+509	s015-3	伪多项式算法	pseudopolynomial	221	ix:s015-3	173	184	402.49	链接
+509	s015-4	伪多项式算法	pseudopolynomial	305	ix:s015-4	242	253	358.03	链接
+509	s016-1	随机化算法	randomized	244	ix:s016-1	191	202	401.96	链接
+509	s017-1		RNC	381	s15.4	307	318	576.96	链接
+509	s018-1		Alice	279	ix:s018-1	221	232	254.32	链接
+509	s019-1	字母表	alphabet	19	ix:s019-1	13	24	353.84	链接
+509	s020-1	放大器	amplifier	316	ix:s020-1	251	262	278.92	链接
+509	s020-2	放大器	amplifier	318	ix:s020-2	253	264	678.91	链接
+509	s021-1	另一条 Hamilton 圈	ANOTHER HAMILTON CYCLE	232	ix:s021-1	182	193	426.1	链接
+509	s022-1		AP	400	ix:s022-1	323	334	628.79	链接
+509	s022-2		AP	458	r19-2	370	381	698.96	链接
+509	s023-1		APP	471	ix:s023-1	381	392	115.37	链接
+509	s024-1	近似算法	approximation algorithm	300	ix:s007-1	237	248	525.54	链接
+509	s025-1	近似阈值	approximation threshold	300	ix:s025-1	238	249	66.55	链接
+509	s025-2	近似阈值	approximation threshold	302	ix:s025-2	239	250	584.6	范围末端
+509	s025-3	近似阈值	approximation threshold	304	ix:s025-3	241	252	273.76	链接
+509	s025-4	近似阈值	approximation threshold	305	ix:s025-4	242	253	271.94	链接
+509	s025-5	近似阈值	approximation threshold	309	ix:s025-5	245	256	282.31	链接
+509	s026-1	算术层级	arithmetical hierarchy	68	ix:s026-1	51	62	392.61	链接
+509	s027-1	算术化	arithmetization	476	ix:s027-1	386	397	144.8	链接
+509	s027-2	算术化	arithmetization	507	ix:s027-2	412	423	408.43	链接
+509	s028-1	Arthur--Merlin 博弈	Arthur--Merlin game	296	ix:s028-1	234	245	233.88	链接
+509	s029-1		ASPACE(f(n))	400	ix:s029-1	323	334	596.25	链接
+509	s030-1	δ-赋值	δ-assignment	263	ix:s030-1	206	217	705.04	链接
+509	s031-1	渐近 ε-近似算法	asymptotic ε-approximate algorithm	323	ix:s031-1	259	270	630.54	链接
+509	s032-1		ATIME(f(n))	400	ix:s032-1	323	334	579.97	链接
+509	s033-1	原子表达式	atomic expression	87	term:atom	65	76	524.9	链接
+509	s034-1	平均情形 NP 完备问题	average-case NP-complete problems	298	ix:s034-1	236	247	116.28	链接
+509	s035-1	算法的平均情形分析	average-case analysis of algorithms	7	ix:s035-1	4	15	463.34	链接
+509	s035-2	算法的平均情形分析	average-case analysis of algorithms	297	n12.3.10	235	246	68.58	链接
+509	s035-3	算法的平均情形分析	average-case analysis of algorithms	298	term:avgpoly	235	246	419.97	链接
+509	s036-1	公理	axiom	101	ix:s036-1	75	86	207.53	链接
+509	s036-2	公理	axiom	124	f6.1	94	105	70.87	链接
+509	s037-1	非逻辑公理	nonlogical	104	ix:s037-1	77	88	719.71	链接
+509	s038-1	公理化方法	axiomatic method	103	ix:s038-1	76	87	754.75	链接
+509	s039-1	公理化	axiomatization	103	e5.5	77	88	159.77	链接
+509	s040-1	带宽最小化	BANDWIDTH MINIMIZATION	215	ix:s040-1	168	179	513.08	链接
+509	s041-1	Bernoulli 随机变量	Bernoulli random variable	258	l11.9	202	213	649.27	链接
+509	s042-1	装箱问题	BIN PACKING	204	ix:s042-1	159	170	687.96	链接
+509	s042-2	装箱问题	BIN PACKING	323	ix:s042-2	259	270	498.81	链接
+509	s042-3	装箱问题	BIN PACKING	325	ix:s042-3	260	271	555.32	范围末端
+509	s043-1	整数的二进制表示	binary representation of integers	10	ix:s043-1	7	18	205.25	链接
+509	s043-2	整数的二进制表示	binary representation of integers	26	ix:s043-2	18	29	503.36	链接
+509	s043-3	整数的二进制表示	binary representation of integers	43	ix:s043-3	32	43	309.18	链接
+509	s044-1	二分搜索	binary search	228	ix:s044-1	179	190	591.54	链接
+509	s044-2	二分搜索	binary search	417	ix:s044-2	337	348	653.63	链接
+509	s045-1	二分图	bipartite graph	11	ix:s045-1	7	18	602.42	链接
+509	s045-2	二分图	bipartite graph	213	ix:s045-2	166	177	401.62	链接
+509	s046-1	平分宽度	BISECTION WIDTH	193	ix:s046-1	151	162	188.45	链接
+509	s046-2	平分宽度	BISECTION WIDTH	211	ix:s046-2	164	175	749.63	链接
+509	s047-1	遵守分块限制的图灵机	block respecting Turing machine	157	ix:s047-1	122	133	489.0	链接
+509	s048-1	Blum 复杂性	Blum complexity	156	ix:s048-1	121	132	68.58	链接
+509	s049-1	棋类博弈	board games	459	ix:s049-1	371	382	147.91	链接
+509	s049-2	棋类博弈	board games	460	ix:s049-2	371	382	440.81	链接
+509	s049-3	棋类博弈	board games	487	ix:s049-3	395	406	676.01	链接
+509	s050-1		Bob	279	ix:s050-1	221	232	270.59	链接
+510	s051-1	布尔电路	Boolean circuit	80	term:circuit	59	70	695.6	链接
+510	s051-2	布尔电路	Boolean circuit	169	ix:s051-2	132	143	389.04	链接
+510	s051-3	布尔电路	Boolean circuit	267	ix:s051-3	211	222	66.55	链接
+510	s051-4	布尔电路	Boolean circuit	321	ix:s051-4	257	268	523.02	链接
+510	s051-5	布尔电路	Boolean circuit	344	t14.6	277	288	655.05	链接
+510	s051-6	布尔电路	Boolean circuit	369	ix:s051-6	297	308	687.46	链接
+510	s051-7	布尔电路	Boolean circuit	378	ix:s051-7	305	316	402.66	链接
+510	s051-8	布尔电路	Boolean circuit	427	ix:s051-8	347	358	359.53	链接
+510	s051-9	布尔电路	Boolean circuit	431	ix:s051-9	350	361	214.66	链接
+510	s052-1	深度	depth	370	ix:s052-1	298	309	439.11	链接
+510	s053-1	单调电路	monotone	86	ix:s053-1	64	75	607.96	链接
+510	s053-2	单调电路	monotone	163	ix:s053-2	127	138	165.12	链接
+510	s053-3	单调电路	monotone	170	ix:s053-3	133	144	150.9	链接
+510	s053-4	单调电路	monotone	240	ix:s053-4	188	199	253.1	链接
+510	s053-5	单调电路	monotone	344	ix:s053-5	277	288	223.89	链接
+510	s054-1	多项式电路族	polynomial family	268	ix:s054-1	211	222	173.15	链接
+510	s054-2	多项式电路族	polynomial family	276	n11.5.22	218	229	526.44	链接
+510	s054-3	多项式电路族	polynomial family	431	ix:s054-3	350	361	340.52	链接
+510	s055-1	规模	size	267	d11.4	211	222	66.55	链接
+510	s055-2	规模	size	370	d15.1	298	309	406.57	链接
+510	s056-1	不含变量	variable-free	81	e4.4	61	72	334.33	链接
+510	s057-1	宽度	width	406	ix:s057-1	328	339	674.53	链接
+510	s058-1	布尔联结词	Boolean connectives	86	n4.4.11	64	75	406.45	链接
+510	s059-1	布尔表达式	Boolean expression	73	ix:s059-1	55	66	351.7	链接
+510	s060-1	布尔函数	Boolean function	79	ix:s060-1	59	70	328.07	链接
+510	s061-1	布尔层级	Boolean hierarchy	434	ix:s061-1	352	363	638.77	链接
+510	s062-1	布尔逻辑	Boolean logic	73	c4	55	66	70.87	链接
+510	s063-1	布尔变量	Boolean variable	73	ix:s063-1	55	66	280.63	链接
+510	s064-1	瓶颈	bottleneck	11	ix:s064-1	7	18	286.61	链接
+510	s065-1		BPP	259	ix:s065-1	203	214	598.83	链接
+510	s065-2		BPP	263	ix:s065-2	207	218	115.37	链接
+510	s065-3		BPP	269	ix:s065-3	212	223	475.59	链接
+510	s065-4		BPP	272	n11.5.1	214	225	101.81	链接
+510	s065-5		BPP	429	t17.12	349	360	142.6	链接
+510	s065-6		BPP	430	ix:s065-6	349	360	410.84	链接
+510	s065-7		BPP	433	ix:s065-7	351	362	453.65	链接
+510	s066-1		δ-BPP	263	ix:s066-1	207	218	213.0	链接
+510	s066-2		δ-BPP	264	ix:s066-2	207	218	386.59	链接
+510	s067-1	Brent 原理	Brent's principle	361	ix:s067-1	290	301	673.76	链接
+510	s067-2	Brent 原理	Brent's principle	363	ix:s067-2	291	302	636.11	链接
+510	s068-1	预算 B	budget B	13	ix:s068-1	8	19	623.98	链接
+510	s069-1	容量	capacity	8	ix:s069-1	5	16	349.48	链接
+510	s070-1	割的容量	of a cut	16	term:cut	11	22	523.87	链接
+510	s071-1	进位	carry	364	ix:s071-1	292	303	505.85	链接
+510	s072-1	Chernoff 界	Chernoff bound	258	l11.9	202	213	649.27	链接
+510	s073-1	中国剩余定理	Chinese remainder theorem	225	r10-1b	176	187	623.47	链接
+510	s073-2	中国剩余定理	Chinese remainder theorem	237	ix:s073-2	186	197	571.15	链接
+510	s074-1	Chomsky 层级	Chomsky hierarchy	66	ix:s074-1	49	60	452.56	链接
+510	s075-1	弦图	chordal graph	213	ix:s075-1	166	177	588.66	链接
+510	s076-1	色数	chromatic number	214	ix:s076-1	167	178	272.61	链接
+510	s077-1	电路复杂性	circuit complexity	267	s11.4	210	221	618.58	链接
+510	s077-2	电路复杂性	circuit complexity	268	m11.1	211	222	316.23	链接
+510	s077-3	电路复杂性	circuit complexity	343	ix:s077-3	277	288	93.71	链接
+510	s079-1	电路可满足性	CIRCUIT SAT	81	ix:s079-1	61	72	369.64	链接
+510	s079-2	电路可满足性	CIRCUIT SAT	163	ix:s079-2	127	138	222.84	链接
+510	s079-3	电路可满足性	CIRCUIT SAT	164	ix:s079-3	127	138	526.51	链接
+510	s079-4	电路可满足性	CIRCUIT SAT	171	ix:s079-4	133	144	424.04	链接
+510	s080-1	电路求值	CIRCUIT VALUE	81	ix:s080-1	61	72	418.46	链接
+510	s080-2	电路求值	CIRCUIT VALUE	162	ix:s080-2	126	137	333.35	链接
+510	s080-3	电路求值	CIRCUIT VALUE	168	t8.1	131	142	66.55	链接
+510	s080-4	电路求值	CIRCUIT VALUE	392	ix:s080-4	317	328	451.56	链接
+510	s080-5	电路求值	CIRCUIT VALUE	400	t16.5	324	335	66.55	链接
+510	s081-1	子句	clause	75	ix:s081-1	56	67	738.48	链接
+510	s082-1	Horn 子句	Horn	78	ix:s082-1	58	69	559.49	链接
+510	s082-2	Horn 子句	Horn	116	ix:s082-2	88	99	318.02	链接
+510	s083-1	团	CLIQUE	190	ix:s083-1	149	160	147.91	链接
+510	s083-2	团	CLIQUE	344	t14.6	277	288	655.05	链接
+510	s083-3	团	CLIQUE	507	ix:s083-3	412	423	729.06	链接
+510	s084-1	最大团大小	CLIQUE SIZE	423	cliquesize	343	354	472.68	链接
+510	s085-1	对归约封闭	closed under reductions	166	ix:s085-1	129	140	281.08	链接
+510	s085-2	对归约封闭	closed under reductions	401	ix:s085-2	324	335	681.15	链接
+510	s085-3	对归约封闭	closed under reductions	492	ix:s085-3	399	410	359.28	链接
+510	s086-1	重合概率	coincidence probability	260	ix:s086-1	204	215	736.4	链接
+510	s087-1	k 着色	k-COLORING	198	ix:s087-1	154	165	680.22	链接
+510	s088-1	三着色	3-COLORING	198	t9.8	154	165	717.48	链接
+510	s088-2	三着色	3-COLORING	297	ix:s088-2	234	245	507.52	链接
+510	s089-1	通信复杂性	communication complexity	392	ix:s089-1	318	329	285.27	链接
+510	s090-1	紧致性定理	compactness theorem	85	ix:s090-1	64	75	68.58	链接
+510	s090-2	紧致性定理	compactness theorem	111	r5-2	83	94	428.31	链接
+510	s091-1	比较器门	comparator gate	390	ix:s091-1	316	327	324.7	链接
+510	s092-1	语言的补	complement of a language	142	ix:s092-1	110	121	169.16	链接
+510	s092-2	语言的补	complement of a language	219	ix:s092-2	172	183	386.3	链接
+510	s093-1	完备问题	complete problem	165	d8.2	129	140	66.55	链接
+510	s093-2	完备问题	complete problem	409	ix:s093-2	332	343	283.51	链接
+510	s095-1	平均情形	average-case	298	ix:s095-1	235	246	541.27	链接
+510	s096-1	Blum 复杂性	Blum	156	ix:s048-1	121	132	68.58	链接
+510	s097-1	电路复杂性	circuit	267	s11.4	210	221	618.58	链接
+510	s097-2	电路复杂性	circuit	268	m11.1	211	222	316.23	链接
+510	s097-3	电路复杂性	circuit	343	ix:s077-3	277	288	93.71	链接
+510	s098-1	通信复杂性	communication	392	ix:s089-1	318	329	285.27	链接
+510	s099-1	Kolmogorov 复杂性或描述复杂性	Kolmogorov or descriptive	52	ix:s099-1	38	49	363.02	链接
+510	s100-1	空间复杂性	space	35	ix:s100-1	26	37	524.99	链接
+510	s101-1	时间复杂性	time	29	d2.5	20	31	706.07	链接
+510	s102-1	复杂性类	complexity class	29	ix:s102-1	21	32	248.53	链接
+510	s102-2	复杂性类	complexity class	139	ix:s102-2	107	118	146.49	链接
+510	s103-1	归约的复合	composition of reductions	164	m8.2	127	138	700.0	链接
+510	s104-1	图灵机的计算	computation of a Turing machine	21	f2.1	14	25	355.72	链接
+510	s104-2	图灵机的计算	computation of a Turing machine	131	l6.1	101	112	537.89	链接
+510	s104-3	图灵机的计算	computation of a Turing machine	167	f8.3	130	141	70.87	链接
+510	s105-1	计算表	computation table	167	f8.3	130	141	70.87	链接
+510	s106-1	格局	configuration	21	ix:s106-1	14	25	626.61	链接
+510	s106-2	格局	configuration	28	ix:s106-2	20	31	285.51	链接
+510	s106-3	格局	configuration	38	ix:s106-3	28	39	164.18	链接
+510	s106-4	格局	configuration	45	ix:s106-4	34	45	99.09	链接
+510	s106-5	格局	configuration	128	ix:s106-5	98	109	115.37	链接
+510	s106-6	格局	configuration	147	ix:s106-6	114	125	599.0	链接
+510	s106-7	格局	configuration	398	ix:s106-7	322	333	290.65	链接
+510	s107-1	格局图	configuration graph	147	term:configgraph	115	126	206.47	链接
+510	s107-2	格局图	configuration graph	398	ix:s106-7	322	333	290.65	链接
+510	s108-1	合取	conjunction	73	ix:s108-1	55	66	461.29	链接
+510	s109-1	合取范式	conjunctive normal form	75	ix:s109-1	56	67	738.48	链接
+510	s110-1		coNP	219	ix:s110-1	172	183	250.25	链接
+510	s110-2		coNP	235	ix:s110-2	184	195	116.71	链接
+510	s111-1	一致的集合	consistent set	105	term:consistent	78	89	494.02	链接
+510	s111-2	一致的集合	consistent set	107	t5.7b	80	91	361.76	链接
+510	s112-1	最优化问题的常数限制	constant restriction of an optimization problem	324	ix:s112-1	259	270	728.31	链接
+510	s113-1	常量符号	constant symbol	86	term:const	65	76	388.58	链接
+510	s114-1	上下文无关文法判空	CONTEXT-FREE EMPTINESS	391	ix:s114-1	317	328	294.52	链接
+510	s115-1	上下文无关文法	context-free grammar	67	ix:s115-1	50	61	281.86	链接
+510	s115-2	上下文无关文法	context-free grammar	391	ix:s115-2	317	328	296.44	链接
+510	s116-1	上下文无关语言	context-free language	67	term:cfg	50	61	281.86	链接
+510	s117-1	上下文有关文法	context-sensitive grammar	66	ix:s117-1	50	61	127.53	链接
+510	s118-1	上下文有关语言	context-sensitive language	66	term:csg	50	61	127.53	链接
+510	s119-1	反证法	contradiction, arguing by	105	t5.4	78	89	516.27	链接
+510	s120-1	Cook 定理	Cook's theorem	171	t8.2	133	144	385.52	链接
+510	s121-1	弱验证器版本	weak verifier version	319	m13.4	256	267	185.94	链接
+510	s122-1		coRP	256	ix:s122-1	201	212	389.87	链接
+510	s122-2		coRP	272	n11.5.1	214	225	101.81	链接
+510	s123-1	计数问题	counting problem	439	ix:s123-1	357	368	250.25	链接
+510	s124-1	临界三着色	CRITICAL 3-COLORABILITY	415	critical3	336	347	454.67	链接
+510	s125-1	临界 Hamilton 路径	CRITICAL HAMILTON PATH	415	criticalHP	336	347	419.14	链接
+510	s126-1	临界可满足性	CRITICAL SAT	415	criticalSAT	336	347	331.8	链接
+511	s127-1	越界序列	crossing sequence	52	ix:s127-1	38	49	709.09	链接
+511	s128-1	纵横填字	CROSSWORD PUZZLE	211	ix:s128-1	165	176	381.72	链接
+511	s129-1	粗电路	crude circuit	344	ix:s129-1	277	288	550.36	链接
+511	s130-1	密码学	cryptography	279	ix:s130-1	221	232	254.32	链接
+511	s131-1	公钥密码体制	public-key	280	ix:s131-1	222	233	136.62	链接
+511	s132-1	随机化密码体制	randomized	286	ix:s132-1	226	237	493.87	链接
+511	s133-1	三正则图	cubic graph	233	ix:s133-1	183	194	504.28	链接
+511	s134-1	圈覆盖	CYCLE COVER	211	ix:s134-1	165	176	104.23	链接
+511	s134-2	圈覆盖	CYCLE COVER	440	ix:s134-2	358	369	82.82	链接
+511	s135-1	最优化问题的判定版	decision version of an optimization problem	9	ix:s135-1	5	16	653.04	链接
+511	s135-2	最优化问题的判定版	decision version of an optimization problem	13	ix:s135-2	8	19	607.71	链接
+511	s136-1	解密密钥 d	decoding key d	279	ix:s136-1	221	232	335.68	链接
+511	s137-1	演绎法	deduction technique	104	t5.3	78	89	137.62	链接
+511	s138-1	缺省规则	default	435	ix:s138-1	354	365	174.93	链接
+511	s139-1	扩张	extension	435	ix:s139-1	354	365	454.57	链接
+511	s140-1	缺省可满足性	DEFAULT SAT	435	ix:s140-1	354	365	606.71	链接
+511	s141-1	δ-扩张图	δ-expander	317	ix:s141-1	252	263	66.55	链接
+511	s142-1		ΔᵢP	424	d17.2	345	356	164.45	链接
+511	s142-2		ΔᵢP	433	n17.3.1	351	362	437.66	链接
+511	s142-3		ΔᵢP	434	n17.3.6	352	363	725.9	链接
+511	s143-1	稠密语言	dense language	336	ix:s143-1	271	282	434.57	链接
+511	s144-1	密度	density	336	ix:s144-1	271	282	274.57	链接
+511	s145-1	行列式	determinant	241	ix:s145-1	189	200	326.76	链接
+511	s145-2	行列式	determinant	242	ix:s145-2	189	200	543.21	链接
+511	s145-3	行列式	determinant	367	ix:s145-3	295	306	425.78	链接
+511	s146-1	符号行列式	symbolic	242	ix:s146-1	189	200	608.3	链接
+511	s147-1	对角化	diagonalization	60	ix:s147-1	45	56	414.57	链接
+511	s147-2	对角化	diagonalization	145	ix:s147-2	111	122	638.42	链接
+511	s148-1	离散对数	discrete logarithm	281	ix:s148-1	222	233	662.47	链接
+511	s148-2	离散对数	discrete logarithm	295	ix:s148-2	233	244	463.8	链接
+511	s149-1	不交路径	DISJOINT PATHS	214	ix:s149-1	167	178	518.76	链接
+511	s149-2	不交路径	DISJOINT PATHS	215	ix:s149-2	168	179	250.4	链接
+511	s150-1	析取	disjunction	73	ix:s150-1	55	66	445.01	链接
+511	s151-1	析取范式	disjunctive normal form	75	ix:s151-1	57	68	66.55	链接
+511	s152-1	分布式计算	distributed computation	481	ix:s152-1	391	402	249.49	链接
+511	s153-1	支配集	DOMINATING SET	208	ix:s153-1	162	173	141.48	链接
+511	s154-1		DP	412	d17.1	334	345	220.89	链接
+511	s154-2		DP	413	ix:s154-2	334	345	288.96	链接
+511	s154-3		DP	433	ix:s154-3	351	362	756.79	链接
+511	s155-1	对偶最优化问题	dual optimization problems	222	term:dual	174	185	198.64	链接
+511	s155-2	对偶最优化问题	dual optimization problems	236	ix:s155-2	185	196	457.22	链接
+511	s156-1	对偶	duality	222	ix:s156-1	174	185	182.36	链接
+511	s156-2	对偶	duality	236	ix:s155-2	185	196	457.22	链接
+511	s157-1		E	492	ix:s157-1	399	410	288.87	链接
+511	s157-2		E	500	ix:s157-2	406	417	259.01	链接
+511	s158-1	图的边	edge of a graph	3	term:edge	2	13	233.98	链接
+511	s159-1	无向边	undirected	188	ix:s159-1	147	158	452.14	链接
+511	s160-1	Eisenstein 矩形	Eisenstein's rectangle	251	f11.5	197	208	158.84	链接
+511	s161-1	初等语言	elementary language	498	ix:s161-1	404	415	681.11	链接
+511	s161-2	初等语言	elementary language	499	n20.2.1	405	416	174.64	链接
+511	s162-1	量词消去	elimination of quantifiers	502	ix:s162-1	408	419	185.39	链接
+511	s163-1	空串 ε	empty string ε	21	ix:s163-1	15	26	66.55	链接
+511	s164-1	加密密钥 e	encoding key e	279	ix:s136-1	221	232	335.68	链接
+511	s165-1	加密消息	encrypted message	279	ix:s165-1	221	232	351.95	链接
+511	s166-1	ε-近似算法	ε-approximate algorithm	300	ix:s007-1	237	248	525.54	链接
+511	s167-1	渐近近似	asymptotic	323	ix:s031-1	259	270	630.54	链接
+511	s168-1	相同输出	EQUAL OUTPUTS	234	n10.4.19	188	199	93.78	链接
+511	s168-2	相同输出	EQUAL OUTPUTS	240	ix:s168-2	188	199	236.87	链接
+511	s169-1	相等	equality	86	d5.1	65	76	323.5	链接
+511	s169-2	相等	equality	97	ix:s169-2	72	83	212.03	链接
+511	s170-1	Erdős--Rado 引理	Erdős--Rado lemma	345	l14.2	278	289	383.24	链接
+511	s171-1	Euclid 算法	Euclid's algorithm	14	ix:s171-1	10	21	186.18	链接
+511	s171-2	Euclid 算法	Euclid's algorithm	252	ix:s171-2	197	208	690.63	链接
+511	s171-3	Euclid 算法	Euclid's algorithm	273	ix:s171-3	215	226	714.07	链接
+511	s172-1	欧氏 Steiner 树	EUCLIDEAN STEINER TREE	209	ix:s172-1	163	174	276.63	链接
+511	s173-1	欧氏旅行商问题	EUCLIDEAN TSP	210	ix:s173-1	164	175	143.76	链接
+511	s174-1	三元集精确覆盖	EXACT COVER BY 3-SETS	207	ix:s174-1	161	172	665.38	链接
+511	s175-1	精确旅行商问题	EXACT TSP	411	exacttsp	333	344	334.6	链接
+511	s175-2	精确旅行商问题	EXACT TSP	413	ix:s175-2	335	346	66.55	链接
+511	s176-1	存在二阶逻辑	existential second-order logic	113	ix:s176-1	86	97	180.96	链接
+511	s177-1	Horn 型	Horn	176	ix:s177-1	137	148	527.19	链接
+511	s178-1	Krom 型	Krom	399	ix:s178-1	322	333	733.12	链接
+511	s179-1		EXP	142	ix:s179-1	109	120	705.86	链接
+511	s179-2		EXP	145	r7a	112	123	543.92	链接
+511	s179-3		EXP	491	s20.1	398	409	202.42	链接
+511	s179-4		EXP	499	n20.2.1	405	416	174.64	链接
+511	s179-5		EXP	500	ix:s179-5	406	417	68.58	链接
+511	s180-1	扩张图	expander	317	ix:s141-1	252	263	66.55	链接
+511	s181-1	随机变量的期望	expectation of a random variable	247	ix:s181-1	193	204	728.56	链接
+511	s183-1	原子表达式	atomic	87	term:atom	65	76	524.9	链接
+511	s184-1	布尔表达式	Boolean	73	ix:s059-1	55	66	351.7	链接
+511	s185-1	有界表达式	bounded	126	term:boundeds	95	106	733.33	链接
+511	s186-1	一阶表达式	first-order	88	ix:s186-1	65	76	524.9	链接
+511	s187-1	二阶表达式	second-order	113	ix:s176-1	86	97	180.96	链接
+511	s188-1		EXPSPACE	497	ix:s188-1	404	415	499.08	链接
+511	s188-2		EXPSPACE	499	n20.2.1	405	416	174.64	链接
+511	s189-1	整数分解	FACTORING	230	ix:s189-1	181	192	104.73	链接
+511	s189-2	整数分解	FACTORING	237	ix:s189-2	186	197	727.01	链接
+511	s190-1	假	false	74	d4.2	55	66	584.16	链接
+511	s191-1	假阴性	false negative	244	ix:s191-1	191	202	577.87	链接
+511	s192-1	假阳性	false positive	244	ix:s192-1	192	203	180.33	链接
+511	s193-1	电路族	family of circuits	267	ix:s051-3	211	222	66.55	链接
+511	s194-1	一致的	uniform	269	d11.4cont	212	223	66.55	链接
+511	s195-1	可行解	feasible solution	236	ix:s195-1	185	196	550.43	链接
+511	s195-2	可行解	feasible solution	299	d13.1	237	248	394.54	链接
+511	s196-1	Fermat 检验	Fermat test	247	ix:s196-1	194	205	330.81	链接
+511	s197-1	Fermat 见证	Fermat witness	273	n11.5.10	216	227	203.12	链接
+511	s198-1	Fermat 小定理	Fermat's (little) theorem	225	l10.3	177	188	307.1	链接
+511	s199-1	有限自动机	finite automaton	55	n2.8.11	40	51	135.5	链接
+511	s199-2	有限自动机	finite automaton	56	ix:s199-2	41	52	730.0	链接
+511	s200-1	一阶逻辑	first-order logic	87	ix:s200-1	65	76	146.49	链接
+511	s201-1	一阶可满足性	FIRST-ORDER SAT	495	ix:s201-1	402	413	535.03	链接
+511	s202-1	不动点逻辑	fixpoint logic	120	ix:s202-1	91	102	548.45	链接
+511	s203-1	流	flow	8	ix:s203-1	5	16	349.48	链接
+511	s204-1		FNP	229	ix:s204-1	180	191	312.54	链接
+511	s204-2		FNP	230	ix:s204-2	180	191	548.8	链接
+511	s204-3		FNP	235	ix:s110-2	184	195	116.71	链接
+511	s205-1		FP	229	ix:s205-1	180	191	328.81	链接
+511	s205-2		FP	230	ix:s205-2	180	191	548.8	链接
+511	s205-3		FP	235	ix:s110-2	184	195	116.71	链接
+511	s206-1		FP^NP	416	ix:s206-1	337	348	214.91	链接
+511	s206-2		FP^NP	418	ix:s206-2	338	349	669.17	链接
+512	s207-1		FP^(NP[log n])	423	ix:s207-1	343	354	651.67	链接
+512	s208-1	函数版 SAT	FSAT	228	ix:s208-1	179	190	244.52	链接
+512	s208-2	函数版 SAT	FSAT	230	ix:s208-2	180	191	565.08	链接
+512	s209-1	满门	full gate	379	ix:s209-1	306	317	490.94	链接
+512	s210-1	函数问题	function problems	227	ix:s210-1	179	190	158.6	链接
+512	s211-1	函数符号	function symbol	86	term:funcsym	65	76	323.5	链接
+512	s212-1	Gödel 论 P 与 NP	Gödel on P ≟ NP	179	n8.4.9	140	151	453.55	链接
+512	s213-1	构件	gadget	187	ix:s213-1	146	157	650.3	链接
+512	s213-2	构件	gadget	420	ix:s213-2	340	351	318.36	链接
+512	s214-1	选择构件	choice	194	f9.4	151	162	611.69	链接
+512	s214-2	选择构件	choice	443	f18.2	360	371	392.29	链接
+512	s215-1	选择与一致性的联合构件	choice-consistency	200	f9.9	156	167	181.07	链接
+512	s216-1	一致性构件	consistency	195	f9.5	152	163	336.88	链接
+512	s216-2	一致性构件	consistency	421	f17.4	341	352	70.87	链接
+512	s216-3	一致性构件	consistency	445	f18.4	361	372	313.22	链接
+512	s217-1	约束构件或子句构件	constraint (or clause)	197	f9.7	154	165	70.87	链接
+512	s217-2	约束构件或子句构件	constraint (or clause)	422	f17.5	342	353	70.87	链接
+512	s217-3	约束构件或子句构件	constraint (or clause)	444	f18.3	360	371	637.53	链接
+512	s218-1	间隙定理	gap theorem	145	t7.3	113	124	66.55	链接
+512	s219-1	电路的门	gate of a circuit	80	term:gate	59	70	711.87	链接
+512	s220-1	Gauss 引理	Gauss' lemma	249	l11.4	195	206	583.07	链接
+512	s221-1	Gauss 消元法	Gaussian elimination	242	ix:s221-1	189	200	673.39	链接
+512	s221-2	Gauss 消元法	Gaussian elimination	272	n11.5.3	214	225	443.43	链接
+512	s222-1	地名接龙	GEOGRAPHY	460	geography	371	382	725.15	链接
+512	s223-1	围棋	GO	462	ix:s223-1	373	384	582.51	链接
+512	s224-1	目标 K	goal K	9	ix:s224-1	5	16	669.32	链接
+512	s225-1	Gödel 完备性定理	Gödel's completeness theorem	107	t5.7	80	91	320.94	链接
+512	s226-1	Gödel 不完备性定理	Gödel's incompleteness theorem	134	r6-2	103	114	700.4	链接
+512	s227-1	文法	grammar	66	ix:s074-1	49	60	452.56	链接
+512	s228-1	图	graph	3	ix:s228-1	2	13	233.98	链接
+512	s228-2	图	graph	26	ix:s228-2	18	29	503.36	链接
+512	s228-3	图	graph	89	ix:s228-3	66	77	391.18	链接
+512	s228-4	图	graph	93	ix:s228-4	69	80	317.74	链接
+512	s229-1	二分图	bipartite	11	ix:s045-1	7	18	602.42	链接
+512	s229-2	二分图	bipartite	213	ix:s045-2	166	177	401.62	链接
+512	s230-1	弦图	chordal	213	ix:s075-1	166	177	588.66	链接
+512	s231-1	三正则图	cubic	233	ix:s133-1	183	194	504.28	链接
+512	s232-1	区间图	interval	213	ix:s232-1	166	177	423.27	链接
+512	s233-1	完美图	perfect	214	ix:s233-1	167	178	301.08	链接
+512	s234-1	周期图	periodic	493	ix:s234-1	393	404	115.37	链接
+512	s235-1	平面图	planar	210	ix:s235-1	164	175	587.02	链接
+512	s236-1	图的表示	representation	4	term:adjmat	3	14	66.55	链接
+512	s236-2	图的表示	representation	26	f2.4	19	30	192.23	链接
+512	s237-1	简洁图	succinct	493	ix:s237-1	400	411	193.41	链接
+512	s238-1	对称图或无向图	symmetric or undirected	93	ix:s238-1	69	80	640.81	链接
+512	s238-2	对称图或无向图	symmetric or undirected	94	f5.2	70	81	70.87	链接
+512	s238-3	对称图或无向图	symmetric or undirected	188	ix:s159-1	147	158	452.14	链接
+512	s238-4	对称图或无向图	symmetric or undirected	401	s16.3	325	336	162.83	链接
+512	s239-1	图同构	GRAPH ISOMORPHISM	291	ix:s239-1	229	240	645.37	链接
+512	s239-2	图同构	GRAPH ISOMORPHISM	329	ix:s239-2	265	276	290.26	链接
+512	s240-1	图不同构	GRAPH NONISOMORPHISM	291	ix:s240-1	229	240	726.73	链接
+512	s241-1	图的可靠度	GRAPH RELIABILITY	441	ix:s241-1	358	369	219.82	链接
+512	s242-1	图论	graph theory	89	ix:s228-3	66	77	391.18	链接
+512	s242-2	图论	graph theory	93	ix:s228-4	69	80	317.74	链接
+512	s242-3	图论	graph theory	94	ix:s242-3	70	81	222.65	链接
+512	s242-4	图论	graph theory	112	ix:s242-4	84	95	532.13	链接
+512	s242-5	图论	graph theory	173	ix:s242-5	134	145	689.66	链接
+512	s242-6	图论	graph theory	176	ix:s242-6	137	148	543.47	链接
+512	s243-1	图上的 φ 模型检验	φ-GRAPHS	94	ix:s243-1	70	81	255.2	链接
+512	s243-2	图上的 φ 模型检验	φ-GRAPHS	95	ix:s243-2	70	81	635.06	链接
+512	s243-3	图上的 φ 模型检验	φ-GRAPHS	112	ix:s243-3	84	95	580.94	链接
+512	s243-4	图上的 φ 模型检验	φ-GRAPHS	172	ix:s243-4	134	145	657.12	链接
+512	s244-1	群论	group theory	103	ix:s244-1	77	88	176.04	链接
+512	s244-2	群论	group theory	136	ix:s244-2	105	116	420.09	链接
+512	s245-1	Grzegorczyk 层级	Grzegorczyk hierarchy	357	ix:s245-1	288	299	385.42	链接
+512	s246-1	停机问题	HALTING	59	ix:s246-1	44	55	564.7	链接
+512	s246-2	停机问题	HALTING	60	ix:s246-2	45	56	567.46	链接
+512	s247-1	Hamilton 圈	HAMILTON CYCLE	209	ix:s247-1	163	174	712.08	链接
+512	s248-1	Hamilton 路径	HAMILTON PATH	114	ix:s248-1	87	98	82.82	链接
+512	s248-2	Hamilton 路径	HAMILTON PATH	193	ix:s248-2	151	162	413.79	链接
+512	s249-1	Hamilton 路径的补问题	HAMILTON PATH COMPLEMENT	219	ix:s249-1	172	183	370.03	链接
+512	s250-1	Hamilton 路径计数	#HAMILTON PATH	441	ix:s250-1	358	369	559.01	链接
+512	s250-2	Hamilton 路径计数	#HAMILTON PATH	442	t18.2	359	370	420.29	链接
+512	s251-1	愉快网络	HAPPYNET	231	ix:s251-1	181	192	644.86	链接
+512	s252-1	散列表	hash table	337	ix:s252-1	272	283	151.41	链接
+512	s253-1	Herbrand 定理	Herbrand's theorem	119	ix:s253-1	90	101	501.95	链接
+512	s254-1	启发式算法	heuristic	300	ix:s254-1	238	249	285.82	链接
+512	s254-2	启发式算法	heuristic	303	ix:s010-1	240	251	120.35	链接
+512	s256-1	算术层级	arithmetical	68	ix:s026-1	51	62	392.61	链接
+512	s257-1	布尔层级	Boolean	434	ix:s061-1	352	363	638.77	链接
+512	s258-1	Chomsky 层级	Chomsky	66	ix:s074-1	49	60	452.56	链接
+512	s259-1	指数层级	exponential	498	ix:s259-1	404	415	664.84	链接
+512	s259-2	指数层级	exponential	499	n20.2.1	405	416	174.64	链接
+512	s260-1	Grzegorczyk 层级	Grzegorczyk	357	ix:s245-1	288	299	385.42	链接
+512	s261-1	非确定性空间层级	nondeterministic space	155	n7.4.10	120	131	398.59	链接
+512	s261-2	非确定性空间层级	nondeterministic space	500	ix:s261-2	406	417	89.17	链接
+512	s262-1	非确定性时间层级	nondeterministic time	155	n7.4.10	120	131	398.59	链接
+512	s263-1	多项式层级	polynomial	433	n17.3.1	351	362	437.66	链接
+512	s264-1	空间层级	space	145	t7.2	112	123	653.51	链接
+512	s265-1	时间层级	time	145	t7.1	112	123	456.58	链接
+512	s266-1	Hopfield 神经网络	Hopfield neural net	232	ix:s266-1	182	193	335.78	链接
+512	s266-2	Hopfield 神经网络	Hopfield neural net	239	ix:s266-2	187	198	600.45	链接
+512	s267-1	Horn 子句	Horn clause	78	ix:s082-1	58	69	559.49	链接
+512	s267-2	Horn 子句	Horn clause	116	ix:s082-2	88	99	318.02	链接
+512	s268-1	Horn 可满足性	HORNSAT	79	ix:s268-1	59	70	213.0	链接
+512	s268-2	Horn 可满足性	HORNSAT	117	ix:s268-2	89	100	180.45	链接
+512	s268-3	Horn 可满足性	HORNSAT	176	r8-2	138	149	255.34	链接
+512	s268-4	Horn 可满足性	HORNSAT	229	ix:s268-4	180	191	345.09	链接
+512	s269-1	Immerman--Szelepcsényi 定理	Immerman--Szelepcsényi theorem	151	t7.6	117	128	316.48	链接
+512	s270-1	蕴涵项	implicant	75	ix:s270-1	57	68	66.55	链接
+512	s271-1	原地接受	IN-PLACE ACCEPTANCE	480	inplace	390	401	112.97	链接
+512	s272-1	原地发散	IN-PLACE DIVERGENCE	481	divergence	390	401	468.3	链接
+512	s273-1	不一致的集合	inconsistent set	105	ix:s273-1	78	89	477.74	链接
+512	s274-1	独立集	INDEPENDENT SET	188	term:indset	147	158	549.77	链接
+512	s274-2	独立集	INDEPENDENT SET	208	ix:s274-2	162	173	541.68	链接
+512	s274-3	独立集	INDEPENDENT SET	210	ix:s274-3	164	175	719.16	链接
+512	s274-4	独立集	INDEPENDENT SET	213	ix:s274-4	166	177	399.52	链接
+512	s274-5	独立集	INDEPENDENT SET	307	ix:s274-5	243	254	575.61	链接
+512	s275-1	度数至多为 4 的图上的独立集	4-DEGREE INDEPENDENT SET	190	r9-4a	148	159	745.4	链接
+512	s275-2	度数至多为 4 的图上的独立集	4-DEGREE INDEPENDENT SET	313	ix:s275-2	248	259	478.42	链接
+512	s275-3	度数至多为 4 的图上的独立集	4-DEGREE INDEPENDENT SET	318	ix:s275-3	254	265	508.84	链接
+512	s276-1	度数至多为 k 的图上的独立集	k-DEGREE INDEPENDENT SET	190	ix:s276-1	148	159	693.59	链接
+512	s276-2	度数至多为 k 的图上的独立集	k-DEGREE INDEPENDENT SET	309	ix:s276-2	245	256	282.31	链接
+512	s277-1	归纳公理	induction axiom	126	nt15	95	106	522.86	链接
+512	s278-1	本质顺序的问题	inherently sequential problem	365	ix:s278-1	294	305	445.61	链接
+512	s278-2	本质顺序的问题	inherently sequential problem	381	ix:s278-2	308	319	215.4	链接
+512	s278-3	本质顺序的问题	inherently sequential problem	389	n15.5.12	315	326	357.16	链接
+512	s279-1	整数规划	INTEGER PROGRAMMING	201	ix:s279-1	157	168	414.24	链接
+512	s279-2	整数规划	INTEGER PROGRAMMING	217	ix:s279-2	170	181	186.18	链接
+512	s279-3	整数规划	INTEGER PROGRAMMING	502	ix:s279-3	407	418	740.14	链接
+513	s280-1	交互式证明	interactive proof	289	ix:s280-1	228	239	741.13	链接
+513	s281-1	交互式证明系统	interactive proof system	289	d12.3	229	240	235.25	链接
+513	s281-2	交互式证明系统	interactive proof system	475	ix:s281-2	385	396	66.55	链接
+513	s282-1	多证明者	multiprover	507	term:multipp	411	422	602.2	链接
+513	s283-1	区间图	interval graph	213	ix:s232-1	166	177	423.27	链接
+513	s284-1	逆	inverse	367	ix:s284-1	295	306	425.78	链接
+513	s285-1		IP	290	ix:s285-1	229	240	555.04	链接
+513	s285-2		IP	475	ix:s285-2	385	396	66.55	链接
+513	s285-3		IP	480	r19-8	389	400	563.43	链接
+513	s286-1	隔离引理	isolating lemma	383	l15.1	309	320	183.32	链接
+513	s287-1	同构猜想	isomorphism conjecture	351	ix:s287-1	283	294	68.58	链接
+513	s288-1	正当概括法	justified generalization	106	t5.5	78	89	677.66	链接
+513	s289-1	König 引理	König's lemma	85	ix:s289-1	63	74	736.29	链接
+513	s290-1	核	kernel	208	ix:s290-1	162	173	611.58	链接
+513	s291-1	背包问题	KNAPSACK	202	ix:s291-1	157	168	665.17	链接
+513	s291-2	背包问题	KNAPSACK	203	ix:s291-2	159	170	66.55	链接
+513	s291-3	背包问题	KNAPSACK	305	ix:s291-3	242	253	204.76	链接
+513	s292-1	背包加密方案	knapsack encryption scheme	294	n12.3.2	232	243	335.28	链接
+513	s293-1	Kolmogorov 复杂性或描述复杂性	Kolmogorov or descriptive complexity	52	ix:s099-1	38	49	363.02	链接
+513	s294-1	Krom 子句	Krom clause	399	ix:s178-1	322	333	733.12	链接
+513	s295-1	Krom 句子	Krom sentence	399	ix:s178-1	322	333	733.12	链接
+513	s296-1		L	35	ix:s296-1	26	37	541.26	链接
+513	s296-2		L	142	ix:s296-2	109	120	722.13	链接
+513	s296-3		L	148	r7b	115	126	506.52	链接
+513	s296-4		L	395	ix:s296-4	320	331	270.59	链接
+513	s296-5		L	405	ix:s296-5	328	339	117.8	链接
+513	s296-6		L	406	ix:s296-6	329	340	335.25	链接
+513	s297-1	L-归约	L-reduction	309	ix:s297-1	245	256	641.19	链接
+513	s298-1	语言	language	24	ix:s298-1	17	28	532.47	链接
+513	s299-1	稠密语言	dense	336	ix:s143-1	271	282	434.57	链接
+513	s300-1	稀疏语言	sparse	336	ix:s300-1	271	282	418.3	链接
+513	s301-1	一元语言	unary	336	ix:s143-1	271	282	434.57	链接
+513	s301-2	一元语言	unary	337	ix:s301-2	271	282	587.0	链接
+513	s302-1	Las Vegas 算法	Las Vegas algorithm	256	ix:s009-1	201	212	568.87	链接
+513	s303-1	二次互反律	law of quadratic reciprocity	249	l11.5	196	207	242.48	链接
+513	s304-1	叶语言	leaf language	504	ix:s304-1	410	421	319.31	链接
+513	s305-1	Legendre 符号	Legendre symbol (·|·)	249	ix:s305-1	195	206	510.11	链接
+513	s306-1	线性整除性	LINEAR DIVISIBILITY	236	ix:s306-1	185	196	180.48	链接
+513	s307-1	线性规划	LINEAR PROGRAMMING	201	term:lp	157	168	567.66	链接
+513	s307-2	线性规划	LINEAR PROGRAMMING	354	n14.5.13	286	297	243.13	链接
+513	s307-3	线性规划	LINEAR PROGRAMMING	502	ix:s307-3	407	418	740.14	链接
+513	s308-1	线性加速	linear speedup	32	t2.2	23	34	421.63	链接
+513	s309-1	文字	literal	73	ix:s309-1	55	66	461.29	链接
+513	s310-1	逻辑	logic	71	part二	53	64	70.87	链接
+513	s311-1	逻辑程序设计	logic programming	84	ix:s311-1	63	74	360.14	链接
+513	s311-2	逻辑程序设计	logic programming	179	ix:s311-2	141	152	211.38	链接
+513	s312-1	逻辑刻画	logical characterization	173	t8.3	135	146	186.31	链接
+513	s312-2	逻辑刻画	logical characterization	176	t8.4	138	149	66.55	链接
+513	s312-3	逻辑刻画	logical characterization	399	ix:s312-3	322	333	668.03	链接
+513	s312-4	逻辑刻画	logical characterization	435	n17.3.10	353	364	548.36	链接
+513	s313-1	(log n,1)-受限验证器	(log n,1)-restricted verifier	320	ix:s313-1	256	267	504.19	链接
+513	s314-1	最长路径	LONGEST PATH	209	ix:s314-1	163	174	575.18	链接
+513	s315-1	Löwenheim--Skolem 定理	Löwenheim--Skolem theorem	111	r5-5	84	95	342.55	链接
+513	s316-1	多数可满足性	MAJSAT	256	ix:s316-1	201	212	671.23	链接
+513	s317-1	主巡回 TSP	master tour TSP	435	n17.3.11	353	364	570.57	链接
+513	s318-1	匹配	matching	11	ix:s318-1	7	18	634.97	链接
+513	s318-2	匹配	matching	12	ix:s318-2	7	18	700.06	链接
+513	s318-3	匹配	matching	17	ix:s318-3	12	23	420.09	链接
+513	s318-4	匹配	matching	301	ix:s318-4	238	249	531.41	链接
+513	s318-5	匹配	matching	381	ix:s318-5	307	318	673.39	链接
+513	s318-6	匹配	matching	440	ix:s318-6	357	368	411.44	链接
+513	s319-1	带权匹配	weighted	382	ix:s319-1	308	319	311.72	链接
+513	s320-1	匹配问题	MATCHING	12	ix:s320-1	7	18	716.33	链接
+513	s320-2	匹配问题	MATCHING	241	ix:s320-2	189	200	324.14	链接
+513	s320-3	匹配问题	MATCHING	349	ix:s320-3	282	293	102.08	链接
+513	s320-4	匹配问题	MATCHING	381	ix:s320-4	307	318	689.66	链接
+513	s320-5	匹配问题	MATCHING	440	e18.2	357	368	378.9	链接
+513	s321-1	二分图的完美匹配数的奇偶性	⊕MATCHING	449	ix:s321-1	364	375	591.28	链接
+513	s322-1	矩阵求逆	matrix inversion	367	ix:s322-1	295	306	557.87	链接
+513	s323-1	矩阵乘法	matrix multiplication	360	ix:s323-1	289	300	485.19	链接
+513	s324-1	最大平分割	MAX BISECTION	192	ix:s324-1	150	161	629.65	链接
+513	s324-2	最大平分割	MAX BISECTION	193	ix:s324-2	151	162	66.55	链接
+513	s325-1	最大割	MAX CUT	191	ix:s325-1	149	160	384.69	链接
+513	s325-2	最大割	MAX CUT	303	ix:s325-2	240	251	90.23	链接
+513	s326-1	最大流	MAX FLOW	8	ix:s326-1	5	16	398.3	链接
+513	s326-2	最大流	MAX FLOW	12	ix:s326-2	8	19	296.81	链接
+513	s326-3	最大流	MAX FLOW	16	ix:s326-3	11	22	554.34	链接
+513	s326-4	最大流	MAX FLOW	365	ix:s326-4	294	305	157.37	链接
+513	s326-5	最大流	MAX FLOW	377	oddmax	304	315	722.21	链接
+513	s326-6	最大流	MAX FLOW	378	ix:s326-6	305	316	99.09	链接
+513	s326-7	最大流	MAX FLOW	383	ix:s326-7	309	320	652.39	链接
+513	s327-1	最大流的判定版	MAX FLOW (D)	9	ix:s135-1	5	16	653.04	链接
+513	s327-2	最大流的判定版	MAX FLOW (D)	391	ix:s327-2	316	327	705.69	链接
+513	s328-1	最大不全相等可满足性	MAX NAESAT	318	ix:s328-1	254	265	564.61	链接
+513	s329-1	最大输出	MAX OUTPUT	416	maxout	337	348	416.03	链接
+513	s330-1	最大二可满足性	MAX2SAT	186	ix:s330-1	145	156	670.9	链接
+513	s331-1	最大权可满足性	MAX-WEIGHT SAT	416	mwSAT	337	348	364.22	链接
+513	s332-1	最大流最小割定理	max-flow min-cut theorem	9	ix:s332-1	6	17	114.29	链接
+513	s332-2	最大流最小割定理	max-flow min-cut theorem	15	ix:s332-2	11	22	382.07	链接
+513	s332-3	最大流最小割定理	max-flow min-cut theorem	221	ix:s332-3	174	185	149.82	链接
+513	s332-4	最大流最小割定理	max-flow min-cut theorem	381	ix:s332-4	307	318	377.84	链接
+513	s333-1	极大独立集	maximal independent set	389	ix:s333-1	315	326	385.64	链接
+513	s334-1	字典序最先的	lexicographically first	390	ix:s334-1	316	327	197.14	链接
+513	s335-1		MAXPCP	327	ix:s335-1	263	274	457.83	链接
+513	s336-1	最大可满足性	MAXSAT	186	ix:s336-1	145	156	719.71	链接
+513	s336-2	最大可满足性	MAXSAT	301	ix:s336-2	238	249	675.88	链接
+513	s336-3	最大可满足性	MAXSAT	302	ix:s336-3	239	250	464.72	链接
+513	s337-1	最多可满足子句数	MAX SAT SIZE	423	ix:s337-1	344	355	115.37	链接
+513	s338-1	最大三可满足性	MAX3SAT	314	ix:s338-1	249	260	660.4	链接
+513	s339-1	至多三次出现的 MAX3SAT	3-OCCURRENCE MAX3SAT	315	ix:s339-1	250	261	502.12	链接
+513	s339-2	至多三次出现的 MAX3SAT	3-OCCURRENCE MAX3SAT	316	ix:s339-2	251	262	450.11	链接
+513	s339-3	至多三次出现的 MAX3SAT	3-OCCURRENCE MAX3SAT	318	ix:s339-3	253	264	662.64	链接
+513	s340-1	至多五次出现的 MAX2SAT	5-OCCURRENCE MAX2SAT	318	ix:s340-1	254	265	546.34	链接
+513	s341-1	最大广义可满足性（每式至多 k 个变量）	k-MAXGSAT	302	ix:s341-1	239	250	584.6	链接
+513	s342-1		MAXSNP	312	ix:s342-1	247	258	730.09	链接
+513	s342-2		MAXSNP	314	ix:s342-2	249	260	337.78	链接
+513	s342-3		MAXSNP	318	ix:s342-3	254	265	448.15	链接
+513	s342-4		MAXSNP	325	ix:s342-4	261	272	393.2	链接
+513	s342-5		MAXSNP	327	ix:s342-5	263	274	320.01	链接
+513	s343-1	MAXSNP 完备问题	MAXSNP-complete problems	314	ix:s343-1	249	260	602.61	链接
+513	s343-2	MAXSNP 完备问题	MAXSNP-complete problems	322	ix:s343-2	258	269	232.26	链接
+513	s344-1		MAXSNP₀	312	ix:s344-1	247	258	601.23	链接
+513	s345-1	隔空扑克	mental poker	289	ix:s345-1	228	239	172.23	链接
+513	s346-1	最小割的判定版	MIN CUT (D)	221	ix:s346-1	174	185	82.82	链接
+513	s347-1	最小电路	MINIMUM CIRCUIT	427	mincirc	347	358	359.53	链接
+513	s348-1	最少着色	MINIMUM COLORING	324	ix:s348-1	259	270	742.55	链接
+513	s348-2	最少着色	MINIMUM COLORING	327	ix:s348-2	263	274	87.8	链接
+513	s349-1	最小无向核	MINIMUM UNDIRECTED KERNEL	209	ix:s349-1	163	174	101.04	链接
+513	s349-2	最小无向核	MINIMUM UNDIRECTED KERNEL	325	ix:s349-2	260	271	712.35	链接
+513	s350-1	最小权完美匹配	minimum-weight perfect matching	382	ix:s319-1	308	319	311.72	链接
+513	s351-1		MIP	506	ix:s351-1	411	422	616.44	链接
+513	s352-1	模型	model	90	ix:s352-1	67	78	147.91	链接
+513	s352-2	模型	model	92	ix:s352-2	68	79	546.16	链接
+513	s352-3	模型	model	111	ix:s352-3	83	94	518.64	链接
+513	s352-4	模型	model	114	ix:s352-4	86	97	246.05	链接
+513	s353-1	单调电路求值	MONOTONE CIRCUIT VALUE	178	ix:s353-1	140	151	120.37	链接
+514	s354-1	Monte Carlo 算法	Monte Carlo algorithm	244	ix:s011-1	191	202	545.33	链接
+514	s354-2	Monte Carlo 算法	Monte Carlo algorithm	247	ix:s011-2	194	205	224.1	链接
+514	s354-3	Monte Carlo 算法	Monte Carlo algorithm	253	r11-2	199	210	318.85	链接
+514	s355-1	判合数	for compositeness	253	r11-2	199	210	318.85	链接
+514	s355-2	判合数	for compositeness	274	ix:s355-2	216	227	427.36	链接
+514	s356-1	判定 2SAT	for 2SAT	247	ix:s356-1	194	205	224.1	链接
+514	s357-1	判无向可达性	for REACHABILITY	404	ix:s357-1	327	338	556.29	链接
+514	s358-1	判定 SAT 的 Monte Carlo 预言机算法	Monte Carlo oracle algorithm for SAT	449	ix:s358-1	365	376	87.45	链接
+514	s359-1	多线性函数	multilinear function	507	ix:s359-1	412	423	436.91	链接
+514	s360-1	不全相等可满足性	NAESAT	187	ix:s360-1	146	157	731.67	链接
+514	s360-2	不全相等可满足性	NAESAT	191	ix:s360-2	149	160	520.84	链接
+514	s361-1		NC	375	s15.3	303	314	343.35	链接
+514	s361-2		NC	385	n15.5.1	311	322	101.81	链接
+514	s361-3		NC	395	ix:s361-3	320	331	303.13	链接
+514	s361-4		NC	405	ix:fnSC405	328	339	734.41	链接
+514	s362-1		NC₁	386	ix:s362-1	312	323	201.86	链接
+514	s362-2		NC₁	395	ix:s362-2	320	331	341.65	链接
+514	s363-1		NC₂	395	ix:s362-2	320	331	341.65	链接
+514	s364-1		NCᵢ	376	ix:s364-1	303	314	707.19	链接
+514	s364-2		NCᵢ	385	ix:s364-2	312	323	121.33	链接
+514	s364-3		NCᵢ	396	t16.1	320	331	341.65	链接
+514	s364-4		NCᵢ	405	n16.4.1	328	339	101.81	链接
+514	s365-1	NC 算法	NC algorithm	376	ix:s012-1	303	314	690.92	链接
+514	s366-1		NE	492	ix:s157-1	399	410	288.87	链接
+514	s367-1	负例	negative example	346	ix:s367-1	279	290	397.22	链接
+514	s368-1	网络	network	8	ix:s368-1	5	16	300.67	链接
+514	s369-1	排队网络	network of queues	505	ix:s369-1	411	422	287.26	链接
+514	s370-1		NEXP	491	s20.1	398	409	202.42	链接
+514	s370-2		NEXP	499	n20.2.1	405	416	174.64	链接
+514	s371-1		NL	142	ix:s371-1	109	120	722.13	链接
+514	s371-2		NL	148	r7b	115	126	506.52	链接
+514	s371-3		NL	395	s16.1	320	331	223.9	链接
+514	s371-4		NL	398	t16.2	322	333	219.65	链接
+514	s371-5		NL	405	ix:s371-5	328	339	512.23	链接
+514	s372-1	顶点覆盖	NODE COVER	190	ix:s372-1	149	160	229.27	链接
+514	s372-2	顶点覆盖	NODE COVER	210	ix:s372-2	164	175	719.16	链接
+514	s372-3	顶点覆盖	NODE COVER	300	ix:s372-3	238	249	255.91	链接
+514	s373-1	度数至多为 4 的图上的顶点覆盖	4-DEGREE NODE COVER	318	ix:s373-1	254	265	528.08	链接
+514	s374-1	度数至多为 k 的图上的顶点覆盖	k-DEGREE NODE COVER	310	ix:s374-1	246	257	254.38	链接
+514	s374-2	度数至多为 k 的图上的顶点覆盖	k-DEGREE NODE COVER	313	ix:s374-2	248	259	664.04	链接
+514	s375-1	图的结点或顶点	node or vertex of a graph	3	term:node	2	13	233.98	链接
+514	s376-1	非确定性图灵机	nondeterministic Turing machine	45	ix:s376-1	33	44	669.32	链接
+514	s376-2	非确定性图灵机	nondeterministic Turing machine	171	ix:s376-2	133	144	489.13	链接
+514	s377-1		NP	46	ix:s377-1	34	45	672.51	链接
+514	s377-2		NP	142	ix:s377-2	109	120	689.58	链接
+514	s377-3		NP	148	ix:s377-3	115	126	506.52	链接
+514	s377-4		NP	166	ix:s377-4	129	140	167.17	链接
+514	s377-5		NP	171	ix:s377-5	133	144	363.27	链接
+514	s377-6		NP	173	ix:s377-6	135	146	115.37	链接
+514	s377-7		NP	181	ix:s377-7	142	153	141.99	链接
+514	s377-8		NP	235	n10.4.1	184	195	100.72	链接
+514	s377-9		NP	257	ix:s377-9	202	213	170.16	链接
+514	s377-10		NP	272	n11.5.1	214	225	101.81	链接
+514	s377-11		NP	319	s13.3	255	266	610.68	链接
+514	s377-12		NP	321	t13.13	257	268	370.62	范围末端
+514	s377-13		NP	330	ix:s377-13	266	277	66.55	链接
+514	s377-14		NP	433	n17.3.1	351	362	437.66	链接
+514	s377-15		NP	499	n20.2.1	405	416	174.64	链接
+514	s378-1	NP 完备问题	NP-complete problem	181	c9	142	153	70.87	链接
+514	s378-2	NP 完备问题	NP-complete problem	330	t14.1	266	277	66.55	链接
+514	s378-3	NP 完备问题	NP-complete problem	336	ix:s378-3	271	282	99.57	链接
+514	s378-4	NP 完备问题	NP-complete problem	350	ix:s378-4	282	293	670.28	链接
+514	s379-1		NP ∩ coNP	221	ix:s379-1	173	184	577.38	链接
+514	s379-2		NP ∩ coNP	222	ix:s379-2	174	185	551.89	链接
+514	s379-3		NP ∩ coNP	235	ix:s110-2	184	195	116.71	链接
+514	s379-4		NP ∩ coNP	255	ix:s379-4	200	211	731.42	链接
+514	s379-5		NP ∩ coNP	412	ix:s379-5	334	345	256.42	链接
+514	s380-1		NSPACE(f(n))	141	ix:s380-1	109	120	490.2	链接
+514	s380-2		NSPACE(f(n))	147	t7.4	114	125	66.55	链接
+514	s380-3		NSPACE(f(n))	151	ix:s380-3	117	128	229.27	链接
+514	s380-4		NSPACE(f(n))	153	ix:s380-4	118	129	462.21	链接
+514	s381-1		NTIME(f(n))	47	ix:s381-1	35	46	451.53	链接
+514	s381-2		NTIME(f(n))	141	ix:s381-2	109	120	473.93	链接
+514	s381-3		NTIME(f(n))	147	t7.4	114	125	66.55	链接
+514	s381-4		NTIME(f(n))	353	ix:s381-4	285	296	540.09	链接
+514	s382-1	数论	number theory	88	ix:s382-1	66	77	105.07	链接
+514	s382-2	数论	number theory	91	ix:s382-2	68	79	304.64	链接
+514	s382-3	数论	number theory	111	ix:s382-3	83	94	518.64	链接
+514	s382-4	数论	number theory	123	ix:s382-4	93	104	162.33	链接
+514	s382-5	数论	number theory	132	f6.4	102	113	70.87	链接
+514	s382-6	数论	number theory	503	ix:s382-6	409	420	205.4	链接
+514	s383-1	大 O 记号	O-notation	5	d1.1	3	14	397.54	链接
+514	s384-1	奇数最大流	ODD MAX FLOW	377	oddmax	304	315	722.21	链接
+514	s384-2	奇数最大流	ODD MAX FLOW	378	ix:s384-2	305	316	197.0	链接
+514	s385-1	三者恰一可满足性	ONE-IN-THREE SAT	207	ix:s385-1	161	172	651.14	链接
+514	s386-1	一次一密	one-time pad	280	ix:s386-1	221	232	594.02	链接
+514	s387-1	单向函数	one-way function	281	ix:s387-1	222	233	289.05	链接
+514	s387-2	单向函数	one-way function	283	ix:s387-2	224	235	186.02	链接
+514	s387-3	单向函数	one-way function	286	ix:s387-3	226	237	421.45	链接
+514	s388-1	最优化问题	optimization problem	221	ix:s388-1	173	184	688.75	链接
+514	s388-2	最优化问题	optimization problem	236	ix:s388-2	185	196	521.96	链接
+514	s388-3	最优化问题	optimization problem	299	ix:s388-3	237	248	307.2	链接
+514	s388-4	最优化问题	optimization problem	411	s17.1	333	344	203.57	链接
+514	s389-1	预言机	oracle	339	ix:s389-1	273	284	614.86	链接
+514	s389-2	预言机	oracle	340	ix:s389-2	273	284	712.49	链接
+514	s390-1	预言机证明系统	oracle proof system	506	ix:s390-1	411	422	616.44	链接
+514	s391-2	预言机结果	oracle results	344	ix:s391-2	275	286	552.12	链接
+514	s391-1	预言机结果	oracle results	343	ix:s391-1	276	287	580.41	链接
+514	s391-3	预言机结果	oracle results	351	ix:s391-3	283	294	443.3	链接
+514	s391-4	预言机结果	oracle results	352	ix:s391-4	284	295	82.82	链接
+514	s391-5	预言机结果	oracle results	436	n17.3.14	355	366	554.05	链接
+514	s391-6	预言机结果	oracle results	499	n20.2.2	405	416	558.72	链接
+514	s392-1	带预言机的图灵机	oracle Turing machine	339	ix:s389-1	273	284	614.86	链接
+514	s392-2	带预言机的图灵机	oracle Turing machine	417	ix:s392-2	337	348	734.87	链接
+514	s392-3	带预言机的图灵机	oracle Turing machine	506	term:oracleproof	411	422	616.44	链接
+514	s393-1	回答状态	answer state yes or no	339	ix:s393-1	273	284	647.4	链接
+514	s394-1	询问状态	query state	339	ix:s394-1	273	284	631.13	链接
+514	s395-1	询问串	query string	339	ix:s395-1	273	284	631.13	链接
+514	s396-1	稳健的	robust	353	n14.5.10	284	295	541.64	链接
+514	s397-1		P	46	ix:s397-1	34	45	688.78	链接
+514	s397-2		P	142	ix:s397-2	109	120	689.58	链接
+514	s397-3		P	148	ix:s377-3	115	126	506.52	链接
+514	s397-4		P	166	ix:s397-4	129	140	319.6	链接
+514	s397-5		P	168	t8.1	131	142	66.55	链接
+514	s397-6		P	176	r8-2	138	149	255.34	链接
+514	s397-7		P	235	ix:s110-2	184	195	116.71	链接
+514	s397-8		P	263	ix:s397-8	207	218	282.98	链接
+514	s397-9		P	268	ix:s397-9	211	222	316.23	链接
+514	s397-10		P	269	ix:s397-10	212	223	232.84	链接
+514	s397-11		P	272	n11.5.1	214	225	101.81	链接
+514	s397-12		P	357	ix:s397-12	288	299	527.8	链接
+514	s397-13		P	385	ix:s002-1	311	322	117.8	链接
+514	s397-14		P	401	r16-5a	324	335	661.89	链接
+514	s397-15		P	405	ix:s397-15	328	339	512.23	链接
+514	s397-16		P	433	ix:s065-7	351	362	453.65	链接
+514	s397-17		P	499	n20.2.1	405	416	174.64	链接
+514	s398-1	填充	padding	491	ix:s398-1	398	409	427.0	链接
+514	s399-1	填充函数	padding function	333	ix:s399-1	268	279	473.22	链接
+514	s400-1	回文	palindrome	23	ix:s400-1	16	27	387.46	链接
+514	s400-2	回文	palindrome	51	ix:s400-2	38	49	144.31	链接
+514	s400-3	回文	palindrome	55	ix:s400-3	41	52	181.1	链接
+514	s401-1	并行算法	parallel algorithm	359	s15.1	289	300	203.48	链接
+514	s402-1	并行计算论题	parallel computation thesis	389	ix:s402-1	314	325	611.01	链接
+514	s402-2	并行计算论题	parallel computation thesis	398	ix:s402-2	321	332	610.87	链接
+514	s403-1	并行计算机	parallel computer	359	ix:s403-1	289	300	250.25	链接
+514	s404-1	并行时间	parallel time	360	ix:s404-1	289	300	738.48	链接
+514	s405-1	Parseval 定理	Parseval's theorem	265	l11.10	208	219	622.73	链接
+514	s405-2	Parseval 定理	Parseval's theorem	275	ix:s405-2	218	229	149.74	链接
+514	s406-1	保数归约	parsimonious reduction	441	ix:s406-1	358	369	689.66	链接
+514	s407-1	划分问题	PARTITION	217	ix:s407-1	170	181	102.04	链接
+514	s408-1	二划分	2-PARTITION	216	ix:s408-1	169	180	587.33	链接
+514	s409-1	三划分	3-PARTITION	216	ix:s409-1	169	180	619.79	链接
+514	s410-1	四划分	4-PARTITION	216	ix:s410-1	169	180	603.56	链接
+514	s411-1	P 完备问题	P-complete problems	168	t8.1	131	142	66.55	链接
+514	s411-2	P 完备问题	P-complete problems	377	ix:s411-2	304	315	414.27	链接
+514	s411-3	P 完备问题	P-complete problems	378	t15.4	305	316	197.0	链接
+514	s411-4	P 完备问题	P-complete problems	391	n15.5.14	316	327	630.8	链接
+514	s411-x1	P 完备问题	P-complete problems	391	n15.5.15	317	328	68.58	一处多条，分别定位
+514	s411-x2	P 完备问题	P-complete problems	391	n15.5.16	317	328	333.96	一处多条，分别定位
+514	s412-1		PCP(log n,1)	320	d13.8	256	267	374.02	链接
+514	s412-2		PCP(log n,1)	327	ix:fnPCP327	263	274	733.51	链接
+514	s413-1	置石子游戏	pebble game	487	n19.4.2	396	407	530.72	链接
+514	s414-1	完美图	perfect graph	214	ix:s233-1	167	178	301.08	链接
+514	s415-1	周期图	periodic graph	483	ix:s234-1	393	404	115.37	链接
+514	s416-1	周期图着色	PERIODIC GRAPH COLORING	483	periodcol	393	404	167.17	链接
+514	s416-2	周期图着色	PERIODIC GRAPH COLORING	486	t19.12	394	405	695.62	链接
+514	s417-1	周期不全相等可满足性	PERIODIC NOT-ALL-EQUAL SAT	486	ix:s417-1	395	406	179.37	链接
+514	s418-1	周期可满足性	PERIODIC SAT	485	periodsat	394	405	202.53	链接
+514	s419-1	周期调度	periodic scheduling	483	ix:s419-1	392	403	624.58	链接
+514	s420-1	积和式	permanent	440	ix:s420-1	357	368	639.97	链接
+514	s421-1	积和式问题	PERMANENT	440	ix:s421-1	357	368	705.94	链接
+514	s421-2	积和式问题	PERMANENT	443	t18.3	360	371	249.93	链接
+514	s421-3	积和式问题	PERMANENT	448	ix:s421-3	363	374	550.51	链接
+514	s421-4	积和式问题	PERMANENT	488	ix:s421-4	397	408	442.3	链接
+514	s422-1	积和式模二	PERMANENT MOD 2	449	ix:s422-1	364	375	575.01	链接
+514	s423-1		PH	425	ix:s423-1	345	356	273.68	链接
+514	s423-2		PH	428	ix:s423-2	348	359	353.68	链接
+514	s423-3		PH	429	ix:s423-3	348	359	392.2	链接
+514	s423-4		PH	433	ix:s065-7	351	362	453.65	链接
+515	s424-1		ΠᵢP	424	d17.2	345	356	164.45	链接
+515	s424-2		ΠᵢP	427	ix:s424-2	347	358	66.55	链接
+515	s424-3		ΠᵢP	433	n17.3.1	351	362	437.66	链接
+515	s425-1		polyL	405	ix:s425-1	328	339	497.99	链接
+515	s426-1	平面图	planar graph	210	ix:s235-1	164	175	587.02	链接
+515	s427-1	平面可满足性	PLANAR SAT	210	ix:s427-1	164	175	688.69	链接
+515	s428-1		PLS	329	ix:s428-1	187	198	465.25	链接
+515	s429-1	摘掉向日葵	plucking	345	term:pluck	278	289	754.75	链接
+515	s430-1	P 与 NP 问题	P ≟ NP problem	13	ix:s430-1	9	20	115.37	链接
+515	s430-2	P 与 NP 问题	P ≟ NP problem	45	ix:s430-2	33	44	604.36	链接
+515	s430-3	P 与 NP 问题	P ≟ NP problem	137	ix:s014-4	106	117	262.91	链接
+515	s430-4	P 与 NP 问题	P ≟ NP problem	148	ix:s377-3	115	126	506.52	链接
+515	s430-5	P 与 NP 问题	P ≟ NP problem	319	ix:s430-5	255	266	643.13	链接
+515	s430-6	P 与 NP 问题	P ≟ NP problem	329	c14	265	276	70.87	链接
+515	s430-7	P 与 NP 问题	P ≟ NP problem	377	ix:s430-7	304	315	211.78	链接
+515	s431-1		P_∥^NP	423	ix:s431-1	343	354	521.5	链接
+515	s431-2		P_∥^NP	424	ix:s431-2	344	355	386.59	链接
+515	s432-1		⊕P	448	ix:s432-1	364	375	252.35	链接
+515	s432-2		⊕P	449	ix:s432-2	364	375	419.6	链接
+515	s432-3		⊕P	453	ix:s432-3	367	378	425.08	链接
+515	s433-1	原书所谓 Poisson 随机变量（见译注·E469）	Poisson random variable	469	ix:s433-1	379	390	478.75	链接
+515	s434-1	多项式电路	polynomial circuits	267	d11.4	211	222	66.55	链接
+515	s434-2	多项式电路	polynomial circuits	269	t11.5	212	223	232.84	链接
+515	s434-3	多项式电路	polynomial circuits	277	ix:s434-3	219	230	270.79	链接
+515	s434-4	多项式电路	polynomial circuits	352	ix:s434-4	284	295	506.32	链接
+515	s434-5	多项式电路	polynomial circuits	431	ix:s051-9	350	361	214.66	链接
+515	s435-1	一致的	uniformly	269	d11.4cont	212	223	66.55	链接
+515	s437-1	左复合	left	154	ix:s437-1	119	130	697.84	链接
+515	s438-1	右复合	right	154	ix:s438-1	119	130	712.08	链接
+515	s439-1	多项式层级	polynomial hierarchy	424	ix:s439-1	345	356	164.45	链接
+515	s439-2	多项式层级	polynomial hierarchy	433	n17.3.1	351	362	437.66	链接
+515	s440-1	层级坍缩	collapse of	427	t17.9	347	358	66.55	链接
+515	s440-2	层级坍缩	collapse of	431	t17.13	350	361	253.18	链接
+515	s441-1	多项式同构	polynomial isomorphism	332	ix:s441-1	268	279	148.49	链接
+515	s442-1	多项式时间算法	polynomial-time algorithm	6	ix:s014-1	4	15	90.44	链接
+515	s442-2	多项式时间算法	polynomial-time algorithm	11	ix:s014-2	7	18	483.79	链接
+515	s442-3	多项式时间算法	polynomial-time algorithm	13	ix:s014-3	8	19	738.48	链接
+515	s442-4	多项式时间算法	polynomial-time algorithm	137	ix:s014-4	106	117	262.91	链接
+515	s443-1	多项式时间近似方案	polynomial-time approximation scheme	307	ix:s443-1	243	254	321.38	链接
+515	s443-2	多项式时间近似方案	polynomial-time approximation scheme	311	ix:s443-2	247	258	238.76	链接
+515	s443-3	多项式时间近似方案	polynomial-time approximation scheme	321	ix:s443-3	257	268	370.62	链接
+515	s443-4	多项式时间近似方案	polynomial-time approximation scheme	322	ix:s443-4	258	269	267.79	链接
+515	s444-1	完全多项式的	fully	307	ix:s444-1	243	254	370.2	链接
+515	s445-1	多项式时间归约	polynomial-time reduction	329	ix:s445-1	265	276	371.62	链接
+515	s446-1	正例	positive example	346	ix:s367-1	279	290	397.22	链接
+515	s447-1	Post 对应问题	Post's correspondence problem	67	ix:s447-1	50	61	493.86	链接
+515	s448-1		PP	256	ix:s448-1	201	212	673.77	链接
+515	s448-2		PP	257	ix:s448-2	202	213	99.09	链接
+515	s448-3		PP	448	ix:s448-3	363	374	615.59	链接
+515	s449-1	并行随机存取机	PRAM (parallel random access machine)	371	ix:s449-1	299	310	337.13	链接
+515	s449-2	并行随机存取机	PRAM (parallel random access machine)	374	ix:s449-2	301	312	616.9	链接
+515	s450-1	变形	variants	387	ix:s450-1	313	324	343.17	链接
+515	s450-2	变形	variants	388	ix:s450-2	313	324	547.77	链接
+515	s451-1	Pratt 定理	Pratt's theorem	222	pratt	174	185	551.89	链接
+515	s452-1	前缀和	prefix sums	363	ix:s452-1	291	302	705.94	链接
+515	s453-1	前束范式	prenex normal form	99	ix:s453-1	74	85	99.09	链接
+515	s453-2	前束范式	prenex normal form	100	ix:s453-2	74	85	643.15	链接
+515	s454-1	素数	prime number	222	ix:s454-1	174	185	331.18	链接
+515	s455-1	素数定理	prime number theorem	277	ix:s455-1	220	231	99.05	链接
+515	s456-1	素性判定	PRIMES	222	ix:s379-2	174	185	551.89	链接
+515	s456-2	素性判定	PRIMES	235	ix:s110-2	184	195	116.71	链接
+515	s456-3	素性判定	PRIMES	253	r11-2	199	210	318.85	链接
+515	s456-4	素性判定	PRIMES	273	ix:s456-4	215	226	308.36	链接
+515	s456-5	素性判定	PRIMES	274	ix:s456-5	216	227	411.13	链接
+515	s457-1	素数的分布	primes, distribution of	277	ix:s457-1	220	231	68.58	链接
+515	s457-2	素数的分布	primes, distribution of	286	ix:s457-2	226	237	99.09	链接
+515	s457-3	素数的分布	primes, distribution of	477	l19.3	387	398	66.55	链接
+515	s458-1	原根	primitive root	224	ix:s458-1	176	187	263.43	链接
+515	s459-1	概率交替图灵机	probabilistic alternating Turing machine	471	ix:s459-1	380	391	602.03	链接
+515	s460-1	概率法	probabilistic method	270	ix:s460-1	212	223	601.45	链接
+515	s460-2	概率法	probabilistic method	317	l13.2	252	263	318.19	链接
+515	s460-3	概率法	probabilistic method	430	ix:s460-3	349	360	459.65	链接
+515	s461-1	概率可检验证明	probabilistically checkable proof	320	d13.8	256	267	374.02	链接
+515	s461-2	概率可检验证明	probabilistically checkable proof	327	ix:fnPCP327	263	274	733.51	链接
+515	s462-1	乘积构造	product construction	307	ix:s462-1	243	254	654.42	链接
+515	s463-1	正规复杂性函数	proper complexity function	140	ix:s463-1	107	118	500.31	链接
+515	s464-1	协议	protocol	287	ix:s464-1	227	238	264.31	链接
+515	s465-1		#P	441	ix:s465-1	358	369	459.1	链接
+515	s465-2		#P	443	ix:s465-2	360	371	196.73	范围末端
+515	s465-3		#P	448	ix:s465-3	363	374	550.51	链接
+515	s466-1	伪多项式算法	pseudopolynomial algorithm	203	ix:s015-1	158	169	716.14	链接
+515	s466-2	伪多项式算法	pseudopolynomial algorithm	216	ix:s015-2	169	180	156.71	链接
+515	s466-3	伪多项式算法	pseudopolynomial algorithm	221	ix:s015-3	173	184	402.49	链接
+515	s466-4	伪多项式算法	pseudopolynomial algorithm	305	ix:s015-4	242	253	358.03	链接
+515	s467-1	伪随机数生成器	pseudorandom number generators	276	ix:s467-1	218	229	364.43	链接
+515	s467-2	伪随机数生成器	pseudorandom number generators	295	n12.3.5	233	244	435.33	链接
+515	s468-1		PSPACE	142	ix:s468-1	109	120	689.58	链接
+515	s468-2		PSPACE	148	ix:s377-3	115	126	506.52	链接
+515	s468-3		PSPACE	150	ix:s468-3	116	127	706.2	链接
+515	s468-4		PSPACE	340	ix:s468-4	274	285	259.02	链接
+515	s468-5		PSPACE	429	ix:s468-5	348	359	498.8	链接
+515	s468-6		PSPACE	433	ix:s065-7	351	362	453.65	链接
+515	s468-7		PSPACE	456	t19.1	368	379	548.24	链接
+515	s468-8		PSPACE	458	r19-2	370	381	698.96	链接
+515	s468-9		PSPACE	460	ix:s468-9	371	382	440.81	链接
+515	s468-10		PSPACE	471	t19.5	381	392	236.08	链接
+515	s468-11		PSPACE	475	t19.8	385	396	403.66	链接
+515	s468-12		PSPACE	499	n20.2.1	405	416	174.64	链接
+515	s469-1		PT/WK(f(n),g(n))	370	ix:s469-1	298	309	520.47	链接
+515	s469-2		PT/WK(f(n),g(n))	373	ix:s469-2	300	311	515.57	链接
+515	s469-3		PT/WK(f(n),g(n))	375	ix:s469-3	303	314	393.16	链接
+515	s470-1	量化可满足性	QSAT	455	ix:s470-1	368	379	233.98	链接
+515	s470-2	量化可满足性	QSAT	456	t19.1	368	379	548.24	链接
+515	s470-3	量化可满足性	QSAT	458	ix:s470-3	370	381	303.91	链接
+515	s470-4	量化可满足性	QSAT	475	ix:s470-4	385	396	441.96	链接
+515	s471-1		QSATᵢ	427	qsat17	347	358	492.62	链接
+515	s471-2		QSATᵢ	428	t17.10	347	358	667.56	链接
+515	s472-1	量词	quantifier	88	ix:s472-1	65	76	624.58	链接
+515	s472-2	量词	quantifier	90	ix:s472-2	67	78	440.8	链接
+515	s472-3	量词	quantifier	97	ix:s472-3	72	83	446.84	链接
+515	s472-4	量词	quantifier	425	t17.8	345	356	499.37	链接
+515	s472-5	量词	quantifier	457	ix:s472-5	369	380	714.15	链接
+515	s472-6	量词	quantifier	471	ix:s472-6	380	391	527.02	链接
+515	s472-7	量词	quantifier	501	ix:s472-7	407	418	342.93	链接
+515	s473-1	有界量词	bounded	126	term:boundedq	95	106	645.81	链接
+515	s474-1	二阶量词	second-order	114	d5.4	86	97	180.96	链接
+515	s475-1	递归语言类	R	63	ix:s475-1	48	59	244.62	链接
+515	s475-2	递归语言类	R	499	n20.2.1	405	416	174.64	链接
+515	s476-1	随机 NP 完备问题	random NP-complete problems	298	ix:s034-1	236	247	116.28	链接
+515	s478-1	格局	configuration	38	ix:s106-3	28	39	164.18	链接
+515	s479-1	所计算的函数	function computed by a	39	ix:s479-1	28	39	610.75	链接
+515	s480-1	输入	input	38	ix:s480-1	28	39	99.09	链接
+515	s481-1	指令	instructions	37	f2.6	27	38	383.34	链接
+515	s482-1	并行随机存取机	parallel (PRAM)	371	ix:s449-1	299	310	337.13	链接
+515	s482-2	并行随机存取机	parallel (PRAM)	374	ix:s449-2	301	312	616.9	链接
+515	s483-1	程序计数器	program counter	37	ix:s483-1	27	38	326.9	链接
+515	s484-1	所耗时间	time spent by a	39	ix:s484-1	28	39	644.37	链接
+515	s485-1	随机存取机	random access machine (RAM)	36	ix:s485-1	27	38	245.54	链接
+515	s486-1	随机预言机假说	random oracle hypothesis	351	ix:s486-1	284	295	82.82	链接
+515	s487-1	随机源	random source	259	ix:s487-1	204	215	348.53	链接
+515	s488-1	δ-随机源	δ-	261	ix:s488-1	205	216	355.55	链接
+515	s489-1	弱随机源	slightly	261	ix:s489-1	205	216	509.17	链接
+515	s490-1	随机游走	random walk	245	ix:s490-1	192	203	559.78	链接
+515	s490-2	随机游走	random walk	272	ix:s490-2	214	225	633.92	链接
+515	s490-3	随机游走	random walk	402	ix:s490-3	325	336	453.84	链接
+515	s490-4	随机游走	random walk	407	ix:s490-4	330	341	217.65	链接
+515	s491-1	随机化算法	randomized algorithm	244	ix:s016-1	191	202	401.96	链接
+515	s492-1	随机化密码学	randomized cryptography	286	ix:s132-1	226	237	493.87	链接
+515	s493-1	Razborov 定理	Razborov's theorem	344	t14.6	277	288	655.05	链接
+516	s494-1	递归可枚举语言类	RE	63	ix:s494-1	48	59	244.62	链接
+516	s495-1	可达性	REACHABILITY	3	ix:s495-1	2	13	282.79	链接
+516	s495-2	可达性	REACHABILITY	40	ix:s495-2	30	41	153.76	链接
+516	s495-3	可达性	REACHABILITY	49	e2.10	36	47	352.26	链接
+516	s495-4	可达性	REACHABILITY	112	r5-6	84	95	672.23	链接
+516	s495-5	可达性	REACHABILITY	114	e5.11	86	97	475.72	链接
+516	s495-6	可达性	REACHABILITY	120	ix:s495-6	91	102	266.64	链接
+516	s495-7	可达性	REACHABILITY	162	ix:s495-7	126	137	333.35	链接
+516	s495-8	可达性	REACHABILITY	362	ix:s495-8	291	302	283.64	链接
+516	s495-9	可达性	REACHABILITY	398	t16.2	322	333	219.65	链接
+516	s495-10	可达性	REACHABILITY	500	ix:s495-10	406	417	505.02	链接
+516	s496-1	无向可达性	undirected	401	s16.3	325	336	162.83	链接
+516	s496-2	无向可达性	undirected	407	ix:s496-2	331	342	68.58	链接
+516	s497-1	可达性方法	reachability method	147	ix:s497-1	114	125	533.92	链接
+516	s497-2	可达性方法	reachability method	149	ix:s497-2	115	126	608.88	链接
+516	s497-3	可达性方法	reachability method	151	t7.6	117	128	316.48	链接
+516	s497-4	可达性方法	reachability method	398	ix:s497-4	322	333	164.92	链接
+516	s498-1	可达死锁	REACHABLE DEADLOCK	482	reachd	391	402	577.92	链接
+516	s499-1	递归定理	recursion theorem	68	ix:s499-1	51	62	169.66	链接
+516	s500-1	递归函数	recursive function	24	term:recfun	18	29	159.86	链接
+516	s501-1	递归语言	recursive language	24	d2.3	17	28	532.47	链接
+516	s501-2	递归语言	recursive language	59	ix:s501-2	44	55	483.34	链接
+516	s501-3	递归语言	recursive language	61	m3.4	46	57	353.05	范围末端
+516	s501-4	递归语言	recursive language	63	ix:s475-1	48	59	244.62	链接
+516	s502-1	递归可枚举语言	recursively enumerable language	24	d2.3	17	28	532.47	链接
+516	s502-2	递归可枚举语言	recursively enumerable language	59	ix:s502-2	44	55	738.48	链接
+516	s502-3	递归可枚举语言	recursively enumerable language	61	ix:s502-3	46	57	166.65	链接
+516	s502-4	递归可枚举语言	recursively enumerable language	63	ix:s494-1	48	59	244.62	链接
+516	s503-1	递归不可分语言	recursively inseparable languages	63	term:inseparate	48	59	392.98	链接
+516	s504-1	可归约的	reducible	160	d8.1	125	136	66.55	链接
+516	s505-1	归约	reduction	12	ix:s505-1	8	19	184.48	链接
+516	s505-2	归约	reduction	59	ix:s505-2	45	56	99.09	链接
+516	s505-3	归约	reduction	60	ix:s505-3	45	56	567.46	链接
+516	s505-4	归约	reduction	160	d8.1	125	136	66.55	链接
+516	s505-5	归约	reduction	177	ix:s505-5	138	149	444.63	链接
+516	s505-6	归约	reduction	268	ix:s505-6	211	222	540.06	链接
+516	s506-1	Cook 归约	Cook	177	ix:s506-1	138	149	489.33	链接
+516	s507-1	Karp 归约	Karp	177	ix:s507-1	138	149	458.86	链接
+516	s508-1	L-归约	L-	309	ix:s297-1	245	256	641.19	链接
+516	s509-1	对数空间归约	logarithmic-space	160	d8.1	125	136	66.55	链接
+516	s509-2	对数空间归约	logarithmic-space	177	ix:s509-2	138	149	385.68	链接
+516	s510-1	非确定性归约或 γ-归约	nondeterministic or γ-	235	ix:s510-1	184	195	627.53	链接
+516	s511-1	保数归约	parsimonious	441	ix:s406-1	358	369	689.66	链接
+516	s512-1	多项式时间归约	polynomial-time	177	ix:s505-5	138	149	444.63	链接
+516	s512-2	多项式时间归约	polynomial-time	329	ix:s445-1	265	276	371.62	链接
+516	s513-1	随机化归约	randomized	449	t18.6	365	376	66.55	链接
+516	s514-1	真值表归约	truth-table	177	ix:s514-1	138	149	548.28	链接
+516	s515-1	图灵归约	Turing	177	ix:s515-1	138	149	489.33	链接
+516	s516-1	寄存器最少化	register minimization	157	ix:s516-1	122	133	630.1	链接
+516	s516-2	寄存器最少化	register minimization	488	ix:s516-2	396	407	601.91	链接
+516	s517-1	正规表达式等价性	regular expression equivalence	503	ix:s517-1	409	420	328.98	链接
+516	s517-2	正规表达式等价性	regular expression equivalence	504	ix:s517-2	409	420	674.15	链接
+516	s518-1	正规语言	regular language	54	ix:s518-1	40	51	211.67	链接
+516	s518-2	正规语言	regular language	503	ix:s518-2	409	420	537.69	链接
+516	s519-1	拒绝叶语言	rejecting language	504	ix:s003-1	410	421	319.31	链接
+516	s520-1	关系符号	relation symbol	86	term:relsym	65	76	339.77	链接
+516	s521-1	剩余	residue	224	ix:s521-1	176	187	230.89	链接
+516	s522-1	归结	resolution	85	ix:s522-1	64	75	194.95	链接
+516	s522-2	归结	resolution	236	ix:s522-2	185	196	302.62	链接
+516	s523-1	Rice 定理	Rice's theorem	62	t3.2	47	58	432.35	链接
+516	s524-1	Riemann 假设	Riemann hypothesis	273	ix:s524-1	215	226	542.84	链接
+516	s525-1	Riemann 见证	Riemann witness	274	ix:s525-1	216	227	262.06	链接
+516	s526-1		RL	402	ix:s526-1	325	336	360.28	链接
+516	s526-2		RL	405	ix:s296-5	328	339	117.8	链接
+516	s527-1		RNC	381	s15.4	307	318	576.96	链接
+516	s527-2		RNC	385	ix:s002-1	311	322	117.8	链接
+516	s528-1	RNC 算法	RNC algorithm	381	s15.4	307	318	576.96	链接
+516	s529-1	多项式的根	root of a polynomial	226	l10.4	178	189	66.55	链接
+516	s529-2	多项式的根	root of a polynomial	243	l11.1	191	202	184.44	链接
+516	s530-1		RP	254	d11.1	199	210	609.71	链接
+516	s530-2		RP	256	ix:s530-2	201	212	373.6	链接
+516	s530-3		RP	267	ix:s530-3	210	221	511.59	链接
+516	s530-4		RP	272	n11.5.1	214	225	101.81	链接
+516	s531-1	RSA 加密方案	RSA encryption scheme	282	e12.3	222	233	722.17	链接
+516	s532-1	可满足性	SAT	77	ix:s532-1	58	69	359.49	链接
+516	s532-2	可满足性	SAT	171	t8.2	133	144	385.52	链接
+516	s533-1	可满足性的补问题	SAT COMPLEMENT	219	ix:s533-1	172	183	418.85	链接
+516	s534-1	可满足与不可满足	SAT-UNSAT	413	su17	334	345	357.04	链接
+516	s535-1	可满足表达式	satisfiable expression	76	term:satisfiable	57	68	464.65	链接
+516	s535-2	可满足表达式	satisfiable expression	95	ix:s535-2	71	82	93.91	链接
+516	s536-1	二可满足性	2SAT	184	ix:s536-1	144	155	272.44	链接
+516	s536-2	二可满足性	2SAT	185	r9-1	145	156	402.65	链接
+516	s536-3	二可满足性	2SAT	398	t16.3	322	333	364.61	链接
+516	s537-1	三可满足性	3SAT	183	ix:s537-1	143	154	497.64	链接
+516	s537-2	三可满足性	3SAT	189	ix:s537-2	148	159	253.92	链接
+516	s537-3	三可满足性	3SAT	191	ix:s537-3	149	160	469.03	链接
+516	s537-4	三可满足性	3SAT	193	ix:s537-4	151	162	489.54	链接
+516	s537-5	三可满足性	3SAT	199	ix:s537-5	156	167	88.8	链接
+516	s538-1	满足赋值计数	#SAT	442	t18.1	359	370	120.3	链接
+516	s539-1	满足赋值的奇偶性	⊕SAT	448	parsat	364	375	184.27	链接
+516	s539-2	满足赋值的奇偶性	⊕SAT	449	ix:s539-2	364	375	441.85	链接
+516	s540-1	Savitch 定理	Savitch's theorem	149	t7.5	116	127	66.55	链接
+516	s540-2	Savitch 定理	Savitch's theorem	457	ix:s540-2	369	380	697.88	链接
+516	s541-1		SC	405	ix:s541-1	328	339	483.75	链接
+516	s542-1	Schönfinkel--Bernays 可满足性	SCHÖNFINKEL--BERNAYS SAT	496	ix:s542-1	402	413	654.16	链接
+516	s543-1	搜索算法	search algorithm	4	ix:s006-3	2	13	558.83	链接
+516	s543-2	搜索算法	search algorithm	40	ix:s543-2	30	41	283.94	链接
+516	s544-1	广度优先	breadth-first	5	ix:s544-1	3	14	228.84	链接
+516	s544-2	广度优先	breadth-first	11	ix:s544-2	7	18	270.34	链接
+516	s545-1	深度优先	depth-first	5	ix:s545-1	3	14	245.11	链接
+516	s545-2	深度优先	depth-first	40	ix:s543-2	30	41	283.94	链接
+516	s546-1	二阶逻辑	second-order logic	113	ix:s176-1	86	97	180.96	链接
+516	s546-2	二阶逻辑	second-order logic	173	ix:s546-2	134	145	705.94	链接
+516	s546-3	二阶逻辑	second-order logic	176	ix:s546-3	137	148	559.74	链接
+516	s547-1	SAT 的自归约性	self-reducibility of SAT	228	term:selfred	179	190	538.16	链接
+516	s547-2	SAT 的自归约性	self-reducibility of SAT	239	ix:s547-2	187	198	239.55	链接
+516	s547-3	SAT 的自归约性	self-reducibility of SAT	302	ix:s547-3	239	250	302.0	链接
+516	s547-4	SAT 的自归约性	self-reducibility of SAT	337	ix:s547-4	272	283	66.55	链接
+516	s547-5	SAT 的自归约性	self-reducibility of SAT	431	ix:s547-5	350	361	275.43	链接
+516	s548-1	语义类	semantic class	255	ix:s548-1	200	211	747.69	链接
+516	s549-1	集合覆盖	SET COVERING	201	cover201	157	168	183.44	链接
+516	s549-2	集合覆盖	SET COVERING	323	ix:s549-2	258	269	713.16	链接
+516	s550-1	集合打包	SET PACKING	201	ix:s550-1	157	168	215.99	链接
+516	s551-1	Shamir 定理	Shamir's theorem	475	t19.8	385	396	403.66	链接
+516	s552-1		ΣᵢP	424	d17.2	345	356	164.45	链接
+516	s552-2		ΣᵢP	426	ix:s552-2	346	357	565.08	范围末端
+516	s552-3		ΣᵢP	428	ix:s552-3	347	358	667.56	链接
+516	s552-4		ΣᵢP	433	n17.3.1	351	362	437.66	链接
+516	s553-1	Σ-Π 表达式	Σ-Π expression	476	ix:s553-1	386	397	351.22	链接
+516	s554-1	签名	signature	288	ix:s554-1	227	238	369.15	链接
+516	s555-1	简单表达式	simple expression	475	ix:s555-1	385	396	545.68	链接
+516	s556-1	汇点	sink	8	ix:s556-1	5	16	333.21	链接
+516	s557-1		SL	405	ix:s296-5	328	339	117.8	链接
+516	s557-2		SL	408	ix:s557-2	331	342	291.54	链接
+516	s558-1	弱随机源	slightly random source	261	ix:s489-1	205	216	509.17	链接
+516	s559-1	s-m-n 定理	s-m-n theorem	67	ix:s559-1	50	61	704.27	链接
+516	s560-1		SNP	311	d13.5	247	258	394.19	链接
+516	s561-1	可靠且完备的证明系统	sound and complete proof system	86	ix:s561-1	64	75	371.75	链接
+516	s561-2	可靠且完备的证明系统	sound and complete proof system	107	t5.6	80	91	141.92	链接
+516	s561-x1	可靠且完备的证明系统	sound and complete proof system	107	t5.7	80	91	320.94	一处多条，分别定位
+516	s562-1	可靠性定理	soundness theorem	107	t5.6	80	91	141.92	链接
+516	s563-1	源点	source	8	ix:s563-1	5	16	316.94	链接
+516	s564-1		SPACE(f(n))	35	d2.6	26	37	387.18	链接
+516	s564-2		SPACE(f(n))	141	ix:s564-2	109	120	473.93	链接
+516	s564-3		SPACE(f(n))	147	t7.4	114	125	66.55	链接
+516	s564-4		SPACE(f(n))	151	r7c	116	127	602.59	链接
+516	s564-5		SPACE(f(n))	157	ix:s564-5	122	133	371.4	链接
+516	s565-1	空间复杂性	space complexity	35	d2.6	26	37	387.18	链接
+516	s566-1	空间层级定理	space hierarchy theorem	145	t7.2	112	123	653.51	链接
+516	s567-1	稀疏语言	sparse language	336	ix:s300-1	271	282	418.3	链接
+516	s569-1	线性加速	linear	32	t2.2	23	34	421.63	链接
+517	s570-1	加速定理	speedup theorem	156	ix:s570-1	121	132	497.56	链接
+517	s571-1	随机可满足性	SSAT	470	ssat19	380	391	438.03	链接
+517	s571-2	随机可满足性	SSAT	472	ix:s571-2	381	392	686.05	链接
+517	s572-1	标准流	standard flow	378	term:stdflow	306	317	523.49	链接
+517	s573-1	Steiner 树	Steiner tree	209	ix:s573-1	163	174	276.63	链接
+517	s574-1	Steiner 树问题	STEINER TREE	209	ix:s574-1	163	174	196.39	链接
+517	s574-2	Steiner 树问题	STEINER TREE	326	ix:s574-2	262	273	267.34	链接
+517	s575-1	随机调度	STOCHASTIC SCHEDULING	470	sched19	380	391	239.77	链接
+517	s575-2	随机调度	STOCHASTIC SCHEDULING	472	ix:s575-2	382	393	172.37	链接
+517	s576-1	子群	subgroup	253	ix:fnsub253	199	210	750.73	链接
+517	s577-1	可代入的	substitutable	98	ix:s577-1	72	83	754.75	链接
+517	s578-1	代换	substitution	97	subst5	72	83	563.76	链接
+517	s579-1	后继关系	successor relation	174	ix:s579-1	135	146	696.47	链接
+517	s579-2	后继关系	successor relation	176	ix:s579-2	137	148	657.37	链接
+517	s580-1	简洁表示的平分宽度	SUCCINCT BISECTION WIDTH	493	ix:s580-1	400	411	339.73	链接
+517	s580-2	简洁表示的平分宽度	SUCCINCT BISECTION WIDTH	494	ix:s580-2	400	411	356.0	链接
+517	s581-1	简短证书或见证	succinct certificate or witness	182	ix:s581-1	142	153	592.03	链接
+517	s582-1	简洁电路可满足性	SUCCINCT CIRCUIT SAT	493	ix:s582-1	400	411	388.55	链接
+517	s582-2	简洁电路可满足性	SUCCINCT CIRCUIT SAT	494	t20.2	401	412	66.55	链接
+517	s583-1	简洁电路求值	SUCCINCT CIRCUIT VALUE	493	ix:s583-1	400	411	388.55	链接
+517	s584-1	简洁图	succinct graph	493	term:succinct	400	411	209.68	链接
+517	s585-1	简洁图的 Hamilton 路径	SUCCINCT HAMILTON PATH	493	ix:s585-1	400	411	307.19	链接
+517	s585-2	简洁图的 Hamilton 路径	SUCCINCT HAMILTON PATH	494	r20-2a	401	412	432.01	链接
+517	s586-1	简洁输入表示	succinct input representation	493	term:succinct	400	411	209.68	链接
+517	s587-1	简洁图的非空性	SUCCINCT NON-EMPTINESS	500	ix:s587-1	406	417	551.72	链接
+517	s588-1	简洁图的可达性	SUCCINCT REACHABILITY	500	ix:s588-1	406	417	505.02	链接
+517	s589-1	简洁表示的 3SAT	SUCCINCT 3SAT	493	ix:s589-1	400	411	388.55	链接
+517	s590-1	向日葵	sunflower	345	ix:s590-1	278	289	328.63	链接
+517	s591-1	对称图灵机	symmetric Turing machine	407	ix:s591-1	331	342	68.58	链接
+517	s592-1	对称性	SYMMETRY	94	ix:s592-1	70	81	304.01	链接
+517	s593-1	句法类	syntactic class	255	ix:s593-1	201	212	66.55	链接
+517	s593-2	句法类	syntactic class	505	ix:s593-2	411	422	111.3	链接
+517	s594-1	通信进程系统	system of communicating processes	481	ix:s594-1	391	402	282.03	链接
+517	s595-1	出租车绕路	TAXICAB RIPOFF	209	ix:s595-1	163	174	589.42	链接
+517	s596-1	Chebyshev 定理	Tchebychef's theorem	278	ix:s596-1	220	231	182.2	链接
+517	s597-1	项	term	86	term:term	65	76	459.81	链接
+517	s598-1		TFNP	230	tfnp230	181	192	255.57	链接
+517	s598-2		TFNP	235	ix:s110-2	184	195	116.71	链接
+517	s599-1	定理性问题	THEOREMHOOD	102	ix:s599-1	76	87	431.23	链接
+517	s599-2	定理性问题	THEOREMHOOD	133	ix:s599-2	103	114	517.45	链接
+517	s600-1	实数加法理论	THEORY OF REALS WITH ADDITION	502	ix:s600-1	408	419	140.68	链接
+517	s601-1	实数理论	THEORY OF REALS	503	ix:s601-1	409	420	110.01	链接
+517	s602-1	阈值可满足性	THRESHOLD SAT	274	ix:s602-1	217	228	170.66	链接
+517	s603-1	铺砖问题	TILING	501	ix:s603-1	407	418	186.89	链接
+517	s604-1		TIME(f(n))	145	t7.1	112	123	456.58	链接
+517	s604-2		TIME(f(n))	147	t7.4	114	125	66.55	链接
+517	s604-3		TIME(f(n))	157	ix:s564-5	122	133	371.4	链接
+517	s604-4		TIME(f(n))	353	ix:s381-4	285	296	540.09	链接
+517	s605-1	时间复杂性	time complexity	29	d2.5	20	31	706.07	链接
+517	s606-1	时间层级定理	time hierarchy theorem	145	t7.1	112	123	456.58	链接
+517	s607-1	Toda 定理	Toda's theorem	448	ix:s607-1	363	374	664.41	链接
+517	s607-2	Toda 定理	Toda's theorem	452	ix:s607-2	366	377	723.42	链接
+517	s608-1	全函数	total functions	230	ix:s608-1	180	191	724.77	链接
+517	s609-1	巡回	tour	13	ix:s609-1	8	19	510.83	链接
+517	s610-1	竞赛图	tournament	208	ix:s610-1	162	173	192.16	链接
+517	s611-1	传递闭包	transitive closure	212	n9.5.22	165	176	524.19	链接
+517	s612-1	传递约简	transitive reduction	212	ix:s612-1	165	176	588.12	链接
+517	s613-1	强传递约简	strong	212	ix:s613-1	165	176	652.24	链接
+517	s614-1	陷门函数	trapdoor function	286	ix:s387-3	226	237	421.45	链接
+517	s615-1	陷门谓词	trapdoor predicate	286	ix:s615-1	233	244	325.99	链接
+517	s616-1	旅行商问题	traveling salesman problem (TSP)	13	ix:s616-1	8	19	591.44	链接
+517	s618-1	有根树	rooted	85	ix:s618-1	63	74	691.58	链接
+517	s619-1	三角不等式	triangle inequality	305	ix:s619-1	242	253	82.82	链接
+517	s620-1	三部匹配	TRIPARTITE MATCHING	199	ix:s620-1	155	166	714.41	链接
+517	s621-1	真	true	74	d4.2	55	66	584.16	链接
+517	s622-1	真值赋值	truth assignment	74	ix:s622-1	55	66	584.16	链接
+517	s623-1	满足赋值	satisfying	74	term:satisfy	55	66	665.52	链接
+517	s624-1	旅行商问题	TSP	12	term:tsp	8	19	591.44	链接
+517	s624-2	旅行商问题	TSP	47	ix:s624-2	35	46	66.55	链接
+517	s624-3	旅行商问题	TSP	198	r9-7	154	165	577.86	链接
+517	s624-4	旅行商问题	TSP	304	ix:s624-4	241	252	332.95	链接
+517	s624-5	旅行商问题	TSP	325	ix:s624-5	261	272	122.26	链接
+517	s624-6	旅行商问题	TSP	354	n14.5.13	286	297	243.13	链接
+517	s624-7	旅行商问题	TSP	411	ix:s624-7	333	344	266.52	链接
+517	s624-8	旅行商问题	TSP	418	ix:s624-8	339	350	367.59	链接
+517	s625-1	旅行商最优费用下界判定	TSP COMPLEMENT	412	ix:s625-1	334	345	115.37	链接
+517	s626-1	旅行商最优费用	TSP COST	411	tspcost	333	344	353.86	链接
+517	s627-1	旅行商问题的判定版	TSP (D)	198	r9-7	154	165	577.86	链接
+517	s628-1	图灵机	Turing machine	19	ix:s628-1	13	24	321.3	链接
+517	s629-1	接受语言	accepting a language	24	d2.3	17	28	532.47	链接
+517	s630-1	接受状态	accepting state yes	19	ix:s630-1	13	24	426.47	链接
+517	s631-1	交替的	alternating	354	ix:s631-1	285	296	756.79	链接
+517	s631-2	交替的	alternating	399	d16.1	323	334	433.53	链接
+517	s632-1	空白符	blank symbol ⊔	19	ix:s632-1	13	24	353.84	链接
+517	s633-1	遵守分块限制的	block respecting	157	ix:s047-1	122	133	489.0	链接
+517	s634-1	格局	configuration	21	ix:s106-1	14	25	626.61	链接
+517	s634-2	格局	configuration	28	ix:s106-2	20	31	285.51	链接
+517	s634-3	格局	configuration	45	ix:s106-4	34	45	99.09	链接
+517	s634-4	格局	configuration	128	ix:s106-5	98	109	115.37	链接
+517	s634-5	格局	configuration	147	ix:s106-6	114	125	599.0	链接
+517	s635-1	读写头	cursor	19	ix:s635-1	13	24	426.47	链接
+517	s635-2	读写头	cursor	21	ix:s635-2	14	25	313.29	链接
+517	s636-1	读写头的方向	cursor directions ←,→,−	19	term:cursor	13	24	426.47	链接
+517	s637-1	判定语言	deciding a language	24	d2.3	17	28	532.47	链接
+517	s637-2	判定语言	deciding a language	45	ix:s637-2	34	45	258.2	链接
+517	s637-3	判定语言	deciding a language	400	d16.1	323	334	433.53	链接
+517	s638-1	首符号	first symbol ▷	19	ix:s632-1	13	24	353.84	链接
+517	s639-1	停机状态	halting state h	19	ix:s639-1	13	24	426.47	链接
+517	s640-1	非确定性的	nondeterministic	45	ix:s376-1	33	44	669.32	链接
+517	s640-2	非确定性的	nondeterministic	171	ix:s640-2	133	144	407.77	链接
+517	s641-1	无知型	oblivious	54	ix:s641-1	40	51	82.82	链接
+517	s642-1	带预言机的	oracle	339	ix:s389-1	273	284	614.86	链接
+517	s642-2	带预言机的	oracle	417	ix:s392-2	337	348	734.87	链接
+517	s642-3	带预言机的	oracle	506	ix:s390-1	411	422	616.44	链接
+517	s643-1	输出	output	20	ix:s643-1	14	25	82.82	链接
+517	s644-1	精确的	precise	141	ix:s644-1	108	119	364.22	链接
+517	s644-2	精确的	precise	254	ix:s644-2	199	210	609.71	链接
+517	s644-3	精确的	precise	504	ix:s644-3	410	421	260.36	链接
+517	s645-1	概率交替的	probabilistic alternating	471	ix:s459-1	380	391	602.03	链接
+517	s646-1	拒绝状态	rejecting state no	19	ix:s635-1	13	24	426.47	链接
+518	s647-1	初始状态	start state s	19	ix:s647-1	13	24	337.57	链接
+518	s648-1	状态	state	19	ix:s648-1	13	24	321.3	链接
+518	s648-2	状态	state	167	ix:s648-2	130	141	487.56	链接
+518	s649-1	串	string	19	ix:s649-1	13	24	250.25	链接
+518	s649-2	串	string	27	ix:s649-2	19	30	343.12	链接
+518	s650-1	对称的	symmetric	407	ix:s650-1	331	342	116.28	链接
+518	s651-1	转移函数	transition function	19	ix:s651-1	13	24	370.11	链接
+518	s651-2	转移函数	transition function	27	d2.4	19	30	343.12	链接
+518	s652-1	转移关系	transition relation	45	term:ntm	33	44	669.32	链接
+518	s653-1	二维的	two-dimensional	53	ix:s653-1	39	50	467.64	链接
+518	s654-1	无歧义的	unambiguous	283	ix:s654-1	224	235	257.08	链接
+518	s655-1	通用的	universal	57	ix:s655-1	43	54	319.69	链接
+518	s655-2	通用的	universal	144	ix:s655-2	111	122	169.42	链接
+518	s656-1	带输入和输出的	with input and output	35	ix:s656-1	25	36	684.68	链接
+518	s657-1	多串的	with multiple strings	27	d2.4	19	30	343.12	链接
+518	s657-2	多串的	with multiple strings	30	ix:s657-2	21	32	613.21	链接
+518	s658-1	产生关系	yields relation	21	d2.2	15	26	137.49	链接
+518	s658-2	产生关系	yields relation	28	ix:s658-2	20	31	318.06	链接
+518	s658-3	产生关系	yields relation	38	ix:s658-3	28	39	263.47	链接
+518	s658-4	产生关系	yields relation	45	ix:s658-4	34	45	99.09	链接
+518	s658-5	产生关系	yields relation	130	ix:s658-5	99	110	193.08	链接
+518	s659-1	无歧义可满足性	UNAMBIGUOUS SAT	415	ix:s659-1	336	347	584.85	链接
+518	s660-1	无歧义图灵机	unambiguous Turing machine	283	term:unambiguous	224	235	257.08	链接
+518	s661-1	一元语言	unary language	336	ix:s143-1	271	282	434.57	链接
+518	s661-2	一元语言	unary language	337	ix:s301-2	271	282	587.0	链接
+518	s662-1	整数的一元表示	unary representation of integers	10	ix:s043-1	7	18	205.25	链接
+518	s662-2	整数的一元表示	unary representation of integers	26	ix:s662-2	18	29	649.81	链接
+518	s662-3	整数的一元表示	unary representation of integers	384	ix:s662-3	310	321	349.84	链接
+518	s662-4	整数的一元表示	unary representation of integers	423	ix:s662-4	343	354	404.6	链接
+518	s663-1	一元旅行商问题	UNARY TSP	423	ix:s663-1	343	354	404.6	链接
+518	s664-1	不可判定性	undecidability	57	c3	43	54	70.87	链接
+518	s664-2	不可判定性	undecidability	59	ix:s664-2	44	55	434.52	链接
+518	s664-3	不可判定性	undecidability	123	c6	93	104	70.87	链接
+518	s665-1	无向可达性	UNDIRECTED REACHABILITY	401	ix:s665-1	325	336	228.75	链接
+518	s665-2	无向可达性	UNDIRECTED REACHABILITY	402	t16.6	325	336	415.87	链接
+518	s666-1	一致电路族	uniform family of circuits	269	d11.4cont	212	223	66.55	链接
+518	s667-1	唯一可满足性	UNIQUE SAT	415	uniquesat	336	347	367.33	链接
+518	s667-2	唯一可满足性	UNIQUE SAT	433	ix:s667-2	352	363	241.85	链接
+518	s667-3	唯一可满足性	UNIQUE SAT	434	ix:s667-3	352	363	514.49	链接
+518	s667-4	唯一可满足性	UNIQUE SAT	453	ix:s667-4	367	378	369.41	链接
+518	s668-1	通用遍历序列	universal traversal sequence	407	ix:s668-1	330	341	471.36	链接
+518	s669-1		UP	382	d12.2	224	235	257.08	链接
+518	s669-2		UP	383	ix:s669-2	224	235	523.75	链接
+518	s669-3		UP	453	ix:s432-3	367	378	425.08	链接
+518	s670-1	永真表达式	valid expression	76	term:valid	57	68	480.92	链接
+518	s670-2	永真表达式	valid expression	95	s5.3	71	82	70.87	链接
+518	s671-1	永真性问题	VALIDITY	102	ix:s671-1	76	87	543.21	链接
+518	s671-2	永真性问题	VALIDITY	133	ix:s671-2	103	114	519.78	链接
+518	s671-3	永真性问题	VALIDITY	219	ix:s671-3	172	183	321.22	链接
+518	s671-4	永真性问题	VALIDITY	220	ix:s671-4	172	183	435.12	链接
+518	s672-1	词汇表	vocabulary	87	ix:s672-1	65	76	323.5	链接
+518	s673-1	弱验证器	weak verifier	319	ix:s673-1	256	267	90.23	链接
+518	s674-1	并行算法的工作量	work by a parallel algorithm	361	term:work	290	301	413.79	链接
+518	s675-1	尺	yardstick	141	ix:s675-1	108	119	538.9	链接
+518	s676-1	零知识证明	zero-knowledge proof	292	ix:s676-1	230	241	673.39	链接
+518	s677-1	零一律	zero-one law	180	ix:s677-1	141	152	642.76	链接
+518	s678-1	拼图问题	ZIGSAW PUZZLE	211	ix:s678-1	165	176	445.84	链接
+518	s679-1		ZPP	256	ix:s679-1	201	212	376.14	链接
+518	s679-2		ZPP	272	n11.5.1	214	225	101.81	链接
+518	s679-3		ZPP	273	ix:s679-3	215	226	426.6	链接
+519	a001-1		Adleman, L.	235	ix:a001-1	184	195	660.44	链接
+519	a001-2		Adleman, L.	273	ix:a001-2	215	226	459.72	链接
+519	a001-3		Adleman, L.	294	ix:a001-3	232	243	194.2	链接
+519	a001-4		Adleman, L.	296	ix:a001-4	233	244	681.49	链接
+519	a002-1		Aho, A. V.	14	ix:a002-1	9	20	276.33	链接
+519	a002-2		Aho, A. V.	177	ix:a002-2	165	176	619.18	链接
+519	a002-3		Aho, A. V.	212	ix:a002-2	165	176	619.18	合并同一落点
+519	a002-4		Aho, A. V.	393	ix:a002-4	319	330	68.58	链接
+519	a003-1		Akl, S.	385	ix:a003-1	311	322	441.01	链接
+519	a004-1		Aleliunas, R.	407	ix:a004-1	330	341	658.86	链接
+519	a005-1		Alexi, W.	295	ix:a005-1	233	244	359.45	链接
+519	a006-1		Allender, E.	295	ix:a006-1	233	244	87.8	链接
+519	a007-1		Alon, N.	353	ix:a007-1	285	296	136.56	链接
+519	a008-1		Anderson, R. J.	392	ix:a008-1	317	328	616.85	链接
+519	a009-1		Andreev, A. E.	353	ix:a009-1	285	296	87.16	链接
+519	a010-1		Angluin, D.	452	ix:a010-1	366	377	684.27	链接
+519	a011-1		Appel, K.	180	ix:a011-1	167	178	442.88	链接
+519	a011-2		Appel, K.	214	ix:a011-1	167	178	442.88	合并同一落点
+519	a012-1		Arora, S.	328	ix:a012-1	264	275	279.29	链接
+519	a012-x1		Arora, S.	328	ix:a216-1	264	275	374.68	一处多条，分别定位
+519	a012-2		Arora, S.	507	ix:a012-2	413	424	102.04	链接
+519	a012-3		Arora, S.	508	ix:a012-3	413	424	154.72	链接
+519	a013-1		Babai, L.	296	ix:a013-1	234	245	253.1	链接
+519	a013-2		Babai, L.	452	ix:a013-2	367	378	87.8	链接
+519	a013-3		Babai, L.	507	ix:a013-3	412	423	360.73	链接
+519	a014-1		Baker, T.	351	ix:a014-1	283	294	409.84	链接
+519	a015-1		Balcázar, J. L.	177	ix:a015-1	138	149	727.81	链接
+519	a015-2		Balcázar, J. L.	501	ix:a015-2	406	417	721.93	链接
+519	a016-1		Barrington, D.	386	ix:a016-1	312	323	507.53	链接
+519	a017-1		The Beatles	439	c18	357	368	70.87	链接
+519	a017-2		The Beatles	452	ix:a017-2	366	377	285.69	链接
+519	a018-1		Beaver, D.	488	ix:a018-1	397	408	490.0	链接
+519	a019-1		Bennett, C.	351	ix:a019-1	283	294	689.75	链接
+519	a020-1		Berger, B.	390	ix:a020-1	316	327	127.24	链接
+519	a021-1		Berman, L.	326	ix:a021-1	262	273	384.93	链接
+519	a021-2		Berman, L.	350	ix:a021-2	282	293	689.5	链接
+519	a021-3		Berman, L.	503	ix:a021-3	409	420	68.58	链接
+519	a022-1		Berman, P.	351	ix:a022-1	283	294	264.06	链接
+519	a023-1		Blass, A.	433	ix:a023-1	352	363	275.31	链接
+519	a024-1		Blum, M.	156	ix:a024-1	121	132	170.45	链接
+519	a024-x1		Blum, M.	156	ix:a024-x1	121	132	558.99	一处多条，分别定位
+519	a024-2		Blum, M.	275	ix:a024-2	217	228	500.67	链接
+519	a024-3		Blum, M.	296	ix:a024-3	233	244	497.26	链接
+519	a025-1		Book, R. V.	500	ix:a025-1	406	417	201.42	链接
+519	a025-x1		Book, R. V.	500	ix:a025-x1	406	417	222.01	一处多条，分别定位
+519	a026-1		Boole, G.	84	ix:a026-1	63	74	68.58	链接
+519	a027-1		Boppana, R. B.	277	ix:a027-1	219	230	669.16	链接
+519	a027-2		Boppana, R. B.	353	ix:a007-1	285	296	136.56	链接
+519	a027-x1		Boppana, R. B.	353	ix:a240-6	285	296	223.12	一处多条，分别定位
+519	a028-1		Borodin, A.	155	ix:a028-1	120	131	697.43	链接
+519	a028-2		Borodin, A.	405	ix:a028-2	328	339	458.55	链接
+519	a028-3		Borodin, A.	408	ix:a028-3	331	342	235.87	链接
+519	a029-1		Bovet, D. P.	505	ix:a029-1	411	422	247.83	链接
+519	a030-1		Brent, R. P.	386	ix:a030-1	312	323	337.12	链接
+519	a031-1		Buss, S. R.	386	ix:a031-1	312	323	455.47	链接
+519	a031-2		Buss, S. R.	434	ix:a031-2	353	364	280.29	链接
+519	a032-1		Cai, J.-Y.	295	ix:a032-1	233	244	124.25	链接
+519	a032-2		Cai, J.-Y.	434	ix:a032-2	352	363	672.23	链接
+519	a032-3		Cai, J.-Y.	436	ix:a032-3	355	366	715.07	链接
+519	a032-4		Cai, J.-Y.	453	ix:a032-4	367	378	460.53	链接
+519	a033-1		Chandra, A. K.	406	ix:a033-1	329	340	546.95	链接
+519	a301-x1		Chang, R.	352	ix:a100-4	284	295	388.55	据署名增补，原索引未列
+519	a034-1		Chistov, A. L.	385	ix:a034-1	311	322	610.99	链接
+519	a035-1		Chomsky, N.	66	ix:a035-1	49	60	607.6	链接
+519	a035-x1		Chomsky, N.	66	ix:a035-x1	49	60	644.04	一处多条，分别定位
+519	a036-1		Chor, B.	295	ix:a005-1	233	244	359.45	链接
+519	a037-1		Christofides, N.	325	ix:a037-1	261	272	284.56	链接
+519	a038-1		Church, A.	51	ix:a038-1	37	48	495.03	链接
+519	a039-1		Chvátal, V.	323	ix:a039-1	259	270	216.55	链接
+519	a040-1		Cobham, A.	15	ix:a040-1	10	21	438.32	链接
+519	a041-1		Cook, S. A.	55	ix:a041-1	41	52	376.29	链接
+519	a041-2		Cook, S. A.	155	ix:a041-2	120	131	417.81	链接
+519	a041-3		Cook, S. A.	178	ix:a041-3	139	150	435.04	链接
+519	a041-x1		Cook, S. A.	178	ix:a053-1	140	151	193.16	一处多条，分别定位
+519	a041-4		Cook, S. A.	388	ix:a041-4	314	325	205.76	链接
+519	a041-5		Cook, S. A.	389	ix:a041-5	314	325	658.05	链接
+519	a041-x2		Cook, S. A.	389	ix:a041-x2	315	326	281.28	一处多条，分别定位
+519	a041-x3		Cook, S. A.	389	ix:a041-x3	315	326	317.73	一处多条，分别定位
+519	a041-6		Cook, S. A.	391	ix:a041-6	317	328	87.8	链接
+519	a041-7		Cook, S. A.	406	ix:a041-7	329	340	421.38	链接
+519	a041-8		Cook, S. A.	408	ix:a028-3	331	342	235.87	链接
+519	a042-1		Cormen, T. H.	14	ix:a042-1	9	20	346.99	链接
+519	a043-1		Crescenzi, P.	505	ix:a029-1	411	422	247.83	链接
+519	a044-1		Dantzig, G. B.	183	ix:a044-1	170	181	521.75	链接
+519	a044-2		Dantzig, G. B.	217	ix:a044-1	170	181	521.75	合并同一落点
+519	a045-1		Davis, M.	69	ix:a045-1	52	63	216.36	链接
+519	a045-2		Davis, M.	136	ix:a045-2	105	116	311.75	链接
+519	a046-1		Dekhtyar, M. I.	499	ix:a046-1	405	416	577.94	链接
+519	a047-1		Díaz, J.	177	ix:a015-1	138	149	727.81	链接
+519	a048-1		Diffie, W.	294	ix:a048-1	232	243	120.29	链接
+519	a049-1		Dinic, E. A.	16	ix:a049-1	12	23	68.58	链接
+519	a050-1		Dreben, B. S.	501	ix:a050-1	407	418	577.13	链接
+519	a051-1		Dwork, C.	388	ix:a041-4	314	325	205.76	链接
+519	a052-1		Dyer, M. E.	452	ix:a052-1	366	377	510.78	链接
+519	a053-1		Dymond, P. W.	178	ix:a053-1	140	151	193.16	链接
+519	a053-2		Dymond, P. W.	388	ix:a053-2	313	324	705.23	链接
+519	a053-3		Dymond, P. W.	389	ix:a041-5	314	325	658.05	链接
+519	a053-4		Dymond, P. W.	408	ix:a028-3	331	342	235.87	链接
+520	a054-1		Edmonds, J.	15	ix:a054-1	10	21	525.45	链接
+520	a054-x1		Edmonds, J.	15	ix:a054-x1	10	21	547.66	一处多条，分别定位
+520	a054-x2		Edmonds, J.	16	ix:a123-1	11	22	715.36	一处多条，分别定位
+520	a054-2		Edmonds, J.	17	ix:a054-2	12	23	462.81	链接
+520	a054-3		Edmonds, J.	137	ix:a054-3	106	117	344.27	链接
+520	a054-4		Edmonds, J.	154	ix:a054-4	118	129	725.55	链接
+520	a055-1		Elias, P.	16	ix:a055-1	11	22	439.73	链接
+520	a056-1		Enderton, H. B.	84	ix:a056-1	62	73	533.48	链接
+520	a056-2		Enderton, H. B.	118	ix:a056-2	89	100	308.72	链接
+520	a057-1		Even, S.	487	ix:a057-1	396	407	235.16	链接
+520	a058-1		Fagin, R.	120	ix:a058-1	91	102	347.36	链接
+520	a058-x1		Fagin, R.	120	ix:a248-1	91	102	433.54	一处多条，分别定位
+520	a058-2		Fagin, R.	179	ix:a058-2	140	151	709.96	链接
+520	a059-1		Feige, U.	507	ix:a059-1	412	423	557.49	链接
+520	a060-1		Feigenbaum, J.	488	ix:a018-1	397	408	490.0	链接
+520	a061-1		Feinstein, A.	16	ix:a055-1	11	22	439.73	链接
+520	a062-1		Fenner, S.	352	ix:a062-1	284	295	268.37	链接
+520	a063-1		Fischer, M. J.	155	ix:a063-1	120	131	440.02	链接
+520	a063-2		Fischer, M. J.	276	ix:a063-2	218	229	602.62	链接
+520	a063-3		Fischer, M. J.	503	ix:a063-3	409	420	253.1	链接
+520	a064-1		Ford, L. R.	16	ix:a064-1	11	22	417.52	链接
+520	a065-1		Fortnow, L.	352	ix:a062-1	284	295	268.37	链接
+520	a065-2		Fortnow, L.	452	ix:a013-2	367	378	87.8	链接
+520	a065-3		Fortnow, L.	488	ix:a065-3	397	408	372.4	链接
+520	a065-4		Fortnow, L.	506	ix:a065-4	412	423	274.6	链接
+520	a065-5		Fortnow, L.	507	ix:a013-3	412	423	360.73	链接
+520	a066-1		Fortune, S.	180	ix:a066-1	168	179	68.58	链接
+520	a066-2		Fortune, S.	214	ix:a066-1	168	179	68.58	合并同一落点
+520	a067-1		Fraenkel, A. S.	487	ix:a067-1	396	407	321.82	链接
+520	a067-x1		Fraenkel, A. S.	487	ix:a067-x1	396	407	472.16	一处多条，分别定位
+520	a068-1		Frieze, A. M.	276	ix:a068-1	218	229	434.33	链接
+520	a068-2		Frieze, A. M.	452	ix:a052-1	366	377	510.78	链接
+520	a069-1		Fulkerson, D. R.	16	ix:a064-1	11	22	417.52	链接
+520	a070-1		Furst, M.	387	ix:a070-1	313	324	233.17	链接
+520	a071-1		Gabarró, J.	177	ix:a015-1	138	149	727.81	链接
+520	a072-1		Gabber, O.	327	ix:a072-1	262	273	666.25	链接
+520	a073-1		Galil, Z.	327	ix:a072-1	262	273	666.25	链接
+520	a074-1		Galperin, H.	500	ix:a074-1	406	417	619.82	链接
+520	a075-1		Garey, M. R.	172	ix:a075-1	161	172	427.19	链接
+520	a075-7		Garey, M. R.	207	ix:a075-1	161	172	427.19	合并同一落点
+520	a075-2		Garey, M. R.	174	ix:a075-2	163	174	243.63	链接
+520	a075-8		Garey, M. R.	209	ix:a075-2	163	174	243.63	合并同一落点
+520	a075-x1		Garey, M. R.	210	ix:a088-2	164	175	366.89	一处多条，分别定位
+520	a075-3		Garey, M. R.	176	ix:a075-3	164	175	482.79	链接
+520	a075-4		Garey, M. R.	177	ix:a002-2	165	176	619.18	链接
+520	a075-9		Garey, M. R.	212	ix:a002-2	165	176	619.18	合并同一落点
+520	a075-5		Garey, M. R.	181	ix:a075-5	168	179	582.98	链接
+520	a075-10		Garey, M. R.	215	ix:a075-5	168	179	582.98	合并同一落点
+520	a075-6		Garey, M. R.	182	ix:a075-6	169	180	672.47	链接
+520	a075-11		Garey, M. R.	216	ix:a075-6	169	180	672.47	合并同一落点
+520	a075-12		Garey, M. R.	327	ix:a075-12	263	274	250.11	链接
+520	a075-13		Garey, M. R.	487	ix:a067-1	396	407	321.82	链接
+520	a076-1		Genesereth, M.	436	ix:a076-1	355	366	121.26	链接
+520	a077-1		Gilbert, J. R.	488	ix:a077-1	396	407	634.76	链接
+520	a078-1		Gill, J.	274	ix:a078-1	216	227	548.94	链接
+520	a078-2		Gill, J.	351	ix:a014-1	283	294	409.84	链接
+520	a078-x1		Gill, J.	351	ix:a019-1	283	294	689.75	一处多条，分别定位
+520	a079-1		Gödel, K.	119	ix:a079-1	90	101	227.61	链接
+520	a079-2		Gödel, K.	135	ix:a079-2	104	115	590.98	链接
+520	a080-1		Goldberg, A. V.	17	ix:a080-1	12	23	327.98	链接
+520	a080-x1		Goldberg, A. V.	17	ix:a258-1	12	23	380.66	一处多条，分别定位
+520	a081-1		Goldfarb, W. D.	501	ix:a050-1	407	418	577.13	链接
+520	a082-1		Goldreich, O.	295	ix:a005-1	233	244	359.45	链接
+520	a082-2		Goldreich, O.	296	ix:a082-2	234	245	135.5	链接
+520	a083-1		Goldschlager, L. M.	178	ix:a083-1	140	151	156.71	链接
+520	a083-2		Goldschlager, L. M.	391	ix:a083-2	316	327	650.02	链接
+520	a084-1		Goldwasser, S.	295	ix:a084-1	233	244	264.06	链接
+520	a084-2		Goldwasser, S.	296	ix:a084-2	234	245	68.58	链接
+520	a084-x1		Goldwasser, S.	296	ix:a240-4	234	245	348.49	一处多条，分别定位
+520	a084-3		Goldwasser, S.	507	ix:a059-1	412	423	557.49	链接
+520	a085-1		Golumbic, M. C.	179	ix:a085-1	167	178	355.75	链接
+520	a085-2		Golumbic, M. C.	214	ix:a085-1	167	178	355.75	合并同一落点
+520	a086-1		Gottlob, G.	436	ix:a086-1	355	366	342.22	链接
+520	a087-1		Grädel, E.	179	ix:a087-1	141	152	244.84	链接
+520	a087-2		Grädel, E.	408	ix:a087-2	331	342	462.81	链接
+520	a088-1		Graham, R. L.	174	ix:a075-2	163	174	243.63	链接
+520	a088-4		Graham, R. L.	209	ix:a075-2	163	174	243.63	合并同一落点
+520	a088-2		Graham, R. L.	176	ix:a088-2	164	175	366.89	链接
+520	a088-5		Graham, R. L.	210	ix:a088-2	164	175	366.89	合并同一落点
+520	a088-3		Graham, R. L.	181	ix:a075-5	168	179	582.98	链接
+520	a088-6		Graham, R. L.	215	ix:a075-5	168	179	582.98	合并同一落点
+520	a089-1		Greenlaw, R.	391	ix:a089-1	317	328	353.18	链接
+520	a090-1		Grollmann, J.	295	ix:a090-1	232	243	692.35	链接
+520	a091-1		Grötschel, M.	183	ix:a091-1	170	181	418.39	链接
+520	a091-2		Grötschel, M.	217	ix:a091-1	170	181	418.39	合并同一落点
+520	a091-3		Grötschel, M.	237	ix:a091-3	186	197	284.56	链接
+520	a092-1		Grzegorczyk, A.	154	ix:a092-1	119	130	126.57	链接
+520	a093-1		Gundermann, T.	434	ix:a032-2	352	363	672.23	链接
+520	a094-1		Gurevich, Y.	298	ix:a094-1	236	247	163.97	链接
+520	a094-2		Gurevich, Y.	433	ix:a023-1	352	363	275.31	链接
+520	a095-1		Haken, A.	236	ix:a095-1	185	196	432.74	链接
+520	a096-1		Haken, W.	180	ix:a011-1	167	178	442.88	链接
+520	a096-2		Haken, W.	214	ix:a011-1	167	178	442.88	合并同一落点
+520	a097-1		Halmos, P.	275	ix:a097-1	218	229	168.96	链接
+520	a098-1		Halstenberg, B.	393	ix:a098-1	319	330	253.1	链接
+520	a099-1		Hardy, G. H.	238	ix:a099-1	187	198	161.07	链接
+520	a099-2		Hardy, G. H.	277	ix:a099-2	220	231	118.27	链接
+520	a100-1		Hartmanis, J.	55	ix:a100-1	40	51	714.24	链接
+520	a100-2		Hartmanis, J.	154	ix:a100-2	119	130	243.51	链接
+520	a100-x1		Hartmanis, J.	154	ix:a153-2	119	130	279.62	一处多条，分别定位
+520	a100-3		Hartmanis, J.	350	ix:a021-2	282	293	689.5	链接
+520	a100-x2		Hartmanis, J.	351	ix:a104-2	283	294	602.62	一处多条，分别定位
+520	a100-4		Hartmanis, J.	352	ix:a100-4	284	295	388.55	链接
+520	a100-5		Hartmanis, J.	434	ix:a032-2	352	363	672.23	链接
+520	a100-6		Hartmanis, J.	500	ix:a100-6	406	417	345.7	链接
+520	a101-1		Håstad, J.	276	ix:a068-1	218	229	434.33	链接
+520	a101-2		Håstad, J.	436	ix:a101-2	355	366	640.18	链接
+520	a102-1		Hay, L.	434	ix:a031-2	353	364	280.29	链接
+520	a103-1		Hellman, M. E.	294	ix:a048-1	232	243	120.29	链接
+520	a103-x1		Hellman, M. E.	294	ix:a176-1	232	243	368.49	一处多条，分别定位
+520	a104-1		Hemachandra, L.	295	ix:a032-1	233	244	124.25	链接
+520	a104-2		Hemachandra, L.	351	ix:a104-2	283	294	602.62	链接
+520	a104-3		Hemachandra, L.	434	ix:a032-2	352	363	672.23	链接
+520	a104-4		Hemachandra, L.	453	ix:a032-4	367	378	460.53	链接
+520	a104-5		Hemachandra, L.	500	ix:a104-5	406	417	432.57	链接
+520	a105-1		Henkin, L.	108	ix:a105-1	80	91	710.85	链接
+520	a105-2		Henkin, L.	119	ix:a105-2	90	101	280.29	链接
+520	a106-1		Hennie, F. C.	54	ix:a106-1	39	50	632.56	链接
+520	a107-1		Herbrand, J.	119	ix:a107-1	90	101	535.41	链接
+520	a108-1		Hertz, J.	239	ix:a108-1	187	198	618.9	链接
+520	a108-2		Hertz, J.	387	ix:a108-2	313	324	284.61	链接
+520	a109-1		Hilbert, D.	135	ix:a109-1	105	116	155.71	链接
+520	a110-1		Hoover, H. J.	386	ix:a110-1	312	323	595.41	链接
+520	a110-2		Hoover, H. J.	391	ix:a089-1	317	328	353.18	链接
+520	a111-1		Hopcroft, J. E.	14	ix:a002-1	9	20	276.33	链接
+520	a111-2		Hopcroft, J. E.	16	ix:a111-2	12	23	157.71	链接
+520	a111-3		Hopcroft, J. E.	51	ix:a111-3	37	48	634.01	链接
+520	a111-4		Hopcroft, J. E.	157	ix:a111-4	122	133	404.86	链接
+520	a111-5		Hopcroft, J. E.	180	ix:a066-1	168	179	68.58	链接
+520	a111-6		Hopcroft, J. E.	214	ix:a066-1	168	179	68.58	合并同一落点
+520	a111-7		Hopcroft, J. E.	488	ix:a111-7	397	408	107.02	链接
+520	a112-1		Huang, M.	273	ix:a001-2	215	226	459.72	链接
+520	a299-x1		Ibarra, O.	500	ix:a299-x1	406	417	180.84	据署名增补，原索引未列
+520	a113-1		Immerman, N.	157	ix:a113-1	122	133	295.52	链接
+520	a113-2		Immerman, N.	179	ix:a113-2	141	152	68.58	链接
+520	a113-3		Immerman, N.	500	ix:a100-6	406	417	345.7	链接
+520	a114-1		Itai, A.	176	ix:a114-1	164	175	243.86	链接
+520	a114-2		Itai, A.	210	ix:a114-1	164	175	243.86	合并同一落点
+520	a115-1		JáJá, J.	385	ix:a115-1	311	322	463.22	链接
+520	a116-1		Johnson, D. S.	172	ix:a075-1	161	172	427.19	链接
+520	a116-6		Johnson, D. S.	207	ix:a075-1	161	172	427.19	合并同一落点
+520	a116-x1		Johnson, D. S.	207	ix:a116-x1	161	172	508.35	一处多条，分别定位
+520	a116-2		Johnson, D. S.	174	ix:a075-2	163	174	243.63	链接
+520	a116-7		Johnson, D. S.	209	ix:a075-2	163	174	243.63	合并同一落点
+520	a116-8		Johnson, D. S.	210	ix:a088-2	164	175	366.89	链接
+520	a116-3		Johnson, D. S.	176	ix:a075-3	164	175	482.79	链接
+520	a116-4		Johnson, D. S.	181	ix:a075-5	168	179	582.98	链接
+520	a116-9		Johnson, D. S.	215	ix:a075-5	168	179	582.98	合并同一落点
+520	a116-5		Johnson, D. S.	182	ix:a075-6	169	180	672.47	链接
+520	a116-10		Johnson, D. S.	216	ix:a075-6	169	180	672.47	合并同一落点
+520	a116-11		Johnson, D. S.	239	ix:a116-11	187	198	497.94	链接
+520	a116-12		Johnson, D. S.	323	ix:a116-12	259	270	163.92	链接
+520	a116-13		Johnson, D. S.	327	ix:a075-12	263	274	250.11	链接
+520	a116-14		Johnson, D. S.	328	ix:a116-14	264	275	478.04	链接
+520	a116-15		Johnson, D. S.	487	ix:a067-1	396	407	321.82	链接
+520	a117-1		Jones, N. D.	391	ix:a117-1	317	328	174.93	链接
+520	a117-2		Jones, N. D.	406	ix:a117-2	329	340	384.93	链接
+520	a302-x1		Kadin, J.	352	ix:a100-4	284	295	388.55	据署名增补，原索引未列
+520	a118-1		Kann, V.	326	ix:a118-1	262	273	532.71	链接
+520	a119-1		Kannan, R.	276	ix:a068-1	218	229	434.33	链接
+520	a120-1		Karchmer, M.	394	ix:a120-1	319	330	538.98	链接
+520	a121-1		Karloff, H.	392	ix:a121-1	318	329	154.72	链接
+520	a121-2		Karloff, H.	488	ix:a065-3	397	408	372.4	链接
+520	a122-1		Karmarkar, N.	183	ix:a122-1	170	181	641.34	链接
+520	a122-2		Karmarkar, N.	217	ix:a122-1	170	181	641.34	合并同一落点
+520	a122-3		Karmarkar, N.	325	ix:a122-3	260	271	658.68	链接
+521	a123-1		Karp, R. M.	16	ix:a123-1	11	22	715.36	链接
+521	a123-x1		Karp, R. M.	16	ix:a111-2	12	23	157.71	一处多条，分别定位
+521	a123-3		Karp, R. M.	178	ix:a123-3	139	150	538.4	链接
+521	a123-2		Karp, R. M.	172	ix:a123-2	161	172	242.68	链接
+521	a123-4		Karp, R. M.	207	ix:a123-2	161	172	242.68	合并同一落点
+521	a123-5		Karp, R. M.	277	ix:a123-5	219	230	234.72	链接
+521	a123-6		Karp, R. M.	325	ix:a122-3	260	271	658.68	链接
+521	a123-7		Karp, R. M.	385	ix:a123-7	311	322	507.63	链接
+521	a123-8		Karp, R. M.	407	ix:a004-1	330	341	658.86	链接
+521	a123-9		Karp, R. M.	437	ix:a123-9	356	367	319.72	链接
+521	a123-10		Karp, R. M.	487	ix:a123-10	395	406	575.63	链接
+521	a124-1		Khachiyan, L. G.	183	ix:a124-1	170	181	588.67	链接
+521	a124-2		Khachiyan, L. G.	217	ix:a124-1	170	181	588.67	合并同一落点
+521	a125-1		Kirousis, L. M.	392	ix:a125-1	317	328	669.53	链接
+521	a126-1		Klawe, M. M.	386	ix:a110-1	312	323	595.41	链接
+521	a126-2		Klawe, M. M.	394	ix:a126-2	319	330	466.09	链接
+521	a127-1		Kleene, S. C.	51	ix:a127-1	37	48	443.3	链接
+521	a127-2		Kleene, S. C.	68	ix:a127-2	51	62	695.43	链接
+521	a128-1		Knuth, D. E.	14	ix:a128-1	9	20	241.0	链接
+521	a128-2		Knuth, D. E.	15	ix:a128-2	11	22	87.8	链接
+521	a128-3		Knuth, D. E.	181	ix:a075-5	168	179	582.98	链接
+521	a128-4		Knuth, D. E.	215	ix:a075-5	168	179	582.98	合并同一落点
+521	a129-1		Ko, K. I.	436	ix:a129-1	355	366	662.39	链接
+521	a300-x1		Koch, J.	214	ix:a011-1	167	178	442.88	据署名增补，原索引未列
+521	a130-1		Kolaitis, P.	180	ix:a130-1	141	152	676.21	链接
+521	a131-1		Kolmogorov, A. N.	52	ix:a131-1	38	49	228.35	链接
+521	a132-1		Kou, L.	326	ix:a021-1	262	273	384.93	链接
+521	a133-1		Koutsoupias, E.	297	ix:a133-1	234	245	629.7	链接
+521	a134-1		Kowalski, R. A.	84	ix:a134-1	63	74	378.45	链接
+521	a135-1		Kozen, D. C.	406	ix:a033-1	329	340	546.95	链接
+521	a136-1		Krentel, M. W.	434	ix:a136-1	353	364	205.4	链接
+521	a137-1		Krogh, A.	239	ix:a108-1	187	198	618.9	链接
+521	a137-2		Krogh, A.	387	ix:a108-2	313	324	284.61	链接
+521	a138-1		Kumar, M. P.	16	ix:a138-1	12	23	224.62	链接
+521	a139-1		Kurtz, S. A.	352	ix:a139-1	284	295	115.71	链接
+521	a139-x1		Kurtz, S. A.	352	ix:a166-2	284	295	216.82	一处多条，分别定位
+521	a139-x2		Kurtz, S. A.	352	ix:a062-1	284	295	268.37	一处多条，分别定位
+521	a140-1		Laaser, W. T.	391	ix:a117-1	317	328	174.93	链接
+521	a140-2		Laaser, W. T.	406	ix:a117-2	329	340	384.93	链接
+521	a141-1		Ladner, R. E.	177	ix:a141-1	138	149	610.21	链接
+521	a141-2		Ladner, R. E.	178	ix:a141-2	139	150	730.88	链接
+521	a141-3		Ladner, R. E.	350	ix:a141-3	282	293	213.12	链接
+521	a142-1		Lagarias, J. C.	276	ix:a068-1	218	229	434.33	链接
+521	a142-2		Lagarias, J. C.	294	ix:a142-2	232	243	582.49	链接
+521	a143-1		Lamé, G.	14	ix:a143-1	10	21	102.04	链接
+521	a144-1		Landweber, L.	350	ix:a144-1	282	293	411.88	链接
+521	a145-1		Lautemann, C.	437	ix:a145-1	356	367	208.39	链接
+521	a146-1		Leighton, F. T.	385	ix:a146-1	311	322	714.36	链接
+521	a147-1		Leiserson, C. E.	14	ix:a042-1	9	20	346.99	链接
+521	a148-1		Lengauer, T.	391	ix:a148-1	316	327	724.91	链接
+521	a148-2		Lengauer, T.	393	ix:a148-2	318	329	667.54	链接
+521	a148-3		Lengauer, T.	488	ix:a077-1	396	407	634.76	链接
+521	a149-1		Lenstra, A. K.	183	ix:a149-1	170	181	381.95	链接
+521	a149-2		Lenstra, A. K.	217	ix:a149-1	170	181	381.95	合并同一落点
+521	a149-3		Lenstra, A. K.	237	n10.4.11	186	197	727.01	链接
+521	a149-4		Lenstra, A. K.	295	ix:a142-2	232	243	582.49	链接
+521	a150-1		Lenstra, H. W.	183	ix:a149-1	170	181	381.95	链接
+521	a150-2		Lenstra, H. W.	217	ix:a149-1	170	181	381.95	合并同一落点
+521	a150-3		Lenstra, H. W.	237	n10.4.11	186	197	727.01	链接
+521	a150-4		Lenstra, H. W.	295	ix:a142-2	232	243	582.49	链接
+521	a151-1		Levin, L. A.	178	ix:a151-1	139	150	641.76	链接
+521	a151-2		Levin, L. A.	297	ix:a151-2	235	246	160.99	链接
+521	a152-1		Lewis, H. R.	51	ix:a152-1	37	48	669.51	链接
+521	a152-2		Lewis, H. R.	66	ix:a152-2	49	60	733.17	链接
+521	a152-3		Lewis, H. R.	84	ix:a152-3	62	73	497.79	链接
+521	a152-4		Lewis, H. R.	118	ix:a152-4	89	100	391.58	链接
+521	a152-5		Lewis, H. R.	408	ix:a152-5	331	342	183.19	链接
+521	a152-6		Lewis, H. R.	501	ix:a152-6	407	418	613.57	链接
+521	a152-x1		Lewis, H. R.	502	ix:a152-x1	407	418	650.02	据署名增补，原索引未列
+521	a153-1		Lewis, P. M. II	55	ix:a100-1	40	51	714.24	链接
+521	a153-2		Lewis, P. M. II	154	ix:a153-2	119	130	279.62	链接
+521	a154-1		Li, M.	52	ix:a154-1	38	49	264.73	链接
+521	a155-1		Lichtenstein, D.	176	ix:a155-1	164	175	648.53	链接
+521	a155-2		Lichtenstein, D.	210	ix:a155-1	164	175	648.53	合并同一落点
+521	a155-3		Lichtenstein, D.	487	ix:a155-3	396	407	197.95	链接
+521	a155-x1		Lichtenstein, D.	487	ix:a067-x1	396	407	472.16	一处多条，分别定位
+521	a156-1		Lien, Y. E.	406	ix:a117-2	329	340	384.93	链接
+521	a157-1		Lipton, R. J.	277	ix:a123-5	219	230	234.72	链接
+521	a157-2		Lipton, R. J.	297	n12.3.8	234	245	448.86	链接
+521	a157-3		Lipton, R. J.	350	ix:a144-1	282	293	411.88	链接
+521	a157-4		Lipton, R. J.	407	ix:a004-1	330	341	658.86	链接
+521	a157-5		Lipton, R. J.	437	ix:a123-9	356	367	319.72	链接
+521	a157-6		Lipton, R. J.	489	ix:a157-6	397	408	540.68	链接
+521	a158-1		Loui, M. C.	389	ix:a158-1	314	325	451.0	链接
+521	a159-1		Lovász, L.	183	ix:a149-1	170	181	381.95	链接
+521	a159-2		Lovász, L.	217	ix:a149-1	170	181	381.95	合并同一落点
+521	a159-x1		Lovász, L.	217	ix:a091-1	170	181	418.39	一处多条，分别定位
+521	a159-3		Lovász, L.	237	ix:a091-3	186	197	284.56	链接
+521	a159-4		Lovász, L.	295	ix:a142-2	232	243	582.49	链接
+521	a159-5		Lovász, L.	407	ix:a004-1	330	341	658.86	链接
+521	a159-6		Lovász, L.	507	ix:a059-1	412	423	557.49	链接
+521	a160-1		Lozano, A.	501	ix:a015-2	406	417	721.93	链接
+521	a161-1		Luby, M.	390	ix:a161-1	315	326	449.57	链接
+521	a161-x1		Luby, M.	390	ix:a161-x1	315	326	707.26	一处多条，分别定位
+521	a162-1		Lund, C.	323	ix:a162-1	259	270	305.56	链接
+521	a162-2		Lund, C.	328	ix:a012-1	264	275	279.29	链接
+521	a162-3		Lund, C.	488	ix:a065-3	397	408	372.4	链接
+521	a162-4		Lund, C.	507	ix:a013-3	412	423	360.73	链接
+521	a162-5		Lund, C.	508	ix:a012-3	413	424	154.72	链接
+521	a163-1		Lynch, J. F.	180	ix:a163-1	167	178	644.62	链接
+521	a163-2		Lynch, J. F.	214	ix:a163-1	167	178	644.62	合并同一落点
+521	a164-1		Lynch, N. A.	177	ix:a141-1	138	149	610.21	链接
+521	a165-1		Machtey, M.	135	ix:a165-1	104	115	691.29	链接
+521	a166-1		Mahaney, S. R.	351	ix:a166-1	283	294	189.17	链接
+521	a166-2		Mahaney, S. R.	352	ix:a166-2	284	295	216.82	链接
+521	a167-1		Maheshwari, S. N.	16	ix:a138-1	12	23	224.62	链接
+521	a168-1		Malhotra, V. M.	16	ix:a138-1	12	23	224.62	链接
+521	a169-1		Manders, K.	235	ix:a001-1	184	195	660.44	链接
+521	a170-1		Markov, A.	51	ix:a170-1	37	48	582.27	链接
+521	a171-1		Markowsky, G.	326	ix:a021-1	262	273	384.93	链接
+521	a172-1		Matiyasevich, Y.	136	ix:a172-1	105	116	259.08	链接
+521	a173-1		Mayr, E. W.	391	ix:a173-1	316	327	425.08	链接
+521	a173-2		Mayr, E. W.	392	ix:a008-1	317	328	616.85	链接
+521	a174-1		McKenzie, P.	406	ix:a041-7	329	340	421.38	链接
+521	a175-1		Megiddo, N.	174	ix:a175-1	162	173	410.13	链接
+521	a175-2		Megiddo, N.	208	ix:a175-1	162	173	410.13	合并同一落点
+521	a175-3		Megiddo, N.	239	ix:a175-3	187	198	418.32	链接
+521	a176-1		Merkle, R. C.	294	ix:a176-1	232	243	368.49	链接
+521	a177-1		Meyer, A. R.	155	ix:a063-1	120	131	440.02	链接
+521	a177-2		Meyer, A. R.	487	ix:a177-2	395	406	486.51	链接
+521	a177-3		Meyer, A. R.	503	ix:a177-3	409	420	635.08	链接
+521	a178-1		Micali, S.	295	ix:a084-1	233	244	264.06	链接
+521	a178-x1		Micali, S.	295	ix:a024-3	233	244	497.26	一处多条，分别定位
+521	a178-2		Micali, S.	296	ix:a084-2	234	245	68.58	链接
+521	a178-x2		Micali, S.	296	ix:a082-2	234	245	135.5	一处多条，分别定位
+521	a179-1		Miller, G. L.	273	ix:a179-1	215	226	590.2	链接
+521	a303-x1		Mitchell, S. G.	352	ix:a100-4	284	295	388.55	据署名增补，原索引未列
+521	a180-1		Mostowski, A.	68	ix:a180-1	51	62	731.88	链接
+521	a180-2		Mostowski, A.	136	ix:a180-2	105	116	453.55	链接
+521	a181-1		Motwani, R.	328	ix:a012-1	264	275	279.29	链接
+521	a181-2		Motwani, R.	390	ix:a181-2	316	327	163.68	链接
+521	a181-3		Motwani, R.	508	ix:a012-3	413	424	154.72	链接
+521	a182-1		Mulmuley, K.	392	ix:a182-1	318	329	87.8	链接
+521	a183-1		Naor, J.	390	ix:a181-2	316	327	163.68	链接
+521	a184-1		Naor, M.	390	ix:a181-2	316	327	163.68	链接
+521	a185-1		Nilsson, N.	436	ix:a076-1	355	366	121.26	链接
+521	a186-1		Nisan, N.	406	ix:a186-1	329	340	310.05	链接
+521	a186-2		Nisan, N.	408	ix:a186-2	331	342	404.15	链接
+521	a186-3		Nisan, N.	488	ix:a065-3	397	408	372.4	链接
+521	a187-1		Niven, I.	238	ix:a187-1	187	198	195.98	链接
+521	a188-1		Odlyzko, A. M.	294	ix:a142-2	232	243	582.49	链接
+521	a189-1		Orlin, J. B.	489	ix:a189-1	397	408	727.19	链接
+521	a190-1		Palmer, R. G.	239	ix:a108-1	187	198	618.9	链接
+521	a190-2		Palmer, R. G.	387	ix:a108-2	313	324	284.61	链接
+521	a191-1		Papadimitriou, C. H.	14	ix:a191-1	9	20	311.66	链接
+521	a191-2		Papadimitriou, C. H.	51	ix:a152-1	37	48	669.51	链接
+521	a191-x1		Papadimitriou, C. H.	66	ix:a152-2	49	60	733.17	据署名增补，原索引未列
+521	a191-x2		Papadimitriou, C. H.	84	ix:a152-3	62	73	497.79	据署名增补，原索引未列
+521	a191-x3		Papadimitriou, C. H.	118	ix:a152-4	89	100	391.58	据署名增补，原索引未列
+521	a191-3		Papadimitriou, C. H.	174	ix:a191-3	141	152	141.48	链接
+521	a191-5		Papadimitriou, C. H.	208	ix:a191-5	162	173	446.58	链接
+521	a191-6		Papadimitriou, C. H.	210	ix:a114-1	164	175	243.86	链接
+521	a191-x4		Papadimitriou, C. H.	210	ix:a191-x4	164	175	331.29	一处多条，分别定位
+521	a191-7		Papadimitriou, C. H.	212	ix:a191-7	166	177	87.08	链接
+521	a191-8		Papadimitriou, C. H.	215	ix:a191-8	168	179	546.53	链接
+521	a191-9		Papadimitriou, C. H.	217	ix:a191-9	170	181	233.88	链接
+521	a191-4		Papadimitriou, C. H.	183	ix:a191-4	170	181	716.23	链接
+521	a191-10		Papadimitriou, C. H.	218	ix:a191-4	170	181	716.23	合并同一落点
+521	a191-x5		Papadimitriou, C. H.	237	ix:a247-4	186	197	248.12	据署名增补，原索引未列
+521	a191-11		Papadimitriou, C. H.	239	ix:a175-3	187	198	418.32	链接
+521	a191-x6		Papadimitriou, C. H.	239	ix:a116-11	187	198	497.94	一处多条，分别定位
+521	a191-x7		Papadimitriou, C. H.	239	ix:a222-1	187	198	547.09	一处多条，分别定位
+521	a191-x8		Papadimitriou, C. H.	239	ix:a191-x8	187	198	709.4	一处多条，分别定位
+521	a191-12		Papadimitriou, C. H.	273	ix:a191-12	215	226	275.24	链接
+521	a191-13		Papadimitriou, C. H.	297	ix:a133-1	234	245	629.7	链接
+521	a191-14		Papadimitriou, C. H.	326	ix:a191-14	262	273	114.29	链接
+521	a191-15		Papadimitriou, C. H.	328	ix:a191-15	264	275	220.64	链接
+521	a191-16		Papadimitriou, C. H.	389	ix:a191-16	315	326	68.58	链接
+521	a191-17		Papadimitriou, C. H.	393	ix:a191-17	319	330	135.5	链接
+521	a191-18		Papadimitriou, C. H.	408	ix:a152-5	331	342	183.19	链接
+521	a191-19		Papadimitriou, C. H.	433	ix:a191-19	352	363	68.58	链接
+521	a191-x9		Papadimitriou, C. H.	433	ix:a284-1	352	363	171.94	一处多条，分别定位
+521	a191-x10		Papadimitriou, C. H.	434	ix:a191-x10	353	364	87.8	一处多条，分别定位
+521	a191-20		Papadimitriou, C. H.	436	ix:a191-20	355	366	224.62	链接
+521	a191-21		Papadimitriou, C. H.	452	ix:a191-21	367	378	162.69	链接
+521	a191-22		Papadimitriou, C. H.	488	ix:a191-22	397	408	230.6	链接
+521	a191-23		Papadimitriou, C. H.	501	ix:a191-23	406	417	670.87	链接
+521	a192-1		Paul, W. J.	157	ix:a111-4	122	133	404.86	链接
+521	a192-2		Paul, W. J.	353	ix:a192-2	285	296	572.91	链接
+521	a192-3		Paul, W. J.	394	ix:a126-2	319	330	466.09	链接
+521	a193-1		Pippenger, N.	276	ix:a063-2	218	229	602.62	链接
+521	a193-2		Pippenger, N.	353	ix:a192-2	285	296	572.91	链接
+521	a193-3		Pippenger, N.	386	ix:a110-1	312	323	595.41	链接
+521	a193-4		Pippenger, N.	389	ix:a193-4	315	326	244.84	链接
+521	a193-5		Pippenger, N.	394	ix:a126-2	319	330	466.09	链接
+522	a194-1		Plumstead, J.	276	ix:a194-1	218	229	397.89	链接
+522	a195-1		Post, E.	51	ix:a195-1	37	48	370.29	链接
+522	a196-1		Pratt, V. R.	238	ix:a196-1	187	198	124.17	链接
+522	a196-2		Pratt, V. R.	388	ix:a196-2	314	325	378.74	链接
+522	a197-1		Rabin, M. O.	15	ix:a197-1	10	21	328.98	链接
+522	a197-x1		Rabin, M. O.	15	ix:a197-x1	10	21	365.42	一处多条，分别定位
+522	a197-2		Rabin, M. O.	154	ix:a197-2	119	130	162.69	链接
+522	a197-3		Rabin, M. O.	273	ix:a197-3	215	226	393.48	链接
+522	a197-4		Rabin, M. O.	503	ix:a063-3	409	420	253.1	链接
+522	a198-1		Rackoff, C.	296	ix:a084-2	234	245	68.58	链接
+522	a198-2		Rackoff, C.	407	ix:a004-1	330	341	658.86	链接
+522	a199-1		Rajagopalan, S.	298	ix:a199-1	236	247	236.87	链接
+522	a200-1		Ramachandran, V.	385	ix:a123-7	311	322	507.63	链接
+522	a200-2		Ramachandran, V.	389	ix:a158-1	314	325	451.0	链接
+522	a201-1		Razborov, A. A.	353	ix:a201-1	284	295	742.55	链接
+522	a201-x1		Razborov, A. A.	353	ix:a201-x1	285	296	401.79	一处多条，分别定位
+522	a202-1		Reckhow, R. A.	55	ix:a041-1	41	52	376.29	链接
+522	a203-1		Reif, J. H.	488	ix:a203-1	396	407	735.65	链接
+522	a204-1		Reischuk, R.	388	ix:a041-4	314	325	205.76	链接
+522	a204-2		Reischuk, R.	393	ix:a098-1	319	330	253.1	链接
+522	a205-1		Reiter, R.	436	ix:a205-1	355	366	68.58	链接
+522	a206-1		Rivest, R. L.	14	ix:a042-1	9	20	346.99	链接
+522	a206-2		Rivest, R. L.	294	ix:a001-3	232	243	194.2	链接
+522	a206-x1		Rivest, R. L.	294	ix:a206-x1	232	243	246.38	一处多条，分别定位
+522	a206-3		Rivest, R. L.	296	ix:a001-4	233	244	681.49	链接
+522	a207-1		Robertson, E.	350	ix:a144-1	282	293	411.88	链接
+522	a208-1		Robertson, N.	180	ix:a208-1	168	179	267.63	链接
+522	a208-2		Robertson, N.	215	ix:a208-1	168	179	267.63	合并同一落点
+522	a209-1		Robinson, J. A.	86	ix:a209-1	64	75	339.16	链接
+522	a210-1		Robinson, R. M.	136	ix:a180-2	105	116	453.55	链接
+522	a211-1		Rogers, H.	69	ix:a211-1	52	63	143.47	链接
+522	a211-2		Rogers, H.	433	ix:a211-2	352	363	358.45	链接
+522	a212-1		Rompel, J.	390	ix:a020-1	316	327	127.24	链接
+522	a212-2		Rompel, J.	506	ix:a065-4	412	423	274.6	链接
+522	a213-1		Royer, J. S.	352	ix:a166-2	284	295	216.82	链接
+522	a214-1		Russell, B.	135	ix:a214-1	104	115	415.5	链接
+522	a215-1		Ruzzo, W. L.	388	ix:a053-2	313	324	705.23	链接
+522	a215-2		Ruzzo, W. L.	391	ix:a089-1	317	328	353.18	链接
+522	a215-3		Ruzzo, W. L.	407	ix:a215-3	329	340	745.7	链接
+522	a215-4		Ruzzo, W. L.	408	ix:a028-3	331	342	235.87	链接
+522	a216-1		Safra, S.	328	ix:a216-1	264	275	374.68	链接
+522	a216-2		Safra, S.	507	ix:a059-1	412	423	557.49	链接
+522	a216-x1		Safra, S.	508	ix:a012-2	413	424	102.04	据署名增补，原索引未列
+522	a217-1		Santha, M.	275	ix:a217-1	217	228	567.58	链接
+522	a218-1		Savage, J. E.	277	ix:a218-1	219	230	610.05	链接
+522	a219-1		Savitch, W. J.	157	ix:a219-1	122	133	192.16	链接
+522	a219-2		Savitch, W. J.	388	ix:a219-2	314	325	341.62	链接
+522	a220-1		Saxe, J.	387	ix:a070-1	313	324	233.17	链接
+522	a221-1		Schaefer, T. J.	487	ix:a221-1	395	406	695.23	链接
+522	a221-x1		Schaefer, T. J.	487	ix:a067-1	396	407	321.82	一处多条，分别定位
+522	a222-1		Schäffer, A. A.	239	ix:a222-1	187	198	547.09	链接
+522	a223-1		Schnorr, C. P.	239	ix:a223-1	187	198	272.24	链接
+522	a223-2		Schnorr, C. P.	295	ix:a005-1	233	244	359.45	链接
+522	a224-1		Shoenfield, J. R.	118	ix:a224-1	89	100	330.93	链接
+522	a225-1		Schöning, U.	350	ix:a225-1	282	293	308.51	链接
+522	a225-2		Schöning, U.	352	ix:a225-2	284	295	657.68	链接
+522	a226-1		Schrijver, A.	14	ix:a226-1	10	21	68.58	链接
+522	a226-2		Schrijver, A.	181	ix:a226-2	168	179	473.64	链接
+522	a226-4		Schrijver, A.	215	ix:a226-2	168	179	473.64	合并同一落点
+522	a226-3		Schrijver, A.	183	ix:a091-1	170	181	418.39	链接
+522	a226-5		Schrijver, A.	217	ix:a091-1	170	181	418.39	合并同一落点
+522	a226-6		Schrijver, A.	218	ix:a226-6	170	181	694.02	链接
+522	a226-7		Schrijver, A.	237	ix:a091-3	186	197	284.56	链接
+522	a227-1		Schwartz, J. T.	273	ix:a227-1	215	226	187.48	链接
+522	a227-2		Schwartz, J. T.	488	ix:a111-7	397	408	107.02	链接
+522	a228-1		Seiferas, J. I.	155	ix:a063-1	120	131	440.02	链接
+522	a228-2		Seiferas, J. I.	157	ix:a228-2	121	132	721.3	链接
+522	a229-1		Selman, A. L.	177	ix:a141-1	138	149	610.21	链接
+522	a229-2		Selman, A. L.	295	ix:a090-1	232	243	692.35	链接
+522	a230-1		Serna, M. J.	392	ix:a125-1	317	328	669.53	链接
+522	a231-1		Sewelson, V.	434	ix:a032-2	352	363	672.23	链接
+522	a231-2		Sewelson, V.	500	ix:a100-6	406	417	345.7	链接
+522	a232-1		Seymour, P. D.	180	ix:a208-1	168	179	267.63	链接
+522	a232-2		Seymour, P. D.	215	ix:a208-1	168	179	267.63	合并同一落点
+522	a233-1		Shamir, A.	276	ix:a068-1	218	229	434.33	链接
+522	a233-2		Shamir, A.	294	ix:a001-3	232	243	194.2	链接
+522	a233-x1		Shamir, A.	295	ix:a142-2	232	243	582.49	一处多条，分别定位
+522	a233-3		Shamir, A.	296	ix:a001-4	233	244	681.49	链接
+522	a233-4		Shamir, A.	488	ix:a233-4	397	408	319.72	链接
+522	a234-1		Shannon, C. E.	16	ix:a055-1	11	22	439.73	链接
+522	a234-2		Shannon, C. E.	86	ix:a234-2	64	75	675.25	链接
+522	a235-1		Sharir, M.	488	ix:a111-7	397	408	107.02	链接
+522	a236-1		Shaw, R. A.	391	ix:a083-2	316	327	650.02	链接
+522	a237-1		Shepherdson, J. C.	54	ix:a237-1	40	51	370.7	链接
+522	a237-2		Shepherdson, J. C.	55	ix:a237-2	41	52	273.05	链接
+522	a238-1		Sideri, M.	436	ix:a191-20	355	366	224.62	链接
+522	a239-1		Silvestri, R.	505	ix:a029-1	411	422	247.83	链接
+522	a240-1		Sipser, M.	56	ix:a240-1	41	52	515.9	链接
+522	a240-2		Sipser, M.	179	ix:a240-2	140	151	562.18	链接
+522	a240-3		Sipser, M.	277	ix:a027-1	219	230	669.16	链接
+522	a240-4		Sipser, M.	296	ix:a240-4	234	245	348.49	链接
+522	a240-5		Sipser, M.	351	ix:a240-5	283	294	521.46	链接
+522	a240-6		Sipser, M.	353	ix:a240-6	285	296	223.12	链接
+522	a240-7		Sipser, M.	387	ix:a070-1	313	324	233.17	链接
+522	a240-8		Sipser, M.	393	ix:a191-17	319	330	135.5	链接
+522	a240-9		Sipser, M.	437	ix:a240-9	356	367	155.71	链接
+522	a240-10		Sipser, M.	487	ix:a155-3	396	407	197.95	链接
+522	a240-11		Sipser, M.	506	ix:a065-4	412	423	274.6	链接
+522	a241-1		Skolem, T.	119	ix:a241-1	90	101	397.6	链接
+522	a242-1		Solovay, R.	273	ix:a242-1	215	226	341.48	链接
+522	a242-2		Solovay, R.	351	ix:a014-1	283	294	409.84	链接
+522	a243-1		Spira, P. M.	386	ix:a243-1	312	323	220.77	链接
+522	a244-1		Spirakis, P.	392	ix:a125-1	317	328	669.53	链接
+522	a245-1		Staples, J.	391	ix:a083-2	316	327	650.02	链接
+522	a246-1		Stearns, R. E.	54	ix:a106-1	39	50	632.56	链接
+522	a246-2		Stearns, R. E.	55	ix:a100-1	40	51	714.24	链接
+522	a246-3		Stearns, R. E.	154	ix:a100-2	119	130	243.51	链接
+522	a246-x1		Stearns, R. E.	154	ix:a153-2	119	130	279.62	一处多条，分别定位
+522	a247-1		Steiglitz, K.	14	ix:a191-1	9	20	311.66	链接
+522	a247-2		Steiglitz, K.	183	ix:a191-4	170	181	716.23	链接
+522	a247-3		Steiglitz, K.	218	ix:a191-4	170	181	716.23	合并同一落点
+522	a247-4		Steiglitz, K.	237	ix:a247-4	186	197	248.12	链接
+522	a248-1		Stockmeyer, L. J.	120	ix:a248-1	91	102	433.54	链接
+522	a248-2		Stockmeyer, L. J.	176	ix:a075-3	164	175	482.79	链接
+522	a248-3		Stockmeyer, L. J.	210	ix:a075-3	164	175	482.79	合并同一落点
+522	a248-4		Stockmeyer, L. J.	387	ix:a248-4	313	324	68.58	链接
+522	a248-5		Stockmeyer, L. J.	388	ix:a196-2	314	325	378.74	链接
+522	a248-6		Stockmeyer, L. J.	406	ix:a033-1	329	340	546.95	链接
+522	a248-7		Stockmeyer, L. J.	434	ix:a248-7	353	364	397.6	链接
+522	a248-8		Stockmeyer, L. J.	487	ix:a177-2	395	406	486.51	链接
+522	a248-9		Stockmeyer, L. J.	503	ix:a177-3	409	420	635.08	链接
+522	a249-1		Strassen, V.	273	ix:a242-1	215	226	341.48	链接
+522	a250-1		Sturgis, H. E.	55	ix:a237-2	41	52	273.05	链接
+522	a251-1		Subramanian, A.	391	ix:a173-1	316	327	425.08	链接
+522	a252-1		Sudan, M.	328	ix:a012-1	264	275	279.29	链接
+522	a252-2		Sudan, M.	508	ix:a012-3	413	424	154.72	链接
+522	a252-x1		Sudan, M.	508	ix:a252-x1	413	424	250.11	一处多条，分别定位
+522	a253-1		Swart, E. R.	354	ix:a253-1	286	297	430.93	链接
+522	a254-1		Szegedy, M.	328	ix:a012-1	264	275	279.29	链接
+522	a254-2		Szegedy, M.	507	ix:a059-1	412	423	557.49	链接
+522	a254-3		Szegedy, M.	508	ix:a012-3	413	424	154.72	链接
+522	a255-1		Szelepcsényi, R.	157	ix:a255-1	122	133	331.97	链接
+522	a256-1		Szemerédi, E.	353	ix:a192-2	285	296	572.91	链接
+522	a256-2		Szemerédi, E.	408	ix:a186-2	331	342	404.15	链接
+522	a257-1		Szwarcfiter, J. L.	176	ix:a114-1	164	175	243.86	链接
+522	a257-2		Szwarcfiter, J. L.	210	ix:a114-1	164	175	243.86	合并同一落点
+522	a258-1		Tardos, É.	17	ix:a258-1	12	23	380.66	链接
+522	a259-1		Tarjan, R. E.	17	ix:a080-1	12	23	327.98	链接
+522	a259-x1		Tarjan, R. E.	17	ix:a258-1	12	23	380.66	一处多条，分别定位
+522	a259-2		Tarjan, R. E.	487	ix:a057-1	396	407	235.16	链接
+522	a259-3		Tarjan, R. E.	488	ix:a077-1	396	407	634.76	链接
+522	a260-1		Tarski, A.	136	ix:a180-2	105	116	453.55	链接
+522	a261-1		Toda, S.	452	ix:a261-1	366	377	742.55	链接
+522	a262-1		Tompa, M.	408	ix:a028-3	331	342	235.87	链接
+522	a263-1		Torán, J.	501	ix:a015-2	406	417	721.93	链接
+522	a264-1		Trahan, J.	389	ix:a158-1	314	325	451.0	链接
+522	a265-1		Trakhtenbrot, B. A.	15	ix:a265-1	10	21	651.02	链接
+522	a265-2		Trakhtenbrot, B. A.	155	ix:a265-2	120	131	608.3	链接
+522	a266-1		Trotter, W. T.	353	ix:a192-2	285	296	572.91	链接
+522	a267-1		Turing, A. M.	51	ix:a267-1	37	48	290.08	链接
+522	a268-1		Ullman, J. D.	14	ix:a002-1	9	20	276.33	链接
+522	a268-2		Ullman, J. D.	51	ix:a111-3	37	48	634.01	链接
+522	a268-3		Ullman, J. D.	177	ix:a002-2	165	176	619.18	链接
+522	a268-4		Ullman, J. D.	212	ix:a002-2	165	176	619.18	合并同一落点
+522	a268-5		Ullman, J. D.	393	ix:a002-4	319	330	68.58	链接
+523	a269-1		Valiant, L. G.	157	ix:a111-4	122	133	404.86	链接
+523	a269-2		Valiant, L. G.	295	ix:a269-2	232	243	640.17	链接
+523	a269-3		Valiant, L. G.	389	ix:a269-3	314	325	728.31	链接
+523	a269-4		Valiant, L. G.	452	ix:a269-4	366	377	341.07	链接
+523	a269-x1		Valiant, L. G.	452	ix:a269-x1	366	377	474.52	一处多条，分别定位
+523	a269-x2		Valiant, L. G.	452	ix:a273-3	367	378	280.29	一处多条，分别定位
+523	a270-1		van Emde Boas, P.	51	ix:a270-1	37	48	721.25	链接
+523	a270-2		van Emde Boas, P.	389	ix:a270-2	315	326	135.5	链接
+523	a271-1		Vardi, M. Y.	120	ix:a248-1	91	102	433.54	链接
+523	a271-2		Vardi, M. Y.	179	ix:a271-2	141	152	105.03	链接
+523	a271-3		Vardi, M. Y.	180	ix:a130-1	141	152	676.21	链接
+523	a272-1		Vazirani, U. V.	275	ix:a217-1	217	228	567.58	链接
+523	a272-x1		Vazirani, U. V.	275	ix:a272-x1	217	228	648.73	一处多条，分别定位
+523	a272-x2		Vazirani, U. V.	275	ix:a273-1	218	229	102.04	一处多条，分别定位
+523	a272-2		Vazirani, U. V.	392	ix:a182-1	318	329	87.8	链接
+523	a273-1		Vazirani, V. V.	275	ix:a273-1	218	229	102.04	链接
+523	a273-2		Vazirani, V. V.	392	ix:a182-1	318	329	87.8	链接
+523	a273-3		Vazirani, V. V.	452	ix:a273-3	367	378	280.29	链接
+523	a274-1		Venkatesan, R.	298	ix:a199-1	236	247	236.87	链接
+523	a275-1		Vishkin, U.	174	ix:a175-1	162	173	410.13	链接
+523	a275-2		Vishkin, U.	208	ix:a175-1	162	173	410.13	合并同一落点
+523	a275-3		Vishkin, U.	387	ix:a248-4	313	324	68.58	链接
+523	a276-1		Vitányi, P. M. B.	52	ix:a154-1	38	49	264.73	链接
+523	a277-1		von Neumann, J.	15	ix:a277-1	10	21	241.85	链接
+523	a277-2		von Neumann, J.	275	ix:a277-2	217	228	447.99	链接
+523	a278-1		Wagner, K. W.	391	ix:a148-1	316	327	724.91	链接
+523	a278-2		Wagner, K. W.	434	ix:a032-2	352	363	672.23	链接
+523	a279-1		Wechsung, G.	434	ix:a032-2	352	363	672.23	链接
+523	a280-1		Wegener, I.	277	ix:a280-1	219	230	631.49	链接
+523	a281-1		Whitehead, A. N.	135	ix:a214-1	104	115	415.5	链接
+523	a282-1		Wigderson, A.	296	ix:a082-2	234	245	135.5	链接
+523	a282-2		Wigderson, A.	394	ix:a120-1	319	330	538.98	链接
+523	a282-3		Wigderson, A.	408	ix:a186-2	331	342	404.15	链接
+523	a282-4		Wigderson, A.	500	ix:a074-1	406	417	619.82	链接
+523	a283-1		Wittgenstein, L.	73	ix:a283-1	55	66	174.53	链接
+523	a283-2		Wittgenstein, L.	84	ix:a283-2	62	73	645.3	链接
+523	a284-1		Wolfe, D.	433	ix:a284-1	352	363	171.94	链接
+523	a285-1		Wrathall, C.	435	ix:a285-1	353	364	472.48	链接
+523	a286-1		Wright, E. M.	238	ix:a099-1	187	198	161.07	链接
+523	a286-2		Wright, E. M.	277	ix:a099-2	220	231	118.27	链接
+523	a287-1		Wyllie, J.	180	ix:a066-1	168	179	68.58	链接
+523	a287-2		Wyllie, J.	214	ix:a066-1	168	179	68.58	合并同一落点
+523	a288-1		Yannakakis, M.	174	ix:a191-5	162	173	446.58	链接
+523	a288-3		Yannakakis, M.	208	ix:a191-5	162	173	446.58	合并同一落点
+523	a288-2		Yannakakis, M.	178	ix:a191-7	166	177	87.08	链接
+523	a288-4		Yannakakis, M.	212	ix:a191-7	166	177	87.08	合并同一落点
+523	a288-5		Yannakakis, M.	239	ix:a116-11	187	198	497.94	链接
+523	a288-x1		Yannakakis, M.	239	ix:a222-1	187	198	547.09	一处多条，分别定位
+523	a288-6		Yannakakis, M.	323	ix:a162-1	259	270	305.56	链接
+523	a288-7		Yannakakis, M.	326	ix:a191-14	262	273	114.29	链接
+523	a288-8		Yannakakis, M.	328	ix:a191-15	264	275	220.64	链接
+523	a288-9		Yannakakis, M.	354	ix:a288-9	286	297	514.07	链接
+523	a288-10		Yannakakis, M.	389	ix:a191-16	315	326	68.58	链接
+523	a288-11		Yannakakis, M.	393	ix:a002-4	319	330	68.58	链接
+523	a288-12		Yannakakis, M.	394	ix:a126-2	319	330	466.09	链接
+523	a288-13		Yannakakis, M.	433	ix:a191-19	352	363	68.58	链接
+523	a288-14		Yannakakis, M.	501	ix:a191-23	406	417	670.87	链接
+523	a289-1		Yao, A. C.	296	ix:a289-1	233	244	600.62	链接
+523	a289-2		Yao, A. C.	393	ix:a289-2	318	329	592.65	链接
+523	a289-3		Yao, A. C.	436	ix:a289-3	355	366	587.51	链接
+523	a290-1		Yesha, Y.	487	ix:a067-1	396	407	321.82	链接
+523	a291-1		Young, P. R.	135	ix:a165-1	104	115	691.29	链接
+523	a292-1		Yuval, G.	297	n12.3.8	234	245	448.86	链接
+523	a293-1		Zachos, S.	275	ix:a293-1	217	228	352.89	链接
+523	a293-2		Zachos, S.	452	ix:a191-21	367	378	162.69	链接
+523	a294-1		Zankó, V.	452	ix:a294-1	366	377	422.03	链接
+523	a295-1		Zelikovsky, A. Z.	326	ix:a295-1	262	273	437.61	链接
+523	a296-1		Zippel, R. E.	273	ix:a296-1	215	226	223.24	链接
+523	a297-1		Zuckerman, D.	275	ix:a297-1	218	229	229.6	链接
+523	a298-1		Zuckerman, H. S.	238	ix:a187-1	187	198	195.98	链接

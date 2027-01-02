@@ -1,0 +1,282 @@
+﻿序	中文术语	英文术语	原书印刷页	原 PDF 顺序页	译本页	译本标签	位置
+1	随机化算法	randomized algorithm	xvii	21	xi	term:randomized	第一版前言
+2	算法的概率分析	probabilistic analysis of algorithms	xviii	22	xi	term:prob-analysis	第一版前言
+3	概率空间	probability space	3	27	2	term:prob-space	第 1 章正文
+4	样本空间	sample space	3	27	2	term:sample-space	第 1 章正文
+5	事件	event	3	27	2	term:event	第 1 章正文
+6	简单事件	simple event	3	27	2	term:simple-event	第 1 章正文
+7	概率函数	probability function	3	27	2	term:prob-function	第 1 章正文
+8	离散概率空间	discrete probability space	3	27	2	term:discrete-prob	第 1 章正文
+9	并集界	union bound	4	28	3	term:union-bound	第 1 章正文
+10	容斥原理	inclusion–exclusion principle	4	28	3	term:inc-exc	第 1 章正文
+11	单侧错误	one-sided error	5	29	4	term:one-sided	第 1 章正文
+12	抽样	sampling	5	29	4	term:sampling	第 1 章正文
+13	有放回抽样	sampling with replacement	5	29	4	term:replacement	第 1 章正文
+14	无放回抽样	sampling without replacement	5	29	4	term:no-replacement	第 1 章正文
+15	独立性	independence	6	30	4	term:independence	第 1 章正文
+16	条件概率	conditional probability	6	30	5	term:conditional-prob	第 1 章正文
+17	延迟决定原理	principle of deferred decisions	9	33	7	term:deferred	第 1 章正文
+18	先验模型	prior model	11	35	9	term:prior	第 1 章正文
+19	后验模型	posterior model	11	35	9	term:posterior	第 1 章正文
+20	朴素贝叶斯分类器	naïve Bayesian classifier	12	36	10	term:naive-bayes	第 1 章正文
+21	特征向量	feature vector	12	36	10	term:feature-vector	第 1 章正文
+22	经验概率	empirical probability	13	37	11	term:empirical	第 1 章正文
+23	割集	cut-set	15	39	13	term:cut-set	第 1 章正文
+24	最小割	minimum cut，简称 min-cut	15	39	13	term:mincut	第 1 章正文
+25	边收缩	edge contraction	15	39	13	term:edge-contraction	第 1 章正文
+26	概率分析	probabilistic analysis	23	47	20	term:prob-analysis-basic	第 2 章正文
+27	随机变量	random variable	23	47	20	term:rv	第 2 章正文
+28	离散随机变量	discrete random variable	23	47	20	term:drv	第 2 章正文
+29	期望	expectation	24	48	21	term:exp	第 2 章正文
+30	均值	mean	24	48	21	term:mean	第 2 章正文
+31	期望的线性性	linearity of expectations	25	49	21	term:linearity	第 2 章正文
+32	詹森不等式	Jensen's inequality	27	51	23	term:jensen	第 2 章正文
+33	凸函数	convex function	27	51	23	term:convex	第 2 章正文
+34	伯努利随机变量	Bernoulli random variable	28	52	24	term:bernoulli	第 2 章正文
+35	指示随机变量	indicator random variable	28	52	24	term:indicator	第 2 章正文
+36	二项分布	binomial distribution	28	52	24	term:binomial	第 2 章正文
+37	样本	sample	28	52	24	term:sample	第 2 章正文
+38	条件期望	conditional expectation	29	53	25	term:conditional-exp	第 2 章正文
+39	代	generation	31	55	27	term:generation	第 2 章正文
+40	分枝过程	branching process	32	56	28	term:branching	第 2 章正文
+41	几何分布	geometric distribution	33	57	28	term:geometric	第 2 章正文
+42	无记忆性	memorylessness	33	57	29	term:memoryless	第 2 章正文
+43	集齐优惠券问题	coupon collector's problem	35	59	31	term:coupon	第 2 章正文
+44	调和数	harmonic number	36	60	31	term:harmonic	第 2 章正文
+45	快速排序	Quicksort	37	61	33	term:quicksort	第 2 章正文
+46	枢轴	pivot	37	61	33	term:pivot	第 2 章正文
+47	排列	permutation	38	62	34	term:permutation	第 2 章正文
+48	负二项分布	negative binomial distribution	42	66	37	term:neg-binomial	第 2 章习题
+49	连串	streak	43	67	38	term:streak	第 2 章习题
+50	蓄水池抽样	reservoir sampling	43	67	38	term:reservoir	第 2 章习题
+51	逆序	inversion	44	68	39	term:inversion	第 2 章习题
+52	尾分布	tail distribution	47	71	42	term:tail-dist	第 3 章正文
+53	马尔可夫不等式	Markov's inequality	47	71	42	term:markov	第 3 章正文
+54	矩	moment	48	72	43	term:moment	第 3 章正文
+55	方差	variance	48	72	43	term:variance	第 3 章正文
+56	标准差	standard deviation	48	72	43	term:sd	第 3 章正文
+57	协方差	covariance	49	73	43	term:covariance	第 3 章正文
+58	切比雪夫不等式	Chebyshev's inequality	51	75	46	term:chebyshev	第 3 章正文
+59	中位数	median	55	79	50	term:median	第 3 章正文
+60	以高概率	with high probability	58	82	53	term:whp	第 3 章正文
+61	蒙特卡罗算法	Monte Carlo algorithm	62	86	57	term:monte-carlo	第 3 章正文
+62	拉斯维加斯算法	Las Vegas algorithm	62	86	57	term:las-vegas	第 3 章正文
+63	弱大数定律	weak law of large numbers	65	89	61	term:weak-law	第 3 章习题
+64	切尔诺夫界	Chernoff bounds	66	90	62	term:chernoff	第 4 章正文
+65	霍夫丁界	Hoeffding bounds	66	90	62	term:hoeffding	第 4 章正文
+66	矩母函数	moment generating function	66	90	62	term:mgf	第 4 章正文
+67	泊松试验	Poisson trials	68	92	64	term:poisson-trials	第 4 章正文
+68	伯努利试验	Bernoulli trials	68	92	64	term:bernoulli-trials	第 4 章正文
+69	置信区间	confidence interval	72	96	68	term:conf-interval	第 4 章正文
+70	路由算法	routing algorithm	79	103	74	term:routing-algorithm	第 4 章正文
+71	置换路由	permutation routing	79	103	74	term:permutation-routing	第 4 章正文
+72	超立方体	hypercube	80	104	75	term:hypercube	第 4 章正文
+73	可能的数据包路径	possible packet path	82	106	77	term:possible-path	第 4 章正文
+74	活跃	active	83	107	77	term:active-packet	第 4 章正文
+75	环绕蝶形网络	wrapped butterfly network	85	109	80	term:wrapped-butterfly	第 4 章正文
+76	延迟序列	delay sequence	88	112	83	term:delay-sequence	第 4 章正文
+77	可能的延迟序列	possible delay sequence	89	113	84	term:possible-delay	第 4 章正文
+78	生日悖论	birthday paradox	99	123	94	term:birthday	第 5 章正文
+79	负载	load	99	123	94	term:load	第 5 章正文
+80	桶排序	Bucket sort	101	125	95	term:bucket-sort	第 5 章正文
+81	泊松随机变量	Poisson random variable	102	126	96	term:poisson-rv	第 5 章正文
+82	泊松情形	Poisson case	109	133	103	term:poisson-case	第 5 章正文
+83	精确情形	exact case	109	133	103	term:exact-case	第 5 章正文
+84	锐阈值	sharp threshold	111	135	105	term:sharp-threshold	第 5 章正文
+85	散列	hashing	113	137	107	term:hashing	第 5 章正文
+86	散列函数	hash function	114	138	107	term:hash-fn	第 5 章正文
+87	散列表	hash table	114	138	107	term:hash-table	第 5 章正文
+88	链式散列	chain hashing	114	138	107	term:chain-hashing	第 5 章正文
+89	指纹	fingerprint	115	139	108	term:fingerprint	第 5 章正文
+90	假阳性	false positive	115	139	108	term:false-positive	第 5 章正文
+91	近似集合成员查询	approximate set membership	115	139	108	term:approx-member	第 5 章正文
+92	布隆过滤器	Bloom filter	116	140	109	term:bloom	第 5 章正文
+93	假阳性概率	false positive probability	116	140	109	term:false-positive-prob	第 5 章正文
+94	首领选举	leader election	119	143	112	term:leader-election	第 5 章正文
+95	随机图	random graph	119	143	112	term:random-graph	第 5 章正文
+96	孤立顶点	isolated vertex	121	145	114	term:isolated-vertex	第 5 章正文
+97	哈密顿路径	Hamiltonian path	121	145	114	term:hamiltonian-path	第 5 章正文
+98	哈密顿圈	Hamiltonian cycle	121	145	114	term:hamiltonian-cycle	第 5 章正文
+99	旋转	rotation	122	146	114	term:rotation	第 5 章正文
+100	头顶点	head	122	146	114	term:path-head	第 5 章正文
+101	概率方法	probabilistic method	135	159	126	term:probmethod	第 6 章正文
+102	去随机化	derandomization	135	159	126	term:derand	第 6 章正文
+103	团	clique	136	160	126	term:clique	第 6 章正文
+104	割	cut	138	162	128	term:cut	第 6 章正文
+105	最大可满足性	maximum satisfiability，MAXSAT	139	163	129	term:maxsat	第 6 章正文
+106	文字	literal	139	163	129	term:literal	第 6 章正文
+107	可满足性	satisfiability，SAT	139	163	129	term:sat	第 6 章正文
+108	子句	clause	139	163	129	term:clause	第 6 章正文
+109	条件期望法	method of conditional expectations	140	164	130	term:condexp-method	第 6 章正文
+110	独立集	independent set	142	166	132	term:indset	第 6 章正文
+111	围长	girth	143	167	132	term:girth	第 6 章正文
+112	二阶矩方法	second moment method	143	167	133	term:secondmoment	第 6 章正文
+113	阈值函数	threshold function	144	168	133	term:threshold	第 6 章正文
+114	洛瓦兹局部引理	Lovász local lemma	147	171	137	term:lll	第 6 章正文
+115	依赖图	dependency graph	148	172	137	term:dependency-graph	第 6 章正文
+116	危险子句	dangerous clause	152	176	142	term:dangerous	第 6 章正文
+117	存留子句	surviving clause	153	177	142	term:surviving	第 6 章正文
+118	推迟赋值的变量	deferred variable	153	177	142	term:deferredvar	第 6 章正文
+119	随机过程	stochastic process	168	192	157	term:stochproc	第 7 章正文
+120	状态	state	168	192	157	term:state	第 7 章正文
+121	马尔可夫链	Markov chain	168	192	157	term:markovchain	第 7 章正文
+122	马尔可夫性	Markov property	169	193	157	term:markovprop	第 7 章正文
+123	无记忆性	memoryless property	169	193	157	term:memoryless-chain	第 7 章正文
+124	转移概率	transition probability	169	193	157	term:transition-prob	第 7 章正文
+125	转移矩阵	transition matrix	169	193	157	term:transition-matrix	第 7 章正文
+126	随机游走	random walk	173	197	160	term:randwalk	第 7 章正文
+127	斯特林公式	Stirling's formula	177	201	164	term:stirling	第 7 章正文
+128	可达	accessible	179	203	166	term:accessible	第 7 章正文
+129	互通	communicate	179	203	166	term:communicate	第 7 章正文
+130	互通类	communicating class	179	203	166	term:communicating-class	第 7 章正文
+131	不可约的	irreducible	179	203	166	term:irreducible	第 7 章正文
+132	常返态	recurrent state	179	203	166	term:recurrent	第 7 章正文
+133	暂态	transient state	179	203	166	term:transient	第 7 章正文
+134	正常返态	positive recurrent state	180	204	167	term:positive-recurrent	第 7 章正文
+135	零常返态	null recurrent state	180	204	167	term:null-recurrent	第 7 章正文
+136	周期的	periodic	180	204	168	term:periodic	第 7 章正文
+137	非周期的	aperiodic	180	204	168	term:aperiodic	第 7 章正文
+138	遍历态	ergodic state	181	205	168	term:ergodic	第 7 章正文
+139	平稳分布	stationary distribution	182	206	169	term:stationary	第 7 章正文
+140	均衡分布	equilibrium distribution	182	206	169	term:equilibrium	第 7 章正文
+141	马尔可夫链的割集	cut-set of a Markov chain	185	209	172	term:cutset	第 7 章正文
+142	时间可逆的	time reversible	187	211	174	term:time-reversible	第 7 章正文
+143	队列	queue	188	212	174	term:queue	第 7 章正文
+144	首达时间	hitting time	190	214	176	term:hitting	第 7 章正文
+145	往返时间	commute time	190	214	176	term:commute	第 7 章正文
+146	覆盖时间	cover time	190	214	176	term:cover	第 7 章正文
+147	帕隆多悖论	Parrondo's paradox	193	217	179	term:parrondo	第 7 章正文
+148	分布函数	distribution function	206	230	190	term:cdf	第 8 章正文
+149	连续型随机变量	continuous random variable	206	230	190	term:continuous-rv	第 8 章正文
+150	密度函数	density function	206	230	190	term:pdf	第 8 章正文
+151	联合分布函数	joint distribution function	208	232	191	term:jointcdf	第 8 章正文
+152	联合密度函数	joint density function	208	232	191	term:jointpdf	第 8 章正文
+153	边缘分布函数	marginal distribution function	208	232	192	term:marginalcdf	第 8 章正文
+154	条件密度函数	conditional density function	210	234	194	term:condpdf	第 8 章正文
+155	均匀分布	uniform distribution	210	234	194	term:uniform-dist	第 8 章正文
+156	指数分布	exponential distribution	213	237	197	term:exponential	第 8 章正文
+157	饱和时间	saturation time	217	241	200	term:saturation	第 8 章正文
+158	随机计数过程	stochastic counting process	218	242	201	term:counting	第 8 章正文
+159	泊松过程	Poisson process	218	242	201	term:poissonprocess	第 8 章正文
+160	速率	rate	221	245	203	term:poissonrate	第 8 章正文
+161	到达间隔时间	interarrival times	221	245	204	term:interarrival	第 8 章正文
+162	次序统计量	order statistics	224	248	207	term:orderstats	第 8 章正文
+163	马尔可夫过程	Markov process	226	250	209	term:markovprocess	第 8 章正文
+164	嵌入马尔可夫链	embedded Markov chain	227	251	210	term:embedded	第 8 章正文
+165	骨架马尔可夫链	skeleton Markov chain	227	251	210	term:skeleton	第 8 章正文
+166	速率方程	rate equations	228	252	211	term:rateequations	第 8 章正文
+167	先进先出	First In First Out, FIFO	229	253	212	term:fifoqueue	第 8 章正文
+168	PASTA 原理	Poisson Arrivals See Time Averages	232	256	214	term:pasta	第 8 章正文
+169	利特尔公式	Little's result	232	256	215	term:little	第 8 章正文
+170	埃伦费斯特模型	Ehrenfest model	239	263	221	term:ehrenfest	第 8 章习题
+171	正态分布	normal distribution	242	266	224	term:normal	第 9 章正文
+172	高斯分布	Gaussian distribution	242	266	224	term:gaussian	第 9 章正文
+173	标准正态分布	standard normal distribution	242	266	224	term:standardnormal	第 9 章正文
+174	中心极限定理	central limit theorem	249	273	231	term:clt	第 9 章正文
+175	依分布收敛	convergence in distribution	249	273	231	term:convdistribution	第 9 章正文
+176	多元正态分布	multivariate normal distribution	252	276	235	term:multinormal	第 9 章正文
+177	协方差矩阵	covariance matrix	253	277	235	term:covmatrix	第 9 章正文
+178	相关系数	correlation coefficient	254	278	237	term:correlation	第 9 章正文
+179	博克斯–穆勒变换	Box–Muller transform	257	281	240	term:boxmuller	第 9 章正文
+180	极大似然估计量	maximum likelihood (ML) estimator	258	282	241	term:mle	第 9 章正文
+181	对数似然函数	log-likelihood function	259	283	242	term:loglikelihood	第 9 章正文
+182	无偏估计量	unbiased estimator	260	284	243	term:unbiased	第 9 章正文
+183	渐近无偏估计量	asymptotically unbiased estimator	261	285	243	term:asymptoticallyunbiased	第 9 章正文
+184	样本方差	sample variance	261	285	243	term:samplevariance	第 9 章正文
+185	总体方差	population variance	261	285	243	term:populationvariance	第 9 章正文
+186	期望最大化算法	expectation–maximization (EM) algorithm	262	286	244	term:em	第 9 章正文
+187	最大后验估计	maximum a posteriori estimation	267	291	251	term:map	第 9 章习题
+188	标准柯西分布	standard Cauchy distribution	268	292	251	term:cauchy	第 9 章习题
+189	熵	entropy	269	293	252	term:entropy	第 10 章正文
+190	二元熵函数	binary entropy function	269	293	252	term:binaryentropy	第 10 章正文
+191	提取函数	extraction function	274	298	256	term:extraction	第 10 章正文
+192	压缩	compression	278	302	260	term:compression	第 10 章正文
+193	前缀码	prefix code	279	303	260	term:prefixcode	第 10 章正文
+194	压缩函数	compression function	279	303	260	term:compressionfunc	第 10 章正文
+195	信道	channel	282	306	262	term:channel	第 10 章正文
+196	二元对称信道	binary symmetric channel	282	306	263	term:bsc	第 10 章正文
+197	编码函数	encoding function	282	306	263	term:encoder	第 10 章正文
+198	译码函数	decoding function	282	306	263	term:decoder	第 10 章正文
+199	码字	codeword	283	307	264	term:codeword	第 10 章正文
+200	汉明距离	Hamming distance	284	308	264	term:hamming	第 10 章正文
+201	条件熵	conditional entropy	291	315	270	term:conditionalentropy	第 10 章习题
+202	克拉夫特不等式	Kraft inequality	294	318	273	term:kraft	第 10 章习题
+203	算术编码	arithmetic coding	294	318	274	term:arithmeticcoding	第 10 章习题
+204	二元擦除信道	binary erasure channel	296	320	275	term:bec	第 10 章习题
+205	蒙特卡罗方法	Monte Carlo method	297	321	276	term:montecarlo	第 11 章正文
+206	全多项式随机近似方案	fully polynomial randomized approximation scheme	299	323	278	term:fpras	第 11 章正文
+207	蒙特卡罗模拟	Monte Carlo simulation	299	323	278	term:mcsimulation	第 11 章正文
+208	析取范式	disjunctive normal form	300	324	278	term:dnf	第 11 章正文
+209	合取范式	conjunctive normal form	300	324	278	term:cnf	第 11 章正文
+210	全多项式近均匀抽样器	fully polynomial almost uniform sampler	304	328	282	term:fpaus	第 11 章正文
+211	马尔可夫链蒙特卡罗	Markov chain Monte Carlo	308	332	286	term:mcmc	第 11 章正文
+212	梅特罗波利斯算法	Metropolis algorithm	310	334	287	term:metropolis	第 11 章正文
+213	变差距离	variation distance	318	342	294	term:variationdistance	第 12 章正文
+214	混合时间	mixing time	320	344	295	term:mixingtime	第 12 章正文
+215	快速混合的	rapidly mixing	320	344	295	term:rapidmixing	第 12 章正文
+216	耦合	coupling	320	344	296	term:coupling	第 12 章正文
+217	顶点着色	vertex coloring	328	352	303	term:vertexcoloring	第 12 章正文
+218	正常着色	proper coloring	328	352	303	term:propercoloring	第 12 章正文
+219	路径耦合	path coupling	332	356	306	term:pathcoupling	第 12 章正文
+220	鞅	martingale	341	365	316	term:martingale	第 13 章正文
+221	杜布鞅	Doob martingale	342	366	316	term:doob	第 13 章正文
+222	边揭示鞅	edge exposure martingale	342	366	317	term:edgeexp	第 13 章正文
+223	顶点揭示鞅	vertex exposure martingale	343	367	317	term:vertexexp	第 13 章正文
+224	停时	stopping time	343	367	318	term:stoptime	第 13 章正文
+225	鞅停止定理	martingale stopping theorem	344	368	318	term:martstopping	第 13 章正文
+226	瓦尔德等式	Wald's equation	346	370	321	term:wald	第 13 章正文
+227	阿祖马–霍夫丁不等式	Azuma–Hoeffding inequality	349	373	323	term:azuma	第 13 章正文
+228	利普希茨条件	Lipschitz condition	351	375	326	term:lipschitz	第 13 章正文
+229	麦克迪阿米德不等式	McDiarmid's inequality	352	376	326	term:mcdiarmid	第 13 章正文
+230	色数	chromatic number	355	379	329	term:chromatic	第 13 章正文
+231	样本复杂度	sample complexity	361	385	335	term:samplecomplexity	第 14 章正文
+232	概念类	concept class	362	386	336	term:conceptclass	第 14 章正文
+233	范围空间	range space	363	387	337	term:rangespace	第 14 章正文
+234	范围	ranges	363	387	337	term:range	第 14 章正文
+235	投影	projection	364	388	337	term:projection	第 14 章正文
+236	打散	shattered	364	388	337	term:shatter	第 14 章正文
+237	VC 维	Vapnik–Chervonenkis dimension	364	388	337	term:vcdim	第 14 章正文
+238	增长函数	growth function	366	390	339	term:growth	第 14 章正文
+239	ε-网	ε-net	369	393	343	term:enet	第 14 章正文
+240	ε-样本	ε-sample	369	393	343	term:esample	第 14 章正文
+241	一致收敛性	uniform convergence property	370	394	343	term:uniformconv	第 14 章正文
+242	双重抽样	double sampling	371	395	344	term:doublesampling	第 14 章正文
+243	可能近似正确学习	probably approximately correct learning	374	398	347	term:pac	第 14 章正文
+244	概念	concept	374	398	348	term:concept	第 14 章正文
+245	可实现的	realizable	374	398	348	term:realizable	第 14 章正文
+246	对称差范围空间	symmetric difference range space	376	400	349	term:symdiffspace	第 14 章正文
+247	不可知学习	agnostic learning	380	404	353	term:agnostic	第 14 章正文
+248	频繁项集挖掘	mining frequent itemsets	381	405	355	term:frequent	第 14 章正文
+249	拉德马赫复杂度	Rademacher complexity	382	406	356	term:rademacher	第 14 章正文
+250	训练误差	training error	382	406	356	term:trainingerror	第 14 章正文
+251	拉德马赫变量	Rademacher variables	383	407	356	term:rademachervar	第 14 章正文
+252	经验拉德马赫平均	empirical Rademacher average	384	408	357	term:emprad	第 14 章正文
+253	拉德马赫平均	Rademacher average	385	409	358	term:radavg	第 14 章正文
+254	k 重独立	k-wise independent	393	417	366	term:kwise	第 15 章正文
+255	两两独立	pairwise independent	393	417	366	term:pairwise	第 15 章正文
+256	k-全域	k-universal	399	423	372	term:kuniversal	第 15 章正文
+257	强 k-全域	strongly k-universal	400	424	372	term:strongkuniversal	第 15 章正文
+258	两两独立的散列函数	pairwise independent hash functions	400	424	373	term:pairwisehash	第 15 章正文
+259	完美散列	perfect hashing	404	428	377	term:perfecthash	第 15 章正文
+260	静态词典	static dictionary	404	428	377	term:staticdict	第 15 章正文
+261	高频项	heavy hitter	407	431	379	term:heavyhitter	第 15 章正文
+262	数据流模型	data stream models	407	431	379	term:stream	第 15 章正文
+263	计数取小过滤器	count-min filter	407	431	379	term:countmin	第 15 章正文
+264	保守更新	conservative update	410	434	382	term:conservative	第 15 章正文
+265	幂律分布	power law distributions	415	439	387	term:powerlaw	第 16 章正文
+266	帕累托分布	Pareto distribution	416	440	387	term:pareto	第 16 章正文
+267	尾指数	tail index	416	440	387	term:tailindex	第 16 章正文
+268	双对数图	log–log plot	417	441	388	term:loglog	第 16 章正文
+269	泽塔分布	zeta distribution	417	441	389	term:zetadist	第 16 章正文
+270	齐普夫定律	Zipf's law	418	442	389	term:zipf	第 16 章正文
+271	优先连接	preferential attachment	420	444	391	term:preferential	第 16 章正文
+272	对数正态分布	lognormal distribution	427	451	398	term:lognormal	第 16 章正文
+273	带指数截断的幂律	power law with exponential cutoff	428	452	399	term:powercut	第 16 章正文
+274	均衡分配	balanced allocations	433	457	404	term:balanced	第 17 章正文
+275	布谷鸟散列	cuckoo hashing	433	457	404	term:cuckoo	第 17 章正文
+276	高度	height	434	458	404	term:heightball	第 17 章正文
+277	双选链地址法	2-way chaining	442	466	413	term:twoway	第 17 章正文
+278	布谷鸟图	cuckoo graph	444	468	415	term:cuckoograph	第 17 章正文
+279	随机支配	stochastically dominates	448	472	418	term:stochdom	第 17 章正文
+280	重新散列	rehashing	453	477	424	term:rehash	第 17 章正文
+281	备用区	stash	454	478	424	term:stash	第 17 章正文
