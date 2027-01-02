@@ -1,0 +1,144 @@
+﻿序号,中文术语,原文术语,译本页,定位标签
+1,可微结构,differentiable structure,1,term:differentiable-structure
+2,坐标片,coordinate patch,1,term:patch
+3,可微流形,differentiable manifold,1,term:diff-manifold
+4,支集,support,1,term:support
+5,单位分解,partition of unity,2,term:partition
+6,函数芽,germ of a function,2,term:germ
+7,切向量,tangent vector,2,term:tangent-vector
+8,切空间,tangent space,2,term:tangent-space
+9,微分式,differential expression,3,term:differential-expression
+10,向量场,vector field,4,term:vector-field
+11,李括号,Lie bracket,4,term:lie-bracket
+12,微分算子,differential operator,5,term:differential-operator
+13,外微分形式,exterior differential form,8,term:form
+14,可定向,orientable,9,term:orientable
+15,形式伴随,formal adjoint,10,term:adjoint
+16,完全微分,complete differential,10,term:complete-diff
+17,微分同胚,diffeomorphism,11,term:diffeomorphism
+18,浸没,submersion,11,term:submersion
+19,浸入,immersion,12,term:immersion
+20,嵌入,imbedding,12,term:imbedding
+21,正则嵌入,regular imbedding,12,term:regular-imbedding
+22,拟正则,quasi-regular,12,term:quasi-regular
+23,子流形,submanifold,12,term:submanifold
+24,实解析流形,real analytic manifold,14,term:real-analytic
+25,复解析流形,complex analytic manifold,15,term:complex-manifold
+26,代数子集,algebraic subset,15,term:algebraic-set
+27,对合解析系统,involutive analytic system,18,term:involutive
+28,积分流形,integral manifold,18,term:integral-manifold
+29,李群,Lie group,31,term:lie-group
+30,解析群,analytic group,31,term:analytic-group
+31,李子群,Lie subgroup,31,term:lie-subgroup
+32,解析子群,analytic subgroup,31,term:analytic-subgroup
+33,环面,torus,32,term:torus
+34,辛群,symplectic group,34,term:symplectic
+35,李代数,Lie algebra,35,term:lie-algebra
+36,结构常数,structure constants,35,term:structure-constants
+37,复化,complexification,35,term:complexification
+38,导子,derivation,36,term:derivation
+39,表示,representation,36,term:representation
+40,伴随表示,adjoint representation,37,term:adjoint-representation
+41,外张量积,outer tensor product,37,term:outer-tensor
+42,不可约的,irreducible,37,term:irreducible
+43,左不变的,left-invariant,38,term:left-invariant
+44,包络代数,enveloping algebra,40,term:enveloping-algebra
+45,基本群,fundamental group,45,term:fundamental-group
+46,容许的,admissible,45,term:admissible
+47,万有覆盖,universal covering,45,term:universal-covering
+48,局部同态,local homomorphism,45,term:local-hom
+49,单值性原理,principle of monodromy,45,term:monodromy
+50,极分解,polar decomposition,48,term:polar
+51,齐性空间,homogeneous space,53,term:homogeneous
+52,稳定子群,stability subgroup,53,term:stabilizer
+53,截面,section,56,term:section
+54,轨道,orbit,57,term:orbit
+55,主 G 丛,principal G-bundle,59,term:principal-bundle
+56,指数映射,exponential map,60,term:exponential
+57,第一类典范坐标,canonical coordinates of the first kind,62,term:first-canonical
+58,第二类典范坐标,canonical coordinates of the second kind,62,term:second-canonical
+59,局部作用,local action,87,term:local-action
+60,完备向量场,global vector field,92,term:global-field
+61,幂零,nilpotent,110,term:nilpotent
+62,半单,semisimple,111,term:semisimple-operator
+63,Jordan 分解,Jordan decomposition,111,term:jordan-decomposition
+64,特征标,character,112,term:character
+65,循环向量,cyclic vector,113,term:cyclic-vector
+66,复型,replica,115,term:replica
+67,张量代数,tensor algebra,120,term:tensor-algebra
+68,自由结合代数,free associative algebra,120,term:free-assoc
+69,对称代数,symmetric algebra,121,term:symmetric-algebra
+70,外代数,exterior algebra,121,term:exterior-algebra
+71,泛包络代数,universal enveloping algebra,122,term:uea
+72,标准单项式,standard monomial,123,term:standard-monomial
+73,形式转置,formal transpose,126,term:transpose
+74,自由李代数,free Lie algebra,127,term:free-lie
+75,分次代数,graded algebra,129,term:graded-algebra
+76,滤过代数,filtered algebra,129,term:filtered-algebra
+77,伴随分次代数,associated graded algebra,129,term:associated-graded
+78,对称化映射,symmetrizer,132,term:symmetrizer
+79,无穷小特征标,infinitesimal character,135,term:infinitesimal-character
+80,局部表达式,local expression,136,term:local-expression
+81,幂零表示,nil representation,138,term:nil-rep
+82,上中心列,ascending central series,141,term:ascending-central
+83,下中心列,descending central series,141,term:descending-central
+84,权,weight,141,term:weight
+85,幺幂的,unipotent,144,term:unipotent
+86,导出代数,derived algebra,146,term:derived-algebra
+87,可解,solvable,147,term:solvable
+88,根基,radical,149,term:radical
+89,幂零根基,nil radical,151,term:nilradical
+90,Cartan--Killing 型,Cartan--Killing form,152,term:killing-form
+91,单李代数,simple Lie algebra,155,term:simple-lie
+92,Casimir 元,Casimir element,158,term:casimir
+93,半直积,semidirect product,164,term:semidirect
+94,Levi 子代数,Levi subalgebra,164,term:levi-subalgebra
+95,约化的,reductive,169,term:reductive
+96,Levi 子群,Levi subgroup,179,term:levi-subgroup
+97,万有复化,universal complexification,190,term:universal-complexification
+98,秩,rank,194,term:rank-la
+99,正则元,regular element,194,term:regular-element
+100,奇异元,singular element,194,term:singular-element
+101,伴随群,adjoint group,194,term:adjoint-group
+102,正规化子,normalizer,195,term:normalizer-la
+103,Cartan 子代数,Cartan subalgebra,195,term:cartan-subalgebra
+104,对偶表示,contragredient representation,200,term:contragredient
+105,权空间,weight space,201,term:weight-space
+106,最高权,highest weight,201,term:highest-weight
+107,根,root,203,term:root
+108,根子空间,root subspace,203,term:root-subspace
+109,根空间分解,root space decomposition,203,term:root-decomposition
+110,Weyl 群,Weyl group,208,term:weyl-group
+111,正根系,positive system,208,term:positive-system
+112,单根系,simple system,208,term:simple-system
+113,阶,order,208,term:root-order
+114,Weyl 室,Weyl chamber,210,term:weyl-chamber
+115,字典序,lexicographic ordering,211,term:lex-order
+116,Weyl 基,Weyl basis,215,term:weyl-basis
+117,Cartan 矩阵,Cartan matrix,216,term:cartan-matrix
+118,例外李代数,exceptional Lie algebra,217,term:exceptional
+119,Dynkin 图,Dynkin diagram,218,term:dynkin-diagram
+120,构型,scheme,228,term:scheme
+121,连接,link,228,term:link
+122,整的,integral,235,term:integral
+123,占优的,dominant,235,term:dominant
+124,有权的表示,representation with weights,236,term:weight-module
+125,局部幂零,locally nilpotent,239,term:locally-nilpotent
+126,最低权,lowest weight,243,term:lowest-weight
+127,旋量表示,spin representation,245,term:spin-representation
+128,紧型,compact type,257,term:compact-type
+129,紧实型,compact real form,259,term:compact-real-form
+130,酉技巧,unitarian trick,259,term:unitarian-trick
+131,极大环面,maximal torus,261,term:maximal-torus
+132,有限反射群,finite reflection group,274,term:frg
+133,根系,root system,275,term:root-system
+134,最短表达式,minimal expression,277,term:minimal-expression
+135,基本域,fundamental domain,279,term:fundamental-domain
+136,整根系,integral root system,280,term:integral-rs
+137,扩充整根系,extended integral root system,281,term:extended-integral-rs
+138,Poincaré 级数,Poincaré series,283,term:poincare-series
+139,本原次数,primitive degrees,309,term:primitive-degrees
+140,S 三元组,S-triple,310,term:s-triple
+141,主幂零元,principal nilpotent,311,term:principal-nilpotent
+142,主元,principal element,312,term:principal
+143,调和多项式,harmonic polynomials,314,term:harmonic-poly

@@ -1,0 +1,508 @@
+﻿类别,符号简称或英文词目,中文术语或简释,原书出处页码,原 PDF 顺序页,出处来源,译本索引所在页,译本所指页,译本所指 PDF 顺序页,译本目标,页码核对
+符号表,ℝ̲,添入 -∞ 的实直线,213,223,原列,265,200,207,ix.6.1349,一致
+符号表,𝕋_d,视为离散群的 𝕋,166,176,原列,265,156,163,ix.5.777,一致
+符号表,ex(A),A 的极点集,55,65,原列,265,50,57,t.2.5.1,一致
+符号表,A°,A 的极集,12,22,原列,265,11,18,t.1.3.5,一致
+符号表,A⊥,对偶锥,13,23,原列,265,11,18,ix.1.426,一致
+符号表,supp(f),f 的支集,39,49,原列,266,35,42,ix.2.818b,一致
+符号表,f∈ o(g),对任意 ε>0，某紧集外有 |f|≤ε|g|,42,52,原列,266,38,45,ix.2.948,一致
+符号表,f|B,函数 f 在 B 上的限制,34,44,原列,266,31,38,t.2.2.1,一致
+符号表,μ|B,测度 μ 在 B 上的限制,21,31,原列,266,19,26,ix.2.198,一致
+符号表,μ|B,测度 μ 在 B 上的限制,53,63,原列,266,48,55,ix.2.1366,一致
+符号表,supp(μ),Radon 测度 μ 的支集,22,32,原列,266,20,27,t.2.1.8,一致
+符号表,‖μ‖,μ 的全变差,40,50,原列,266,36,43,ix.2.845,一致
+符号表,μ^f,像测度,28,38,原列,266,25,32,t.2.1.14,一致
+符号表,μ⊗ν,μ 与 ν 的乘积测度,26,36,原列,266,23,30,t.2.1.11,一致
+符号表,μ*ν,μ 与 ν 的卷积,29,39,原列,266,26,33,t.2.1.16,一致
+符号表,fμ,关于 μ 以 f 为密度的测度,22,32,原列,266,19,26,ix.2.213,一致
+符号表,"μ⁺,μ⁻",Jordan--Hahn 分解,41,51,原列,266,37,44,ix.2.896,一致
+符号表,"μ⁺,μ⁻",Jordan--Hahn 分解,44,54,原列,266,40,47,t.2.2.10,一致
+符号表,"μ⁺,μ⁻",Jordan--Hahn 分解,45,55,原列,266,41,48,ix.2.1047,一致
+符号表,ε_x(B),单点测度，Dirac 测度,22,32,原列,266,20,27,ix.2.233,一致
+符号表,𝒢,X 的开子集,137,147,原列,266,127,134,ix.4.2098,一致
+符号表,𝒢,X 的开子集,268,278,原列,266,250,257,ix.8.642,一致
+符号表,ℱ,X 的闭子集,136,146,原列,266,127,134,ix.4.2082,一致
+符号表,ℱ,X 的闭子集,268,278,原列,266,250,257,ix.8.642,一致
+符号表,"ℱ^B,ℱ_B",与 B 不交、与 B 相交的闭集,137,147,原列,266,127,134,ix.4.2098,一致
+符号表,𝒦,X 的紧子集,17,27,原列,266,15,22,ix.2.26,一致
+符号表,𝒦,X 的紧子集,136,146,原列,266,126,133,ix.4.2068,一致
+符号表,𝒦,X 的紧子集,267,277,原列,266,249,256,t.8.2.9,一致
+符号表,"𝒦^B,𝒦_B",与 B 不交、与 B 相交的紧集,268,278,原列,266,250,257,ix.8.642,一致
+符号表,ℬ(X),X 的 Borel 子集,17,27,原列,266,14,21,ix.2.9,一致
+符号表,𝒰,零点的邻域滤子,未标页码,11,原列,266,1,8,ix.1.12,一致
+符号表,"σ(E,F)",弱拓扑,11,21,原列,266,10,17,t.1.3.3,一致
+符号表,"τ(E,F)",Mackey 拓扑,12,22,原列,266,11,18,ix.1.385,一致
+符号表,"𝒱(K,G)",,136,146,原列,266,127,134,ix.4.2078,一致
+符号表,"𝒱(K,G)",,268,278,原列,266,250,257,ix.8.627,一致
+符号表,C(X),X 上的连续实值函数,39,49,原列,267,35,42,ix.2.818,一致
+符号表,Cᵇ(X),有界连续函数,39,49,原列,267,35,42,ix.2.822,一致
+符号表,Cᶜ(X),具有紧支集的连续函数,39,49,原列,267,35,42,ix.2.818a,一致
+符号表,C⁰(X),在无穷远处趋于零的连续函数,39,49,原列,267,35,42,ix.2.818,一致
+符号表,M₊(X),X 上的 Radon 测度,17,27,原列,267,14,21,t.2.1.1,一致
+符号表,M₊ᵇ(X),有限（有界）Radon 测度,29,39,原列,267,26,33,ix.2.465,一致
+符号表,M₊ᵇ(X),有限（有界）Radon 测度,45,55,原列,267,41,48,ix.2.1074,一致
+符号表,M₊ᶜ(X),具有紧支集的 Radon 测度,93,103,原列,267,85,92,ix.4.273,一致
+符号表,M₊¹(X),Radon 概率测度,49,59,原列,267,45,52,t.2.3.8,一致
+符号表,M(X),符号 Radon 测度,40,50,原列,267,36,43,ix.2.845,一致
+符号表,Mᶜ(X),紧支集符号 Radon 测度（含复测度）,96,106,原列,267,88,95,t.4.2.10,一致
+符号表,Mol₊(X),分子测度,22,32,原列,267,20,27,ix.2.233,一致
+符号表,I,恒等算子,129,139,原列,267,120,127,ix.4.1796,一致
+符号表,E_a,平移算子,91,101,原列,267,84,91,t.4.1.15,一致
+符号表,E_a,平移算子,123,133,原列,267,114,121,ix.4.1533,一致
+符号表,Δ_a=E_a-I,前向差分,110,120,原列,267,102,109,ix.4.984,一致
+符号表,Δ_a=E_a-I,前向差分,129,139,原列,267,120,127,ix.4.1796,一致
+符号表,Δ_a=E_a-I,前向差分,130,140,原列,267,120,127,ix.4.1800,一致
+符号表,Γ_a=½(E_a+E_{a*}),对称平移,103,113,原列,267,95,102,ix.4.684,一致
+符号表,∇_a=-Δ_a,差分算子,130,140,原列,267,120,127,ix.4.1800,一致
+符号表,"∇_n f(s;a₁,…,a_n)",n 阶差分,130,140,原列,267,121,128,t.4.6.2,一致
+符号表,S*,对偶半群,92,102,原列,267,85,92,t.4.2.2,一致
+符号表,Ŝ,受限对偶半群,96,106,原列,267,88,95,ix.4.371,一致
+符号表,χ_s,S* 上的点值映射,180,190,原列,267,169,176,ix.6.101,一致
+符号表,"V(ℝ),V(ℂ)",V(ℂ) 由 χ_s 复线性张成，V(ℝ) 为其中实值函数所成的实空间,181,191,原列,267,169,176,ix.6.105,一致
+符号表,𝒫(S),S 上的正定函数,88,98,原列,267,80,87,ix.4.57,一致
+符号表,𝒫₁(S),,88,98,原列,267,80,87,ix.4.57,一致
+符号表,𝒫^α(S),α 有界的正定函数,94,104,原列,267,86,93,ix.4.301,一致
+符号表,𝒫₁^α(S),,94,104,原列,267,86,93,ix.4.301,一致
+符号表,𝒫ᵉ(S),指数有界的正定函数,94,104,原列,267,86,93,ix.4.303,一致
+符号表,𝒫ᵇ(S),有界正定函数,96,106,原列,267,88,95,ix.4.371,一致
+符号表,𝒫₁ᵇ(S),,96,106,原列,267,88,95,t.4.2.8,一致
+符号表,𝒫_r(B),使 φ(‖·‖) 在 B 上按群意义正定的连续函数 φ : ℝ₊→ℝ,153,163,原列,267,143,150,ix.5.323,一致
+符号表,𝒩(S),负定函数,89,99,原列,267,81,88,t.4.1.8,一致
+符号表,𝒩^ℓ(S),实部有下界的负定函数,99,109,原列,267,91,98,ix.4.497,一致
+符号表,𝒩ᵇ(S),有界负定函数,105,115,原列,267,97,104,ix.4.797,一致
+符号表,ℳ(S),完全单调函数,130,140,原列,268,120,127,t.4.6.1,一致
+符号表,ℳ¹(S),,131,141,补列,268,122,129,ix.4.1890,一致
+符号表,𝒜(S),完全交替函数,130,140,原列,268,121,128,ix.4.1818,一致
+符号表,ℋ(S),矩函数,179,189,原列,268,168,175,ix.6.65,一致
+符号表,E₊(S*),,179,189,原列,268,168,175,ix.6.51,一致
+符号表,"E₊(S*,φ)",,180,190,原列,268,168,175,t.6.1.4,一致
+符号表,E(S*),,203,213,原列,268,190,197,ix.6.944,一致
+符号表,𝔏,Lévy 测度的集合,105,115,原列,268,96,103,ix.4.760,一致
+符号表,H'=H+H,H 的非极大元,未标页码,262,原列,268,235,242,ix.8.9,一致
+符号表,Ȟ,去掉吸收元的受限对偶空间,255,265,原列,268,238,245,t.8.1.4,一致
+符号表,𝒫(H),H 上的正定函数，定义域为 H',253,263,原列,268,235,242,ix.8.11,一致
+符号表,𝒫ᑫ(H),拟有界正定函数,253,263,原列,268,235,242,ix.8.23,一致
+符号表,𝒫₀ᑫ(H),"各 μ_{h,k} 在 1_{0} 处无原子的子锥",254,264,原列,268,237,244,ix.8.68,一致
+符号表,𝒩(H),H 上的负定函数，定义域为 H',253,263,原列,268,235,242,ix.8.11,一致
+符号表,𝒩ᑫ(H),拟有下界的负定函数,257,267,原列,268,239,246,ix.8.190,一致
+符号表,𝒩₀ᑫ(H),满足 Δ_aψ∈𝒫₀ᑫ(H)（所有 a∈ H）的子锥,257,267,原列,268,240,247,ix.8.220,一致
+符号表,ℳ(H),H 上的完全单调函数,264,274,原列,268,246,253,ix.8.446,一致
+符号表,ℳ₀(H),各平移函数的表示测度在 1_{0} 处无原子的子锥,264,274,原列,268,247,254,ix.8.480,一致
+符号表,𝒜(H),H 上的完全交替函数,264,274,原列,268,246,253,ix.8.446,一致
+符号表,𝒜₀(H),满足 Δ_aψ∈ℳ₀(H)（所有 a∈ S）的子锥,265,275,原列,268,248,255,ix.8.533,一致
+符号表,p_A,由吸收且绝对凸的 A 确定的半范数,3,13,原列,268,2,9,ix.1.67,一致
+符号表,E*,代数对偶空间,10,20,原列,268,9,16,t.1.2.10,一致
+符号表,E',拓扑对偶空间,10,20,原列,268,9,16,t.1.2.10,一致
+符号表,"alg span(τ),alg span⁺(τ)",τ 中元素的有限乘积的线性组合、非负线性组合,123,133,原列,268,114,121,t.4.5.1,一致
+符号表,"alg span(τ),alg span⁺(τ)",τ 中元素的有限乘积的线性组合、非负线性组合,124,134,原列,268,114,121,ix.4.1546,一致
+符号表,A_τ*,τ 正线性泛函,124,134,原列,268,115,122,ix.4.1579,一致
+符号表,ℓ^p,,148,158,原列,268,138,145,ix.5.149,一致
+符号表,ℓ^p,,153,163,原列,268,142,149,ix.5.299,一致
+符号表,ℒ,Laplace 变换,75,85,原列,268,68,75,t.3.2.3,一致
+符号表,ℒ,Laplace 变换,114,124,原列,268,105,112,t.4.4.4,一致
+符号表,ℒ,Laplace 变换,115,125,原列,268,106,113,ix.4.1170,一致
+符号表,μ̂,μ 的广义 Laplace 变换,96,106,原列,268,88,95,t.4.2.10,一致
+符号表,μ̂,μ 的广义 Laplace 变换,203,213,原列,268,190,197,ix.6.946,一致
+符号表,μ̂,μ∈M₊¹(ℕ₀) 的生成函数,161,171,原列,269,151,158,ix.5.573,一致
+符号表,A^(k),k 元实系数多项式,129,139,原列,269,120,127,t.4.5.11,一致
+符号表,A^(k),k 元实系数多项式,190,200,原列,269,178,185,ix.6.462a,一致
+符号表,A_ℂ^(k),k 元复系数多项式,197,207,原列,269,184,191,t.6.3.15,一致
+符号表,A_d^(k),A^(k) 中次数至多为 d 的多项式,191,201,原列,269,179,186,ix.6.494,一致
+符号表,A₊^(k)(F),,196,206,原列,269,183,190,ix.6.674,一致
+符号表,"B(n,p)",二项分布,165,175,原列,269,154,161,t.5.3.16,一致
+符号表,π_b,Poisson 分布,164,174,原列,269,154,161,t.5.3.15,一致
+符号表,π_b,Poisson 分布,165,175,原列,269,154,161,t.5.3.16,一致
+符号表,π_b,Poisson 分布,235,245,原列,269,219,226,t.7.1.17,一致
+符号表,x≺ y,主序,240,250,原列,269,224,231,ix.7.525,一致
+符号表,μ◁ν,按连续凸函数的积分比较测度的序,58,68,原列,269,53,60,ix.2.1545,一致
+符号表,Ω_n,n× n 双随机矩阵,60,70,原列,269,54,61,t.2.5.15,一致
+符号表,Ω_n,n× n 双随机矩阵,240,250,原列,269,224,231,ix.7.549,一致
+符号表,𝒮,左遗传子半群的集合,119,129,原列,269,110,117,ix.4.1370a,一致
+符号表,𝒮,左遗传子半群的集合,136,146,原列,269,126,133,ix.4.2068,一致
+符号表,𝒮,左遗传子半群的集合,267,277,原列,269,249,256,ix.8.580,一致
+符号表,𝒮_r,,136,146,原列,269,127,134,ix.4.2084,一致
+符号表,𝒮_r,,267,277,原列,269,250,257,ix.8.617,一致
+符号表,RKHS,再生核 Hilbert 空间,81,91,原列,269,74,81,ix.3.607,一致
+主题索引,abelian semigroup,交换半群,未标页码,96,原列,270,79,86,t.4.1.1,一致
+主题索引,abelian semigroup,交换半群,92,102,原列,270,85,92,ix.4.241,一致
+主题索引,abelian semigroup with involution,带对合的交换半群,未标页码,96,原列,270,79,86,t.4.1.1,一致
+主题索引,abelian semigroup with involution,带对合的交换半群,92,102,原列,270,85,92,ix.4.241,一致
+主题索引,α-bounded,α 有界,90,100,原列,270,82,89,t.4.1.11,一致
+主题索引,absolute polar set,绝对极集,13,23,原列,270,11,18,t.1.3.7,一致
+主题索引,absolute value on a semigroup,半群上的绝对值,89,99,原列,270,82,89,t.4.1.10,一致
+主题索引,absolutely convex subset,绝对凸子集,2,12,原列,270,1,8,ix.1.14b,一致
+主题索引,absolutely decreasing function,绝对递减函数,140,150,原列,270,131,138,t.4.6.29,一致
+主题索引,absolutely monotone function,绝对单调函数,140,150,原列,270,131,138,t.4.6.29,一致
+主题索引,absorbing element,吸收元,87,97,原列,270,80,87,ix.4.38,一致
+主题索引,absorbing element,吸收元,100,110,原列,270,92,99,t.4.3.4,一致
+主题索引,absorbing element,吸收元,107,117,原列,270,99,106,t.4.3.16,一致
+主题索引,absorbing subset,吸收子集,2,12,原列,270,1,8,ix.1.14,一致
+主题索引,adapted cone,适应锥,42,52,原列,270,38,45,t.2.2.6,一致
+主题索引,adapted space,适应空间,42,52,原列,270,38,45,t.2.2.6,一致
+主题索引,adapted space,适应空间,52,62,原列,270,48,55,t.2.4.8,一致
+主题索引,adapted space,适应空间,181,191,原列,270,170,177,t.6.1.7,一致
+主题索引,*-additive function,* 可加函数,101,111,原列,270,93,100,t.4.3.8,一致
+主题索引,admissible subset,容许子集,123,133,原列,270,114,121,t.4.5.1,一致
+主题索引,Alaoglu--Bourbaki's theorem,Alaoglu--Bourbaki 定理,14,24,原列,270,13,20,t.1.3.11,一致
+主题索引,Alaoglu--Bourbaki's theorem,Alaoglu--Bourbaki 定理,64,74,原列,270,58,65,ix.2.1722,一致
+主题索引,algebraic dual space,代数对偶空间,10,20,原列,270,9,16,t.1.2.10,一致
+主题索引,almost positive kernel,几乎正的核,未标页码,76,原列,270,59,66,ix.3.3,一致
+主题索引,alternating of infinite order,无穷阶交替,130,140,原列,270,120,127,ix.4.1809,一致
+主题索引,analytic space,解析空间,64,74,原列,270,57,64,ix.2.1714,一致
+主题索引,Appert--Varadarajan space,Appert--Varadarajan 空间,33,43,原列,270,29,36,t.2.1.30,一致
+主题索引,approximation lemma,逼近引理,145,155,原列,270,134,141,t.5.1.1,一致
+主题索引,balanced subset,平衡子集,2,12,原列,270,1,8,ix.1.14a,一致
+主题索引,barycentre,重心,56,66,原列,270,51,58,t.2.5.2,一致
+主题索引,base of a convex cone,凸锥的底,59,69,原列,270,53,60,ix.2.1576,一致
+主题索引,base of a convex cone,凸锥的底,88,98,原列,270,81,88,ix.4.74,一致
+主题索引,Bauer simplex,Bauer 单纯形,59,69,原列,270,53,60,t.2.5.9,一致
+主题索引,Bauer simplex,Bauer 单纯形,95,105,原列,270,88,95,t.4.2.7,一致
+主题索引,Bauer simplex,Bauer 单纯形,96,106,原列,270,88,95,t.4.2.8,一致
+主题索引,Bauer simplex,Bauer 单纯形,131,141,原列,270,122,129,t.4.6.5,一致
+主题索引,Bauer simplex,Bauer 单纯形,158,168,原列,270,147,154,t.5.3.4,一致
+主题索引,Bauer simplex,Bauer 单纯形,169,179,原列,270,159,166,t.5.4.5,一致
+主题索引,Bernoulli distribution,Bernoulli 分布,235,245,原列,270,219,226,t.7.1.17,一致
+主题索引,Bernoulli random variable,Bernoulli 随机变量,未标页码,236,原列,270,211,218,ix.7.4,一致
+主题索引,Bernoulli random variable,Bernoulli 随机变量,229,239,原列,270,213,220,ix.7.105,一致
+主题索引,Bernstein function,Bernstein 函数,114,124,原列,270,105,112,ix.4.1140,一致
+主题索引,Bernstein function,Bernstein 函数,141,151,原列,270,132,139,ix.4.2262,一致
+主题索引,Bernstein's theorem,Bernstein 定理,135,145,原列,270,125,132,t.4.6.13,一致
+主题索引,Bickel and van Zwet's theorem,Bickel 和 van Zwet 定理,未标页码,236,原列,270,211,218,ix.7.15,一致
+主题索引,bimeasure,双测度,24,34,原列,270,21,28,ix.2.279,一致
+主题索引,bimeasure,双测度,33,43,原列,270,30,37,t.2.1.31,一致
+主题索引,bimeasure,双测度,64,74,原列,270,58,65,ix.2.1716,一致
+主题索引,bimeasure,双测度,206,216,原列,270,194,201,ix.6.1082,一致
+主题索引,binomial distribution,二项分布,165,175,原列,270,154,161,t.5.3.16,一致
+主题索引,bipolar theorem,双极定理,12,22,原列,270,11,18,t.1.3.6,一致
+主题索引,Birkhoff's theorem,Birkhoff 定理,60,70,原列,270,54,61,t.2.5.15,一致
+主题索引,bivariate generating function,二元生成函数,165,175,原列,270,155,162,t.5.3.20,一致
+主题索引,Bochner's theorem,Bochner 定理,96,106,原列,270,88,95,t.4.2.9,一致
+主题索引,Bochner's theorem,Bochner 定理,157,167,原列,270,146,153,ix.5.430,一致
+主题索引,Borel measure,Borel 测度,17,27,原列,271,14,21,ix.2.9a,一致
+主题索引,Borel subset,Borel 子集,17,27,原列,271,14,21,ix.2.9,一致
+主题索引,boundary measure,边界测度,58,68,原列,271,53,60,t.2.5.7,一致
+主题索引,bounded with respect to an absolute value,关于绝对值有界,90,100,原列,271,82,89,t.4.1.11,一致
+主题索引,"Bretagnolle, Dacunha-Castelle and Krivine's theorem",Bretagnolle、Dacunha-Castelle 和 Krivine 定理,149,159,原列,271,139,146,ix.5.161,一致
+主题索引,"Bretagnolle, Dacunha-Castelle and Krivine's theorem",Bretagnolle、Dacunha-Castelle 和 Krivine 定理,176,186,原列,271,166,173,ix.5.1164a,一致
+主题索引,BV-functions,BV 函数,143,153,原列,271,133,140,ix.4.2284,一致
+主题索引,canonical topology of a finite dimensional space,有限维空间的典范拓扑,13,23,原列,271,12,19,ix.1.439,一致
+主题索引,capacity,容量,139,149,原列,271,129,136,ix.4.2171,一致
+主题索引,capacity,容量,267,277,原列,271,250,257,ix.8.613,一致
+主题索引,centre of gravity,质心（重心）,55,65,原列,271,50,57,ix.2.1417,一致
+主题索引,centre of gravity,质心（重心）,56,66,原列,271,51,58,ix.2.1458,一致
+主题索引,chain majorization,链主序,251,261,原列,271,234,241,ix.7.958,一致
+主题索引,Choquet--Bishop--de Leeuw's theorem,Choquet--Bishop--de Leeuw 定理,59,69,原列,271,53,60,t.2.5.8,一致
+主题索引,Choquet theory,Choquet 理论,65,75,原列,271,58,65,ix.2.1728,一致
+主题索引,classical Lévy--Khinchin formula,经典 Lévy--Khinchin 公式,216,226,原列,271,202,209,ix.6.1456,一致
+主题索引,classical Lévy--Khinchin formula,经典 Lévy--Khinchin 公式,221,231,原列,271,207,214,ix.6.1635,一致
+主题索引,completely alternating capacity,完全交替容量,139,149,原列,271,129,136,ix.4.2171,一致
+主题索引,completely alternating function,完全交替函数,130,140,原列,271,121,128,ix.4.1818,一致
+主题索引,completely alternating function,完全交替函数,263,273,原列,271,246,253,ix.8.440,一致
+主题索引,completely monotone capacity,完全单调容量,267,277,原列,271,250,257,ix.8.613,一致
+主题索引,completely monotone function,完全单调函数,130,140,原列,271,120,127,t.4.6.1,一致
+主题索引,completely monotone function,完全单调函数,263,273,原列,271,246,253,ix.8.440,一致
+主题索引,completely monotone function in the classical sense,经典意义下的完全单调函数,136,146,原列,271,126,133,ix.4.2063,一致
+主题索引,completely negative definite function,完全负定函数,229,239,原列,271,214,221,t.7.1.6,一致
+主题索引,completely positive definite function,完全正定函数,193,203,原列,271,180,187,t.6.3.6,一致
+主题索引,completely positive definite function,完全正定函数,229,239,原列,271,214,221,t.7.1.6,一致
+主题索引,complex moment,复矩,117,127,原列,271,108,115,ix.4.1259,一致
+主题索引,complex moment function,复矩函数,117,127,原列,271,108,115,ix.4.1259,一致
+主题索引,complex moment problem,复矩问题,117,127,原列,271,108,115,ix.4.1261,一致
+主题索引,complex moment problem,复矩问题,193,203,原列,271,180,187,ix.6.544,一致
+主题索引,conditionally positive definite kernel,条件正定核,未标页码,76,原列,271,59,66,ix.3.3,一致
+主题索引,cone,锥,13,23,原列,271,11,18,ix.1.422,一致
+主题索引,continuity theorem for generating functions,生成函数的连续性定理,162,172,原列,271,151,158,t.5.3.10,一致
+主题索引,continuity theorem for Laplace transforms,Laplace 变换的连续性定理,123,133,原列,271,113,120,t.4.4.31,一致
+主题索引,continuous on the right,右连续,136,146,原列,271,127,134,ix.4.2078,一致
+主题索引,convex combination,凸组合,55,65,原列,271,50,57,ix.2.1437,一致
+主题索引,convex polyhedron,凸多面体,55,65,原列,271,50,57,ix.2.1417,一致
+主题索引,convolution of finite Radon measures,有限 Radon 测度的卷积,29,39,原列,271,26,33,t.2.1.16,一致
+主题索引,convolution semigroup,卷积半群,100,110,原列,271,92,99,t.4.3.5,一致
+主题索引,determinate measure,确定的测度,180,190,原列,271,169,176,ix.6.76,一致
+主题索引,determinate moment function,确定的矩函数,180,190,原列,271,169,176,ix.6.76,一致
+主题索引,determinate positive definite sequence,确定的正定序列,200,210,原列,271,187,194,t.6.4.4,一致
+主题索引,Dirac measure,Dirac 测度,22,32,原列,271,20,27,ix.2.233,一致
+主题索引,doubly stochastic matrix,双随机矩阵,60,70,原列,271,54,61,t.2.5.15,一致
+主题索引,doubly stochastic matrix,双随机矩阵,240,250,原列,271,224,231,ix.7.549,一致
+主题索引,doubly stochastic matrix,双随机矩阵,251,261,原列,271,234,241,ix.7.960,一致
+主题索引,Douglas' theorem,Douglas 定理,61,71,原列,271,55,62,t.2.5.20,一致
+主题索引,dual map (homomorphism),对偶映射（同态）,97,107,原列,271,89,96,t.4.2.14,一致
+主题索引,dual map (homomorphism),对偶映射（同态）,207,217,原列,271,195,202,t.6.5.5,一致
+主题索引,dual pair,对偶对,11,21,原列,271,10,17,t.1.3.1,一致
+主题索引,dual semigroup,对偶半群,93,103,原列,271,85,92,ix.4.259,一致
+主题索引,Dvoretzky's theorem,Dvoretzky 定理,152,162,原列,271,141,148,ix.5.262,一致
+主题索引,Dvoretzky's theorem,Dvoretzky 定理,176,186,原列,271,166,173,ix.5.1164,一致
+主题索引,Dynkin class,Dynkin 类,28,38,原列,271,25,32,ix.2.420,一致
+主题索引,Einhorn's theorem,Einhorn 定理,153,163,原列,272,143,150,ix.5.331,一致
+主题索引,Einhorn's theorem,Einhorn 定理,154,164,原列,272,143,150,t.5.2.3,一致
+主题索引,elementary doubly stochastic matrix,初等双随机矩阵,250,260,原列,272,233,240,t.7.3.21,一致
+主题索引,elementary random variable,初等随机变量,227,237,原列,272,212,219,ix.7.33,一致
+主题索引,entropy function,熵函数,218,228,原列,272,205,212,t.6.5.16,一致
+主题索引,entropy function,熵函数,240,250,原列,272,224,231,ix.7.559a,一致
+主题索引,Euler's constant,Euler 常数,140,150,原列,272,130,137,ix.4.2211,一致
+主题索引,exponential of μ,测度 μ 的指数,50,60,原列,272,45,52,t.2.3.11,一致
+主题索引,exponentially bounded function,指数有界函数,90,100,原列,272,82,89,t.4.1.11,一致
+主题索引,exponentially bounded positive definite function,指数有界正定函数,90,100,原列,272,82,89,t.4.1.11,一致
+主题索引,exponentially bounded positive definite function,指数有界正定函数,92,102,原列,272,85,92,section.4.2,一致
+主题索引,exponentially convex function,指数凸函数,225,235,原列,272,210,217,ix.6.1729,一致
+主题索引,extension theorem for Radon contents,Radon 容度延拓定理,18,28,原列,272,16,23,t.2.1.4,一致
+主题索引,extension version of Hahn--Banach's theorem,Hahn--Banach 定理的延拓形式,8,18,原列,272,7,14,t.1.2.6,一致
+主题索引,extreme boundary,极边界,55,65,原列,272,50,57,ix.2.1433,一致
+主题索引,extreme point,极点,55,65,原列,272,50,57,t.2.5.1,一致
+主题索引,extreme ray,极射线,83,93,原列,272,76,83,t.3.3.7,一致
+主题索引,extreme subset,极子集,55,65,原列,272,50,57,t.2.5.1,一致
+主题索引,Faraut and Harzallah's theorem,Faraut 和 Harzallah 定理,174,184,原列,272,163,170,t.5.5.1,一致
+主题索引,Faraut and Harzallah's theorem,Faraut 和 Harzallah 定理,177,187,原列,272,166,173,ix.5.1176,一致
+主题索引,finest locally convex topology,最细局部凸拓扑,4,14,原列,272,4,11,t.1.1.9,一致
+主题索引,finite signed measure,有限符号测度,39,49,原列,272,35,42,ix.2.837,一致
+主题索引,F-moment problem,F 矩问题,186,196,原列,272,175,182,t.6.2.4,一致
+主题索引,F-moment sequence,F 矩序列,186,196,原列,272,175,182,t.6.2.4,一致
+主题索引,Fubini's theorem,Fubini 定理,26,36,原列,272,23,30,t.2.1.12,一致
+主题索引,function bounded with respect to an absolute value,关于绝对值有界的函数,90,100,原列,272,82,89,t.4.1.11,一致
+主题索引,function of positive type,正型函数,88,98,原列,272,81,88,t.4.1.7,一致
+主题索引,functions operating on positive definite matrices,作用于正定矩阵的函数,157,167,原列,272,146,153,ix.5.439,一致
+主题索引,Gaussian semigroup,Gauss 半群,218,228,原列,272,204,211,ix.6.1533,一致
+主题索引,generalized Laplace transform,广义 Laplace 变换（像）,96,106,原列,272,88,95,ix.4.396,一致
+主题索引,generalized Laplace transform,广义 Laplace 变换（像）,203,213,原列,272,190,197,ix.6.946,一致
+主题索引,generalized Laplace transformation,广义 Laplace 变换（映射）,96,106,原列,272,88,95,ix.4.400,一致
+主题索引,generalized Laplace transformation,广义 Laplace 变换（映射）,203,213,原列,272,190,197,t.6.5.2,一致
+主题索引,generating function,生成函数,156,166,原列,272,145,152,ix.5.391,一致
+主题索引,generating function,生成函数,161,171,原列,272,151,158,ix.5.573,一致
+主题索引,generating function,生成函数,165,175,原列,272,155,162,t.5.3.20,一致
+主题索引,generator set,生成集,127,137,原列,272,118,125,t.4.5.7,一致
+主题索引,geometric version of Hahn--Banach's theorem,Hahn--Banach 定理的几何形式,6,16,原列,272,5,12,t.1.2.1,一致
+主题索引,Hahn--Banach theorems,Hahn--Banach 诸定理,5,15,原列,273,5,12,ix.1.162,一致
+主题索引,Hamburger's moment problem,Hamburger 矩问题,186,196,原列,273,174,181,t.6.2.2,一致
+主题索引,Hamburger's theorem,Hamburger 定理,186,196,原列,273,174,181,t.6.2.2,一致
+主题索引,Hankel matrix,Hankel 矩阵,122,132,原列,273,113,120,t.4.4.27,一致
+主题索引,Hausdorff's moment problem,Hausdorff 矩问题,134,144,原列,273,125,132,t.4.6.11,一致
+主题索引,Hausdorff's moment problem,Hausdorff 矩问题,187,197,原列,273,175,182,ix.6.326a,一致
+主题索引,Hausdorff topological semigroup,Hausdorff 拓扑半群,29,39,原列,273,26,33,t.2.1.16,一致
+主题索引,Haviland's moment problem,Haviland 矩问题,187,197,原列,273,175,182,ix.6.326,一致
+主题索引,Helly's selection theorem,Helly 选择定理,64,74,原列,273,58,65,ix.2.1722a,一致
+主题索引,hereditary on the left,左遗传,119,129,原列,273,110,117,ix.4.1370,一致
+主题索引,hermitian function on a semigroup with involution,带对合半群上的 Hermite 函数,88,98,原列,273,80,87,t.4.1.6,一致
+主题索引,hermitian kernel,Hermite 核,67,77,原列,273,59,66,t.3.1.1,一致
+主题索引,hermitian matrix,Hermite 矩阵,未标页码,76,原列,273,59,66,ix.3.9,一致
+主题索引,Hilbert matrix,Hilbert 矩阵,122,132,原列,273,113,120,t.4.4.27,一致
+主题索引,Hilbert space representation of negative definite kernels,负定核的 Hilbert 空间表示,82,92,原列,273,75,82,t.3.3.2,一致
+主题索引,Hilbert space representation of positive definite kernels,正定核的 Hilbert 空间表示,81,91,原列,273,74,81,t.3.3.1,一致
+主题索引,Hilbert space representation of positive definite kernels,正定核的 Hilbert 空间表示,82,92,原列,273,74,81,ix.3.632,一致
+主题索引,Hildebrandt--Schoenberg's theorem,Hildebrandt--Schoenberg 定理,134,144,原列,273,125,132,t.4.6.11,一致
+主题索引,Hoeffding's inequality of all orders,一切阶的 Hoeffding 不等式,230,240,原列,273,214,221,t.7.1.7,一致
+主题索引,Hoeffding's inequality of order n,n 阶 Hoeffding 不等式,228,238,原列,273,213,220,t.7.1.3,一致
+主题索引,Hoeffding's inequality of order n and degree r,n 阶 r 次 Hoeffding 不等式,232,242,原列,273,216,223,t.7.1.9,一致
+主题索引,homomorphism of semigroups,半群同态,87,97,原列,273,80,87,ix.4.40,一致
+主题索引,*-homomorphism of *-semigroups,* 半群的 * 同态,87,97,原列,273,80,87,ix.4.40a,一致
+主题索引,hyperplane,超平面,5,15,原列,273,5,12,ix.1.164,一致
+主题索引,idempotent commutative semigroup,幂等交换半群,119,129,原列,273,110,117,t.4.4.16,一致
+主题索引,identical involution,恒等对合,87,97,原列,273,79,86,ix.4.28,一致
+主题索引,image measure,像测度,28,38,原列,273,25,32,t.2.1.14,一致
+主题索引,indeterminate measure,不确定的测度,180,190,原列,273,169,176,ix.6.76,一致
+主题索引,indeterminate moment function,不确定的矩函数,180,190,原列,273,169,176,ix.6.76,一致
+主题索引,indeterminate positive definite sequence,不确定的正定序列,200,210,原列,273,187,194,t.6.4.5,一致
+主题索引,indeterminate two-sided moment sequence,不确定的双边矩序列,201,211,原列,273,188,195,t.6.4.6,一致
+主题索引,infinitely divisible positive definite kernel,无限可分正定核,76,86,原列,273,69,76,t.3.2.6,一致
+主题索引,infinitely divisible probability measure on ℕ₀,ℕ₀ 上的无限可分概率测度,163,173,原列,273,153,160,ix.5.674,一致
+主题索引,infinitely divisible probability measure on ℕ₀,ℕ₀ 上的无限可分概率测度,164,174,原列,273,153,160,t.5.3.14,一致
+主题索引,inner measure,内测度,18,28,原列,273,16,23,ix.2.72,一致
+主题索引,integral representation of bounded positive definite functions,有界正定函数的积分表示,96,106,原列,273,88,95,t.4.2.8,一致
+主题索引,"integral representations, theory of",积分表示理论,55,65,原列,273,50,57,ix.2.1417,一致
+主题索引,intégrale supérieure essentielle,本质上积分,62,72,原列,273,56,63,ix.2.1673,一致
+主题索引,involution,对合,未标页码,96,原列,273,79,86,t.4.1.1,一致
+主题索引,involution,对合,123,133,原列,273,114,121,ix.4.1531,一致
+主题索引,isomorphism of semigroups,半群同构,87,97,原列,273,80,87,ix.4.40b,一致
+主题索引,Jordan--Hahn decomposition,Jordan--Hahn 分解,39,49,原列,273,35,42,ix.2.837a,一致
+主题索引,Kisyński's theorem,Kisyński 定理,18,28,原列,273,16,23,t.2.1.4,一致
+主题索引,Kisyński's theorem,Kisyński 定理,63,73,原列,273,57,64,ix.2.1710,一致
+主题索引,Krein--Milman's theorem,Krein--Milman 定理,57,67,原列,273,52,59,t.2.5.5,一致
+主题索引,Krein--Milman's theorem,Krein--Milman 定理,65,75,原列,273,58,65,ix.2.1730,一致
+主题索引,Laplace transform,Laplace 变换,75,85,原列,274,68,75,t.3.2.3,一致
+主题索引,Laplace transform,Laplace 变换,114,124,原列,274,105,112,t.4.4.4,一致
+主题索引,Laplace transform,Laplace 变换,115,125,原列,274,106,113,ix.4.1170,一致
+主题索引,Lévy continuity theorem,Lévy 连续性定理,97,107,原列,274,89,96,ix.4.411,一致
+主题索引,Lévy function,Lévy 函数,108,118,原列,274,100,107,t.4.3.17,一致
+主题索引,Lévy measure,Lévy 测度,104,114,原列,274,96,103,t.4.3.13,一致
+主题索引,Lévy--Khinchin formula,Lévy--Khinchin 公式,108,118,原列,274,100,107,t.4.3.19,一致
+主题索引,Lévy--Khinchin formula,Lévy--Khinchin 公式,141,151,原列,274,132,139,ix.4.2260,一致
+主题索引,localization principle,局部化原理,30,40,原列,274,27,34,t.2.1.18,一致
+主题索引,locally convex topological vector space,局部凸拓扑向量空间,2,12,原列,274,2,9,t.1.1.3,一致
+主题索引,locally finite Radon measure,局部有限 Radon 测度,17,27,原列,274,14,21,ix.2.20,一致
+主题索引,locally finite Radon measure,局部有限 Radon 测度,33,43,原列,274,29,36,t.2.1.30,一致
+主题索引,locally finite Radon measure,局部有限 Radon 测度,61,71,原列,274,56,63,ix.2.1664,一致
+主题索引,locally finite Radon measure,局部有限 Radon 测度,63,73,原列,274,57,64,ix.2.1692,一致
+主题索引,log-normal distribution,对数正态分布,201,211,原列,274,188,195,t.6.4.6,一致
+主题索引,lower semicontinuous,下半连续,20,30,原列,274,18,25,ix.2.150,一致
+主题索引,Mackey--Arens' theorem,Mackey--Arens 定理,15,25,原列,274,13,20,t.1.3.13,一致
+主题索引,Mackey topology,Mackey 拓扑,12,22,原列,274,11,18,ix.1.385,一致
+主题索引,Mackey topology,Mackey 拓扑,15,25,原列,274,13,20,t.1.3.13,一致
+主题索引,majorization,主序,240,250,原列,274,224,231,ix.7.525,一致
+主题索引,majorization,主序,241,251,原列,274,225,232,t.7.3.2,一致
+主题索引,marginal distribution,边缘分布,50,60,原列,274,45,52,ix.2.1226,一致
+主题索引,maximal elements in a semigroup,半群中的极大元,未标页码,262,原列,274,235,242,ix.8.9,一致
+主题索引,mean empirical variance,样本方差的期望,239,249,原列,274,223,230,ix.7.497,一致
+主题索引,mean empirical variance,样本方差的期望,249,259,原列,274,233,240,t.7.3.19,一致
+主题索引,mesure extérieure,外测度,62,72,原列,274,56,63,ix.2.1668,一致
+主题索引,method of moments,矩方法,185,195,原列,274,173,180,t.6.1.12,一致
+主题索引,molecular measure,分子测度,22,32,原列,274,20,27,ix.2.233,一致
+主题索引,molecular measure,分子测度,49,59,原列,274,44,51,ix.2.1200,一致
+主题索引,molecular measure,分子测度,55,65,原列,274,50,57,ix.2.1441,一致
+主题索引,molecular measure,分子测度,227,237,原列,274,212,219,ix.7.33,一致
+主题索引,moment,矩,116,126,原列,274,107,114,ix.4.1206,一致
+主题索引,moment function,矩函数,116,126,原列,274,107,114,ix.4.1206,一致
+主题索引,moment function,矩函数,179,189,原列,274,168,175,t.6.1.3,一致
+主题索引,moment function,矩函数,222,232,原列,274,208,215,ix.6.1696,一致
+主题索引,moment generating function,矩母函数,222,232,原列,274,208,215,ix.6.1674,一致
+主题索引,monotone convergence theorem for Radon measures,Radon 测度的单调收敛定理,20,30,原列,274,18,25,t.2.1.5,一致
+主题索引,monotone of infinite order,无穷阶单调,130,140,原列,274,120,127,ix.4.1809,一致
+主题索引,multi-dimensional moment problem,多维矩问题,190,200,原列,274,178,185,section.6.3,一致
+主题索引,multivariate majorization,多元主序,241,251,原列,274,225,232,t.7.3.2,一致
+主题索引,myope topology,近视拓扑,268,278,原列,274,250,257,ix.8.642,一致
+主题索引,negative definite function,负定函数,89,99,原列,274,81,88,t.4.1.8,一致
+主题索引,negative definite function,负定函数,253,263,原列,274,235,242,ix.8.11,一致
+主题索引,negative definite kernel,负定核,67,77,原列,274,59,66,t.3.1.1,一致
+主题索引,negative definite matrix,负定矩阵,未标页码,76,原列,274,59,66,ix.3.11,一致
+主题索引,negative definiteness in the group sense,群意义下的负定性,88,98,原列,274,80,87,ix.4.61a,一致
+主题索引,negative definiteness in the semigroup sense,半群意义下的负定性,88,98,原列,274,80,87,ix.4.61a,一致
+主题索引,negative definiteness of degree r,r 次负定性,232,242,原列,274,216,223,t.7.1.9,一致
+主题索引,Neumann's result,Neumann 的结果,59,69,原列,274,54,61,t.2.5.11,一致
+主题索引,Neumann's result,Neumann 的结果,60,70,原列,274,54,61,ix.2.1589,一致
+主题索引,Nevanlinna extremal measure,Nevanlinna 极值测度,200,210,原列,274,187,194,ix.6.828,一致
+主题索引,Nevanlinna parametrization,Nevanlinna 参数表示,200,210,原列,274,187,194,ix.6.828,一致
+主题索引,nonmetrizable first countable compact space,不可度量化的第一可数紧空间,121,131,原列,274,112,119,ix.4.1449,一致
+主题索引,norm,范数,3,13,原列,274,2,9,t.1.1.5,一致
+主题索引,norm dependent positive definite function,只依赖于范数的正定函数,151,161,原列,274,141,148,ix.5.250,一致
+主题索引,normal distribution,正态分布,190,200,原列,274,178,185,t.6.2.8,一致
+主题索引,one-dimensional moment problem,一维矩问题,185,195,原列,274,174,181,section.6.2,一致
+主题索引,one-point measure,单点测度,22,32,原列,274,20,27,ix.2.233,一致
+主题索引,one-sided stable measure of index α,指数为 α 的单边稳定测度,217,227,原列,274,203,210,ix.6.1502,一致
+主题索引,ordering of an idempotent semigroup,幂等半群的序,119,129,原列,274,110,117,ix.4.1368,一致
+主题索引,parallelogram law,平行四边形法则,153,163,原列,275,143,150,ix.5.320,一致
+主题索引,perfect semigroup,完美半群,203,213,原列,275,190,197,t.6.5.1,一致
+主题索引,perfect semigroup without zero,无零元完美半群,263,273,原列,275,245,252,t.8.1.22,一致
+主题索引,Poisson distribution,Poisson 分布,164,174,原列,275,154,161,t.5.3.15,一致
+主题索引,Poisson distribution,Poisson 分布,165,175,原列,275,154,161,t.5.3.16,一致
+主题索引,Poisson distribution,Poisson 分布,235,245,原列,275,219,226,t.7.1.17,一致
+主题索引,polar subset,极集,12,22,原列,275,11,18,t.1.3.5,一致
+主题索引,Polish space,Polish 空间,未标页码,26,原列,275,14,21,ix.2.5,一致
+主题索引,Pollard--Topsøe's theorem,Pollard--Topsøe 定理,35,45,原列,275,32,39,t.2.2.2,一致
+主题索引,Pollard--Topsøe's theorem,Pollard--Topsøe 定理,36,46,原列,275,32,39,ix.2.695,一致
+主题索引,portmanteau theorem,portmanteau 定理,45,55,原列,275,41,48,ix.2.1080,一致
+主题索引,portmanteau theorem,portmanteau 定理,46,56,原列,275,42,49,t.2.3.1,一致
+主题索引,positive definite function,正定函数,87,97,原列,275,80,87,t.4.1.5,一致
+主题索引,positive definite function,正定函数,253,263,原列,275,235,242,ix.8.11,一致
+主题索引,positive definite kernel,正定核,67,77,原列,275,59,66,t.3.1.1,一致
+主题索引,positive definite matrix,正定矩阵,未标页码,76,原列,275,59,66,ix.3.5,一致
+主题索引,positive definiteness in the group sense,群意义下的正定性,88,98,原列,275,80,87,ix.4.61,一致
+主题索引,positive definiteness in the semigroup sense,半群意义下的正定性,88,98,原列,275,80,87,ix.4.61,一致
+主题索引,positive type,正型,88,98,原列,275,81,88,t.4.1.7,一致
+主题索引,potential kernel,位势核,142,152,原列,275,132,139,ix.4.2264,一致
+主题索引,product measure,乘积测度,26,36,原列,275,23,30,t.2.1.11,一致
+主题索引,product semigroup,乘积半群,87,97,原列,275,79,86,ix.4.29,一致
+主题索引,product semigroup,乘积半群,97,107,原列,275,89,96,t.4.2.13,一致
+主题索引,product semigroup,乘积半群,204,214,原列,275,191,198,t.6.5.4,一致
+主题索引,proper mapping,固有映射,29,39,原列,275,25,32,t.2.1.15,一致
+主题索引,pseudo-concentrated,拟集中,58,68,原列,275,53,60,ix.2.1554,一致
+主题索引,purely imaginary homomorphism,纯虚同态,101,111,原列,275,93,100,t.4.3.8,一致
+主题索引,quadratic form,二次型,101,111,原列,275,93,100,t.4.3.8,一致
+主题索引,quadratic form,二次型,234,244,原列,275,218,225,ix.7.301,一致
+主题索引,quadratic form,二次型,246,256,原列,275,229,236,t.7.3.11,一致
+主题索引,quasibounded,拟有界,253,263,原列,275,235,242,ix.8.13,一致
+主题索引,quasibounded below,拟有下界,253,263,原列,275,235,242,ix.8.17,一致
+主题索引,quasibounded positive definite function,拟有界正定函数,253,263,原列,275,235,242,ix.8.23,一致
+主题索引,Radon bimeasure,Radon 双测度,24,34,原列,275,21,28,ix.2.287,一致
+主题索引,Radon content,Radon 容度,17,27,原列,275,15,22,t.2.1.2,一致
+主题索引,Radon measure,Radon 测度,17,27,原列,275,14,21,t.2.1.1,一致
+主题索引,Radon measure which is not locally finite,不局部有限的 Radon 测度,33,43,原列,275,29,36,t.2.1.30,一致
+主题索引,real infinite dimensional hyperbolic space,实无限维双曲空间,173,183,原列,275,162,169,ix.5.1045,一致
+主题索引,relatively compact subset of M₊(X),M₊(X) 的相对紧子集,51,61,原列,275,47,54,ix.2.1302,一致
+主题索引,relatively compact subset of M₊(X),M₊(X) 的相对紧子集,52,62,原列,275,47,54,t.2.4.5,一致
+主题索引,representation of a semigroup S,半群 S 的表示,90,100,原列,275,83,90,ix.4.170,一致
+主题索引,"representing measures, set of",表示测度的集合,52,62,原列,275,48,55,t.2.4.8,一致
+主题索引,"representing measures, set of",表示测度的集合,180,190,原列,275,168,175,t.6.1.4,一致
+主题索引,"representing measures, set of",表示测度的集合,181,191,原列,275,170,177,t.6.1.7,一致
+主题索引,reproducing kernel Hilbert space (RKHS),再生核 Hilbert 空间（RKHS）,81,91,原列,275,74,81,ix.3.607,一致
+主题索引,restricted dual semigroup,受限对偶半群,96,106,原列,275,88,95,ix.4.371,一致
+主题索引,restriction of a Radon measure,Radon 测度的限制,21,31,原列,275,19,26,ix.2.198,一致
+主题索引,restriction of a Radon measure,Radon 测度的限制,53,63,原列,275,48,55,ix.2.1366,一致
+主题索引,resultant,合成量（重心）,56,66,原列,275,51,58,ix.2.1458,一致
+主题索引,reverse Hoeffding inequality,反向 Hoeffding 不等式,235,245,原列,275,219,226,t.7.1.16,一致
+主题索引,Riesz representation theorem,Riesz 表示定理,39,49,原列,275,35,42,t.2.2.3,一致
+主题索引,Riesz representation theorem,Riesz 表示定理,64,74,原列,275,58,65,ix.2.1718,一致
+主题索引,Schoenberg triple,Schoenberg 三元组,148,158,原列,276,138,145,t.5.1.4,一致
+主题索引,Schoenberg's theorem,Schoenberg 定理,74,84,原列,276,67,74,t.3.2.2,一致
+主题索引,Schoenberg's theorem,Schoenberg 定理,85,95,原列,276,77,84,ix.3.744,一致
+主题索引,Schoenberg's theorem for the complex Hilbert sphere,复 Hilbert 球面上的 Schoenberg 定理,171,181,原列,276,161,168,t.5.4.6,一致
+主题索引,Schoenberg's theorem for the real Hilbert sphere,实 Hilbert 球面上的 Schoenberg 定理,159,169,原列,276,149,156,t.5.3.6,一致
+主题索引,Schur-concave function,Schur 凹函数,240,250,原列,276,224,231,ix.7.559,一致
+主题索引,Schur-concave function,Schur 凹函数,241,251,原列,276,225,232,t.7.3.2,一致
+主题索引,Schur-convex function,Schur 凸函数,240,250,原列,276,224,231,ix.7.559,一致
+主题索引,Schur-convex function,Schur 凸函数,241,251,原列,276,225,232,t.7.3.2,一致
+主题索引,Schur-decreasing function (of order n),Schur 递减函数（n 阶）,243,253,原列,276,227,234,ix.7.662,一致
+主题索引,Schur-increasing function,Schur 递增函数,243,253,原列,276,227,234,ix.7.662,一致
+主题索引,Schur-increasing function of order n,n 阶 Schur 递增函数,242,252,原列,276,227,234,t.7.3.6,一致
+主题索引,Schur's theorem,Schur 定理,69,79,原列,276,62,69,t.3.1.12,一致
+主题索引,semicharacter,半特征标,92,102,原列,276,85,92,t.4.2.1,一致
+主题索引,semicharacter on an idempotent semigroup,幂等半群上的半特征标,119,129,原列,276,110,117,ix.4.1370,一致
+主题索引,semigroup,半群,未标页码,96,原列,276,79,86,t.4.1.1,一致
+主题索引,semigroup with involution,带对合的半群,未标页码,96,原列,276,79,86,t.4.1.1,一致
+主题索引,*-semigroup,* 半群,未标页码,96,原列,276,79,86,t.4.1.1,一致
+主题索引,seminorm,半范数,3,13,原列,276,2,9,t.1.1.5,一致
+主题索引,seminorm determined by a subset,由子集确定的半范数,3,13,原列,276,3,10,ix.1.86,一致
+主题索引,separation version of Hahn--Banach's theorem,Hahn--Banach 定理的分离形式,7,17,原列,276,6,13,t.1.2.3,一致
+主题索引,shift operator,平移算子,91,101,原列,276,84,91,t.4.1.15,一致
+主题索引,shift operator,平移算子,123,133,原列,276,114,121,ix.4.1533,一致
+主题索引,signed measure,符号测度,17,27,原列,276,14,21,ix.2.9b,一致
+主题索引,signed Radon measure,符号 Radon 测度,39,49,原列,276,35,42,ix.2.837b,一致
+主题索引,simplex,单纯形,59,69,原列,276,53,60,t.2.5.9,一致
+主题索引,Slutsky's theorem,Slutsky 定理,64,74,原列,276,58,65,ix.2.1720,一致
+主题索引,Sorgenfrey topology,Sorgenfrey 拓扑,31,41,原列,276,28,35,t.2.1.20,一致
+主题索引,stable measure of index α,指数为 α 的稳定测度,218,228,原列,276,204,211,ix.6.1526,一致
+主题索引,stable measure of index α,指数为 α 的稳定测度,219,229,原列,276,205,212,ix.6.1574,一致
+主题索引,standard p-function,标准 p 函数,142,152,原列,276,132,139,ix.4.2264a,一致
+主题索引,Stieltjes function,Stieltjes 函数,142,152,原列,276,132,139,ix.4.2268,一致
+主题索引,Stieltjes moment function,Stieltjes 矩函数,193,203,原列,276,180,187,t.6.3.6,一致
+主题索引,Stieltjes moment problem,Stieltjes 矩问题,187,197,原列,276,175,182,ix.6.328,一致
+主题索引,Stieltjes moment sequence,Stieltjes 矩序列,187,197,原列,276,175,182,ix.6.328,一致
+主题索引,Stieltjes' theorem,Stieltjes 定理,187,197,原列,276,175,182,t.6.2.5,一致
+主题索引,stochastic matrix,随机矩阵,60,70,原列,276,54,61,t.2.5.15,一致
+主题索引,strictly negative definite kernel,严格负定核,67,77,原列,276,60,67,ix.3.28,一致
+主题索引,strictly positive definite function,严格正定函数,87,97,原列,276,80,87,t.4.1.5,一致
+主题索引,strictly positive definite kernel,严格正定核,67,77,原列,276,60,67,ix.3.28,一致
+主题索引,strong Hamburger moment problem,强 Hamburger 矩问题,198,208,原列,276,185,192,ix.6.745,一致
+主题索引,sublinear function,次线性函数,8,18,原列,276,7,14,t.1.2.5,一致
+主题索引,subsemigroup,子半群,87,97,原列,276,79,86,t.4.1.3,一致
+主题索引,*-subsemigroup,* 子半群,87,97,原列,276,79,86,t.4.1.3,一致
+主题索引,support of a function,函数的支集,39,49,原列,276,35,42,ix.2.818b,一致
+主题索引,support of a Radon measure,Radon 测度的支集,22,32,原列,276,20,27,t.2.1.8,一致
+主题索引,support of a Radon measure,Radon 测度的支集,32,42,原列,276,28,35,t.2.1.24,一致
+主题索引,symmetric kernel,对称核,68,78,原列,276,61,68,t.3.1.6,一致
+主题索引,tensor product of positive definite kernels,正定核的张量积,70,80,原列,277,62,69,t.3.1.13,一致
+主题索引,topological dual space,拓扑对偶空间,10,20,原列,277,9,16,t.1.2.10,一致
+主题索引,topological group,拓扑群,未标页码,11,原列,277,1,8,ix.1.10a,一致
+主题索引,topological semigroup,拓扑半群,29,39,原列,277,26,33,t.2.1.16,一致
+主题索引,topological semigroup,拓扑半群,87,97,原列,277,80,87,t.4.1.4,一致
+主题索引,topological vector space,拓扑向量空间,未标页码,11,原列,277,1,8,ix.1.10,一致
+主题索引,topology compatible with a duality,与对偶相容的拓扑,11,21,原列,277,10,17,ix.1.358,一致
+主题索引,topology induced by a family of seminorms,半范数族诱导的拓扑,4,14,原列,277,3,10,ix.1.101,一致
+主题索引,total variation norm,全变差范数,40,50,原列,277,36,43,ix.2.845,一致
+主题索引,τ-positive function,τ 正函数,123,133,原列,277,114,121,section.4.5,一致
+主题索引,τ-positive function,τ 正函数,127,137,原列,277,117,124,ix.4.1672,一致
+主题索引,τ-positive linear functional,τ 正线性泛函,124,134,原列,277,115,122,ix.4.1571,一致
+主题索引,τ-smooth measure,τ 光滑测度,21,31,原列,277,19,26,ix.2.195,一致
+主题索引,τ-smooth measure,τ 光滑测度,250,260,原列,277,234,241,ix.7.956,一致
+主题索引,2-divisible semigroup,2 可除半群,98,108,原列,277,90,97,t.4.2.22,一致
+主题索引,2-divisible semigroup,2 可除半群,113,123,原列,277,104,111,t.4.4.1,一致
+主题索引,2-divisible semigroup,2 可除半群,133,143,原列,277,123,130,t.4.6.8,一致
+主题索引,2-divisible semigroup,2 可除半群,224,234,原列,277,210,217,ix.6.1727,一致
+主题索引,2-divisible semigroup,2 可除半群,231,241,原列,277,216,223,t.7.1.8,一致
+主题索引,2-divisible semigroup,2 可除半群,251,261,原列,277,234,241,ix.7.964,一致
+主题索引,two-sided moment problem,双边矩问题,198,208,原列,277,185,192,section.6.4,一致
+主题索引,two-sided moment sequence,双边矩序列,198,208,原列,277,185,192,ix.6.741,一致
+主题索引,two-sided Stieltjes moment sequence,双边 Stieltjes 矩序列,202,212,原列,277,189,196,t.6.4.7,一致
+主题索引,vague convergence of Radon measures,Radon 测度的模糊收敛,50,60,原列,277,46,53,section.2.4,一致
+主题索引,vague topology,模糊拓扑,50,60,原列,277,46,53,t.2.4.1,一致
+主题索引,weak convergence of finite Radon measures,有限 Radon 测度的弱收敛,45,55,原列,277,41,48,section.2.3,一致
+主题索引,weak topology on M₊ᵇ(X),M₊ᵇ(X) 上的弱拓扑,45,55,原列,277,41,48,ix.2.1074a,一致
+主题索引,"weak topology σ(E,F)","弱拓扑 σ(E,F)",11,21,原列,277,10,17,t.1.3.3,一致
+主题索引,Wells and Williams' theorem,Wells 和 Williams 定理,153,163,原列,277,143,150,t.5.2.2,一致
