@@ -1,0 +1,22 @@
+{
+  "main-errata.pdf": {
+    "signed": "d80286b76e7beee2e099bd0ba3c5e46215d7b00b903a923a0131f4cdaf0122ae",
+    "rebuilt": "24529fb305c166da8a7dfda1bcacd610d79cb09df07b2c0de9ed93b2e6819fa6",
+    "pages": 32,
+    "same_page_rasters": true,
+    "same_text": true,
+    "same_outline": true,
+    "same_links": true,
+    "same_destinations": true
+  },
+  "main.pdf": {
+    "signed": "9625cbe0eaeaf706136a4a4739a8454efe1c2022e8afb8344effe79e2dad8a90",
+    "rebuilt": "030245e1799f2f408722fb50f64b6fad714bb74f33cb5dc66c766e36668aa6df",
+    "pages": 308,
+    "same_page_rasters": true,
+    "same_text": true,
+    "same_outline": true,
+    "same_links": true,
+    "same_destinations": true
+  }
+}

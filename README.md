@@ -222,3 +222,23 @@
 - Dyson《高级量子力学》本轮只收录中文译本与勘误 PDF；未独立验证的公开源码副本暂不发布。经典场论据 2025 年 7 月英文稿，非 2026 年出版版。
 
 - GTM 121 原书没有独立的课后习题，解答册仅收录正文明确留给读者的题目；仍有待核事项 P01。GTM 273 此次仅收录中文习题解答与解答源码。
+
+
+## 公开杂类资料
+
+以下为本次正式杂类材料的公开筛选副本（按书目目录分别解压保存，不提供整个杂类 ZIP）。原书、未公开历史工作记录、独立第三方原件及未经确认权利的材料未随附。Ge、He 卷的复核报告公开副本省略非数学手写诗原图，保留核查结论。GTM 273 此次仅有正式题解及源码，没有新增杂类资料。
+
+- [常曲率空间](wolf-spaces-of-constant-curvature/%E5%B8%B8%E6%9B%B2%E7%8E%87%E7%A9%BA%E9%97%B4%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [差分方程导论](elaydi-introduction-to-difference-equations/%E5%B7%AE%E5%88%86%E6%96%B9%E7%A8%8B%E5%AF%BC%E8%AE%BA%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [引力与时空](ohanian-ruffini-gravitation-and-spacetime/%E5%BC%95%E5%8A%9B%E4%B8%8E%E6%97%B6%E7%A9%BA%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [现代几何结构与场](gsm71-modern-geometric-structures-and-fields/%E7%8E%B0%E4%BB%A3%E5%87%A0%E4%BD%95%E7%BB%93%E6%9E%84%E4%B8%8E%E5%9C%BA%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [张量、微分形式与变分原理](lovelock-rund-tensors-differential-forms-variational-principles/%E5%BC%A0%E9%87%8F%E3%80%81%E5%BE%AE%E5%88%86%E5%BD%A2%E5%BC%8F%E4%B8%8E%E5%8F%98%E5%88%86%E5%8E%9F%E7%90%86%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [面向数学家的经典场论](kirillov-takhtajan-classical-field-theory-for-mathematicians-2025/%E9%9D%A2%E5%90%91%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%9A%84%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [李群、物理学与几何](gilmore-lie-groups-physics-and-geometry/%E6%9D%8E%E7%BE%A4%E3%80%81%E7%89%A9%E7%90%86%E5%AD%A6%E4%B8%8E%E5%87%A0%E4%BD%95%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [物理学与数学的对话](ge-he-dialogues-between-physics-and-mathematics/%E7%89%A9%E7%90%86%E5%AD%A6%E4%B8%8E%E6%95%B0%E5%AD%A6%E7%9A%84%E5%AF%B9%E8%AF%9D%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [高级量子力学](dyson-advanced-quantum-mechanics/%E9%AB%98%E7%BA%A7%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [类光子流形的微分几何](duggal-sahin-differential-geometry-of-lightlike-submanifolds/%E7%B1%BB%E5%85%89%E5%AD%90%E6%B5%81%E5%BD%A2%E7%9A%84%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [Besov空间理论](sawano-theory-of-besov-spaces/Besov%E7%A9%BA%E9%97%B4%E7%90%86%E8%AE%BA%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [基础数学](lang-basic-mathematics/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [GTM121](gtm121-cyclotomic-fields-i-and-ii/GTM121%20%E6%9D%82%E7%B1%BB%E5%8C%85/)
+- [GTM123](gtm123-numbers/GTM123%20%E6%9D%82%E7%B1%BB%E5%8C%85/)

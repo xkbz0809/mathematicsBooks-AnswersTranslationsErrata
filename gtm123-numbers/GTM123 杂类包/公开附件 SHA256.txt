@@ -1,0 +1,10 @@
+2775ebdeee92fdfae4ba20539128a5174b7228116b340bd4cf4d9d6acc168c3e  [(H.-D. Ebbinghaus, H. Hermes, F. Hirzebruch, M. Koecher, K. Mainzer, J. Neukirch, A. Prestel, R. Remmert)数] 历轮复核变化.pdf
+c7f7063ee575bedd10a886320facde4333a9995b2cf7c89258718e417e87a622  核对清单/习题清单.csv
+d1ffc3a05df0225a1b9b3550cac89d8e64e232e33494a8feea10bf3cf1c0ad68  核对清单/勘误目录.csv
+5a21a0b199199d5d385a481c86ccf09088fb6a56f1e8af1f0ed65f21a8f95a2c  核对清单/原页索引.csv
+a29502a95535bf90a50283e3dba5f0b742f01031da1eeec47b13cf0239aebdbb  核对清单/索引定位.csv
+efb5f83f52456e245fbfa863b9716eafe89d16ffd3c2f30cf1e99fc0ff1bd71b  核对清单/脚注定位.csv
+78b92297eaaf02a55f6d7785a1ff76fa7101586a9b7670f80ac991d20fa5bd6b  核对清单/跨册跳转.csv
+542cb28186954e779b60655da69ba24d8744cfa37d1edf9a63615d989aeeb807  交付说明.txt
+42b3ab2dd5e3958718595b5baad60f05f577d4ad811c4c96cda4da0412026154  文件校验值.txt
+666575961e9ca24e4240ee3c0cb7e57fd0bb90c3aa4a39469f6bac3aa6c2a5d3  公开附件说明.md

@@ -1,0 +1,18 @@
+﻿《数》　第一版　SHA-256 核验值
+
+正式 PDF 包及独立源码包
+435e82b673124ab3dcb65bfaece03a48cf1d7e88cfb7a19aa37b5288053eff89  01-数-PDF.zip
+b04e6a8066b3d4749b6d47a801f3c2bb3528eba618b4ab7b1705aa314eff18f8  02-数-独立源码.zip
+
+解压后的三本正式 PDF
+70fbb7d03ea0f4d6d469f3567224302be30da28312ac8ff4c47e718512a71493  [(H.-D. Ebbinghaus, H. Hermes, F. Hirzebruch, M. Koecher, K. Mainzer, J. Neukirch, A. Prestel, R. Remmert)数] 中文翻译.pdf
+7dfa7b6e8101f78c2c6d812ed4a6b37920025e4e1a841fb9413cd9ce067d66ec  [(H.-D. Ebbinghaus, H. Hermes, F. Hirzebruch, M. Koecher, K. Mainzer, J. Neukirch, A. Prestel, R. Remmert)数] 勘误.pdf
+c0ba68eb9c5ff5d2b4a0c2d5623c2e5f08be5cfde1392fd076cc04ef97029dd1  [(H.-D. Ebbinghaus, H. Hermes, F. Hirzebruch, M. Koecher, K. Mainzer, J. Neukirch, A. Prestel, R. Remmert)数] 习题解答.pdf
+
+三份独立源码包
+2d3fec72e9a5dfd9e1490241f3c5fdb78fa2afdcf170c436a5667ec1d57aab7e  01-数-中文翻译-源码.zip
+c7caa648bac3c15de295b3d3918364efc1e9c9b7dcf8fefae17b04c46700c009  02-数-勘误-源码.zip
+4aa30f0dd04d84c4511c8dd4c426b75ef1c321e422c3bf2d3e14ac97213f97cc  03-数-习题解答-源码.zip
+
+复核记录
+2775ebdeee92fdfae4ba20539128a5174b7228116b340bd4cf4d9d6acc168c3e  [(H.-D. Ebbinghaus, H. Hermes, F. Hirzebruch, M. Koecher, K. Mainzer, J. Neukirch, A. Prestel, R. Remmert)数] 历轮复核变化.pdf

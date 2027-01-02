@@ -1,0 +1,17 @@
+{
+  "修正范围": "勘误生成器分类过滤；未新增或修改数学勘误，译本原字节不变。",
+  "previous_errata_pages": 86,
+  "new_errata_pages": 31,
+  "categories": {
+    "confirmed": 192,
+    "notice": 148,
+    "pending": 4
+  },
+  "unique_records": 344,
+  "actual_links": 344,
+  "all_cross_document_links_valid": true,
+  "errata_unique_per_category": true,
+  "text_and_72dpi_rebuild_identical": true,
+  "physical_overflow": [],
+  "original_translation_sha256": "b8cf4972a20be421f1d25fde081ea8d035b7cab76891d46519d4b0d151318592"
+}

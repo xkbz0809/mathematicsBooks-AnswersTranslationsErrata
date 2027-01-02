@@ -1,0 +1,3 @@
+安装 Python 3、PyMuPDF、Playwright、Chromium、Noto Sans CJK SC 和 Noto Serif CJK SC。
+进入本目录，运行 python3 report.py 可重新生成合订报告。运行以下命令可重建离线检索页。
+原始逐页日志和独立证据属于未公开的内部工作档案；本目录用于重建正式合订复核报告。
