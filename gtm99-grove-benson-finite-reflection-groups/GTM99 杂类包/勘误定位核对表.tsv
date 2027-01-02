@@ -1,0 +1,72 @@
+﻿编号	原书印刷页	勘误页码	译本目标键	译本页码	译本 PDF 顺序页	距页顶（磅）
+E004	未标页码	1	err-book60	i	2	143.8
+E005	未标页码	1	err-book76	i	2	337.2
+E001	未标页码	1	err-book84	i	2	434.0
+E002	未标页码	1	err-book90	i	2	506.5
+E003	未标页码	1	err-book91	i	2	518.6
+E006	未标页码	1	err-book95	i	2	567.0
+E101	第 4 页	2	err-alt	3	10	240.4
+E201	第 8 页	2	err-wedge	6	13	547.4
+E202	第 9 页	2	err-polygon	7	14	316.0
+E203	第 11 页	2	err-rotbasis	9	16	363.9
+E204	第 16–17 页	2	err-poles	13	20	333.0
+E205	第 23 页	3	err-cycconj	19	26	87.0
+E206	第 25 页	3	err-halfturn	21	28	107.9
+E303	第 30 页	3	err-orbitindex	25	32	182.1
+E301	第 30 页	3	err-restrictbody	25	32	541.4
+E302	第 33 页	3	err-restrictq	28	35	62.1
+E401	第 37 页	4	err-allroots	31	38	170.7
+E402	第 37 页	4	err-effectiveex	31	38	452.6
+E403	第 38 页	4	err-mu	32	39	333.0
+E404	第 39、43 页	4	err-nonacute	33	40	164.5
+E405	第 42 页	4	err-nonneg	36	43	137.8
+E406	第 50 页	5	err-normalize	42	49	620.9
+E407	第 50 页	5	err-nonobtuse	43	50	257.3
+E408	第 51 页	5	err-effectiveq	44	51	87.0
+E501	第 54 页	5	err-dualang	46	53	520.1
+E502	第 55 页	5	err-opposed	47	54	579.6
+E503	第 62 页	6	err-maxmark	53	60	380.3
+E504	第 63 页	6	err-crysttrace	54	61	307.3
+E505	第 68 页	6	err-swap1	58	65	111.3
+E506	第 68 页	6	err-broots	58	65	251.1
+E507	第 68 页	6	err-dsimples	59	66	79.0
+E508	第 69 页	6	err-droots	59	66	318.6
+E515	第 75 页	7	err-e8minus	65	72	344.2
+E509	第 75 页	7	err-e7count	66	73	62.1
+E510	第 78 页	7	err-f4orbits	69	76	62.1
+E511	第 80 页	7	err-productbase	70	77	542.9
+E512	第 81 页	7	err-centerone	71	78	602.0
+E513	第 82 页	8	err-sphereint	72	79	263.3
+E514	第 82 页	8	err-binaryico	73	80	178.6
+E601	第 83 页	8	err-wordhat	74	81	328.4
+E602	第 85 页	8	err-emptyword	75	82	550.2
+E603	第 86 页	8	err-rootimage	76	83	625.5
+E604	第 89 页	9	err-pathset	79	86	292.2
+E605	第 92–93、101 页	9	err-alternating	82	89	499.4
+E611	第 93 页	9	err-pathdot	83	90	163.7
+E606	第 95 页	9	err-secondfactor	84	91	620.5
+E607	第 96 页	9	err-offdiag	86	93	211.4
+E608	第 97 页	10	err-matrix12	86	93	605.4
+E609	第 97 页	10	err-innerprod	87	94	301.1
+E610	第 102 页	10	err-commindex	91	98	671.5
+E701	第 107 页	10	err-diffdeg	96	103	597.7
+E702	第 107 页	10	err-invset	97	104	88.0
+E703	第 111 页	11	err-homoarg	100	107	132.9
+E704	第 112 页	11	err-monbasis	101	108	369.4
+E705	第 113、115 页	11	err-trivialseries	102	109	615.2
+E706	第 117 页	11	err-algspell	106	113	396.8
+E707	第 118 页	11	err-quadmultiple	107	114	340.7
+E708	第 118 页	11	err-quadsum	107	114	557.5
+E709	第 119 页	12	err-a2coords	108	115	256.6
+E710	第 120 页	12	err-yindices	109	116	514.6
+E711	第 120 页	12	err-zerolinear	110	117	62.1
+E712	第 121 页	12	err-threecycle	110	117	389.1
+E713	第 121 页	12	err-parity	111	118	128.8
+E714	第 121–122 页	13	err-dihedralodd	111	118	220.5
+E715	第 122 页	13	err-c4series	112	119	231.6
+E805	第 125 页	13	err-conversethm	115	122	79.0
+E804	第 127、132 页	13	err-mauguin	116	123	120.0
+E801	第 127 页	13	err-dihedralsymbol	116	123	253.3
+E802	第 130 页	14	err-wittpages	118	125	534.4
+E803	第 131 页	14	err-centerindex	119	126	449.5
+E806	第 132 页	14	err-frickeindex	119	126	675.5

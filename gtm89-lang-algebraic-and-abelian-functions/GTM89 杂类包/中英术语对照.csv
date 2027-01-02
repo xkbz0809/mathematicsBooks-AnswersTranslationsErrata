@@ -1,0 +1,133 @@
+﻿顺序,中文术语,英文术语,译本页,译本 PDF 顺序页,源码标签
+1,离散赋值环,discrete valuation ring,1,7,term:dvr
+2,局部参数,local parameter,1,7,term:local-parameter
+3,阶,order,1,7,term:order
+4,值,value,1,7,term:value
+5,零点,zero,1,7,term:zero
+6,极点,pole,1,7,term:pole
+7,位,place,1,7,term:place
+8,分歧指数,ramification index,1,7,term:ramification
+9,位于……之上,lies above,1,7,term:lies-above
+10,不分歧,unramified,1,7,term:unramified
+11,一元函数域,function field in one variable,2,8,term:function-field
+12,函数域,function field,4,10,term:ff
+13,常数域,constant field,4,10,term:constants
+14,素点,prime,4,10,term:prime
+15,点,point,4,10,term:point
+16,曲线,curve,4,10,term:curve
+17,除子,divisor,4,10,term:divisor
+18,次数,degree,5,11,term:degree
+19,线性等价,linearly equivalent,5,11,term:linear-equivalence
+20,正除子,positive divisor,5,11,term:positive-divisor
+21,阿代尔环,ring of adeles,6,12,term:adele
+22,亏格,genus,9,15,term:genus
+23,微分,differential,9,15,term:differential
+24,平行多面体,parallelotope,9,15,term:parallelotope
+25,微分的除子,divisor of a differential,11,17,term:diff-divisor
+26,典范类,canonical class,11,17,term:canonical-class
+27,典范除子,canonical divisor,11,17,term:canonical-divisor
+28,导子,derivation,12,18,term:derivation
+29,微分形式,differential form,14,20,term:forms
+30,留数,residue,14,20,term:residue
+31,第一类微分形式,differential form of the first kind,22,28,term:dfk
+32,第二类微分形式,differential form of the second kind,25,31,term:dsk
+33,第三类微分形式,differential form of the third kind,25,31,term:dtk
+34,恰当微分形式,exact differential form,25,31,term:exact
+35,一般点,generic point,26,32,term:generic
+36,单点,simple point,26,32,term:simple
+37,仿射平面曲线,affine plane curve,29,35,term:affine-plane-curve
+38,完备非奇异模型,complete non-singular model,29,35,term:complete-model
+39,除子类群,group of divisor classes,29,35,term:class-group
+40,费马曲线,Fermat curve,31,37,term:fermat
+41,特征形式,eigenform,33,39,term:eigenform
+42,容许对,admissible pair,34,40,term:admissible
+43,库默尔扩张,Kummer extension,35,41,term:kummer-ext
+44,等价的,equivalent,36,42,term:equivpair
+45,k-有理点,k-rational point,40,46,term:rational-point
+46,黎曼面,Riemann surface,40,46,term:riemann-surface
+47,高斯球面,Gauss sphere,40,46,term:gauss-sphere
+48,亚纯函数,meromorphic function,42,48,term:meromorphic
+49,分歧拓扑覆盖,ramified topological covering,43,49,term:ram-cover
+50,正则的,regular,43,49,term:regular-disc
+51,欧拉示性数,Euler characteristic,44,50,term:euler-char
+52,亚纯微分,meromorphic differential,45,51,term:mero-diff
+53,全纯,holomorphic,45,51,term:holomorphic
+54,原函数,primitive,45,51,term:primitive
+55,同调,homologous,46,52,term:homologous
+56,周期群,group of periods,48,54,term:periodgroup
+57,向量周期,vector period,51,57,term:vector-period
+58,雅可比簇,Jacobian,52,58,term:jacobian
+59,非特殊的,non-special,56,62,term:nonspecial
+60,典范周期,canonical periods,58,64,term:canonical-periods
+61,周期矩阵,period matrix,60,66,term:periodmatrix
+62,庞特里亚金对偶,Pontrjagin duality,61,67,term:pontryagin
+63,欧拉贝塔函数,Euler beta function,64,70,term:euler-beta
+64,S-单位,S-unit,65,71,term:s-unit
+65,万有覆盖空间,universal covering space,65,71,term:universal-covering
+66,覆盖自同构,covering automorphism,65,71,term:deck
+67,对数符号,logarithm symbol,66,72,term:log-symbol
+68,周期格,period lattice,68,74,term:period-lattice
+69,格,lattice,74,80,term:lattice
+70,复环面,complex torus,74,80,term:complex-torus
+71,西塔函数,theta function,74,80,term:theta
+72,平凡的,trivial,74,80,term:trivial-theta
+73,埃尔米特形式,Hermitian form,75,81,term:hermitian
+74,等价,equivalent,76,82,term:equiv-theta
+75,归一化的,normalized,77,83,term:normalized-theta
+76,二次特征标,quadratic character,77,83,term:quadratic-character
+77,核,kernel,79,85,term:H-kernel
+78,零空间,null space,79,85,term:null-space
+79,黎曼形式,Riemann form,80,86,term:riemann-form
+80,非退化黎曼形式,non-degenerate Riemann form,80,86,term:nondegenerate-riemann
+81,普法夫式,pfaffian,80,86,term:pfaffian
+82,弗罗贝尼乌斯分解,Frobenius decomposition,81,87,term:frobenius-dec
+83,弗罗贝尼乌斯基,Frobenius basis,81,87,term:frobenius-basis
+84,相伴交错形式,associated alternating form,81,87,term:associated-alt
+85,型,type,81,87,term:theta-type
+86,非退化的,non-degenerate,81,87,term:nondeg-theta
+87,约化普法夫式,reduced pfaffian,85,91,term:reduced-pf
+88,阿贝尔函数,abelian function,86,92,term:abelian-function
+89,函数域,function field,86,92,term:torus-function-field
+90,线性系,linear system,86,92,term:linear-system
+91,线性等价,linearly equivalent,86,92,term:linearly-equivalent-theta
+92,退化子空间,degenerate subspace,87,93,term:degenerate-subspace
+93,平移,translation,89,95,term:translation-theta
+94,皮卡尔群,Picard group,91,97,term:picard
+95,代数等价,algebraically equivalent,91,97,term:alg-equiv
+96,初等因子,elementary divisors,91,97,term:elementary-divisors
+97,线性系诱导的映射,map induced by the linear system,92,98,term:induced-linear-system
+98,阿贝尔流形,abelian manifold,95,101,term:abelian-manifold
+99,魏尔斯特拉斯西格玛函数,Weierstrass sigma function,96,102,term:weierstrass-sigma
+100,魏尔斯特拉斯泽塔函数,Weierstrass zeta function,96,102,term:weierstrass-zeta
+101,魏尔斯特拉斯 ℘ 函数,Weierstrass ℘-function,96,102,term:weierstrass-p
+102,解析表示,analytic representation,98,104,term:analytic-rep
+103,有理表示,rational representation,99,105,term:rational-rep
+104,泰特群,Tate group,100,106,term:Tate
+105,p 进表示,p-adic representation,102,108,term:p-adic-rep
+106,子环面,subtorus,102,108,term:subtorus
+107,同源,isogeny,103,109,term:isogeny
+108,单的,simple,103,109,term:simple-torus
+109,庞加莱完全可约性定理,Poincaré’s complete reducibility theorem,104,110,term:poincare-reducibility
+110,阿贝尔簇,abelian variety,105,111,term:abelian-variety
+111,反对偶空间,antidual space,105,111,term:antidual
+112,反线性泛函,antifunctional,105,111,term:antifunctional
+113,对合,involution,107,113,term:involution
+114,伴随,adjoint,107,113,term:adjoint
+115,相伴特征标,associated character,108,114,term:associated-character
+116,极化,polarization,110,116,term:polarization
+117,黎曼关系式,Riemann relations,119,125,term:riemann-relations
+118,西格尔上半空间,Siegel upper half space,119,125,term:siegel-upper
+119,主极化,principal polarization,121,127,term:principal-polarization
+120,四元数代数,quaternion algebra,127,133,term:quaternion
+121,（约化）迹,(reduced) trace,127,133,term:reduced-trace
+122,（约化）范数,(reduced) norm,127,133,term:reduced-norm
+123,典范对合,canonical involution,128,134,term:canonical-involution
+124,不定的,indefinite,130,136,term:indefinite-quaternion
+125,序,order,131,137,term:order-quaternion
+126,左序,left order,131,137,term:left-order
+127,可公度的,commensurable,132,138,term:commensurable
+128,非退化向量,non-degenerate vector,132,138,term:nondeg-vector
+129,四元数型,quaternion type,132,138,term:quaternion-type
+130,ρ-容许的,ρ-admissible,134,140,term:rho-admissible
+131,相容,compatible,139,145,term:compatible-divisor
+132,单位分解,partition of unity,140,146,term:partition-unity

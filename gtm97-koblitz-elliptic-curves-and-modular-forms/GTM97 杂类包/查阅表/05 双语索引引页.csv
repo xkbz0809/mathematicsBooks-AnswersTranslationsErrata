@@ -1,0 +1,613 @@
+﻿词目序号,引页序号,原书索引页（逻辑页序）,字母,层级,完整中文词目,完整英文词目,原书引页,译本索引页,对应译页,区间终点译页,译本内定位标识
+1,1,245,A,0,加法法则,Addition law,7,328,8,,ix.add.7
+1,2,245,A,0,加法法则,Addition law,29–35,328,34,39,ix.add.29 / ix.add.35
+2,3,245,A,0,仿射簇,Affine variety,52,328,59,,ix.aff.52
+3,4,245,A,1,仿射簇 › 坐标环,Affine variety › coordinate ring,55,328,64,,q.II.1.14
+4,5,245,A,0,代数几何,Algebraic geometry,25–26,328,28,29,ix.ag.25 / ix.ag.26
+6,6,245,A,1,算法 › 同余数问题的算法,Algorithm › for the congruent number problem,4,328,4,,ix.algo.4
+6,7,245,A,1,算法 › 同余数问题的算法,Algorithm › for the congruent number problem,5,328,5,,q.I.1.2
+6,8,245,A,1,算法 › 同余数问题的算法,Algorithm › for the congruent number problem,222,328,278,,ix.algo.222
+7,9,245,A,1,算法 › 半算法,Algorithm › semi-algorithm,5,328,5,,q.I.1.2
+8,10,245,A,0,自守因子,Automorphy factor,148,328,184,,ix.auto.148
+8,11,245,A,0,自守因子,Automorphy factor,152,328,190,,ix.auto.152
+8,12,245,A,0,自守因子,Automorphy factor,153,328,190,,ix.auto.153
+8,13,245,A,0,自守因子,Automorphy factor,177–178,328,220,221,factor.IV.1 / ix.auto.178
+10,14,245,B,1,伯努利 › 伯努利数,Bernoulli › numbers,110,328,133,,ix.bern.110
+11,15,245,B,1,伯努利 › 伯努利多项式,Bernoulli › polynomials,54,328,63,,q.II.1.5
+12,16,245,B,0,贝祖定理,Bézout's theorem,32,328,36,,thm.I.Bezout
+13,17,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,3,328,3,,ix.bsd.3
+13,18,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,46,328,52,,ix.bsd.46
+13,19,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,90–93,328,109,112,bsd.II.6 / ix.bsd.93
+13,20,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,218,328,273,,ix.bsd.218
+13,21,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,221,328,278,,ix.bsd.221
+13,22,245,B,0,伯奇–斯温纳顿-戴尔猜想,Birch–Swinnerton-Dyer conjecture,222,328,278,,ix.bsd.222
+14,23,245,B,0,分支点,Branch points,21,328,24,,ix.brpt.21
+14,24,245,B,0,分支点,Branch points,25,328,28,,ix.brpt.25
+16,25,245,C,1,特征标 › 加法特征标,Character › additive,57,328,66,,ix.charadd.57
+16,26,245,C,1,特征标 › 加法特征标,Character › additive,62,328,72,,q.II.2.9
+17,27,245,C,1,特征标 › 导子,Character › conductor,67,328,79,,ix.cond.67
+18,28,245,C,1,特征标 › 狄利克雷特征标,Character › Dirichlet,62,328,73,,ix.charD.62
+18,29,245,C,1,特征标 › 狄利克雷特征标,Character › Dirichlet,75,328,89,,ix.charD.75
+19,30,245,C,1,特征标 › 群的特征标,Character › of a group,61,328,71,,q.II.2.2
+20,31,245,C,1,特征标 › 乘法特征标,Character › multiplicative,57,328,66,,ix.charm.57
+20,32,245,C,1,特征标 › 乘法特征标,Character › multiplicative,62,328,72,,ix.charm.62
+21,33,245,C,1,特征标 › 本原特征标,Character › primitive,62,328,73,,ix.charp.62
+22,34,245,C,1,特征标 › 二次特征标,Character › quadratic,82,328,98,,ix.charq.82
+22,35,245,C,1,特征标 › 二次特征标,Character › quadratic,176,328,219,,ix.charq.176
+22,36,245,C,1,特征标 › 二次特征标,Character › quadratic,187–188,328,234,235,quadratic.IV.2 / ix.charq.188
+22,37,245,C,1,特征标 › 二次特征标,Character › quadratic,191–192,328,239,239,ix.charq.191 / ix.charq.192
+23,38,245,C,1,特征标 › 平凡特征标,Character › trivial,57,328,67,,ix.chart.57
+24,39,245,C,0,类数,Class number,176,328,219,,ix.class.176
+24,40,245,C,0,类数,Class number,194,328,242,,ix.class.194
+24,41,245,C,0,类数,Class number,218,328,273,,ix.class.218
+25,42,245,C,1,类数 › 类数关系式,Class number › relations,194,328,242,,ix.classr.194
+26,43,245,C,0,纠错码,"Codes, error-correcting",vii,328,iv,,ix.codes.vii
+27,44,245,C,0,科茨,"Coates, J.",92,328,111,,ix.coat.92
+28,45,245,C,1,科茨 › 科茨–怀尔斯定理,"Coates, J. › Coates–Wiles theorem",92,328,111,,thm.II.6
+28,46,245,C,1,科茨 › 科茨–怀尔斯定理,"Coates, J. › Coates–Wiles theorem",96,328,117,,ix.cw.96
+28,47,245,C,1,科茨 › 科茨–怀尔斯定理,"Coates, J. › Coates–Wiles theorem",221,328,277,,fig.IV.1
+29,48,245,C,0,可公度子群,Commensurable subgroups,165,328,205,,commens.III.5
+30,49,245,C,0,复乘,Complex multiplication,42,328,49,,ix.cm.42
+30,50,245,C,0,复乘,Complex multiplication,50,328,57,,ix.cm.50
+30,51,245,C,0,复乘,Complex multiplication,92,328,111,,ix.cm.92
+30,52,245,C,0,复乘,Complex multiplication,124,328,151,,ix.cm.124
+30,53,245,C,0,复乘,Complex multiplication,143,328,176,,ix.cm.143
+30,54,245,C,0,复乘,Complex multiplication,222,328,278,,ix.cm.222
+32,55,245,C,1,导子 › 特征标的导子,Conductor › of a character,67,328,79,,ix.cond.67
+33,56,245,C,1,导子 › 椭圆曲线的导子,Conductor › of an elliptic curve,143,328,176,,ix.conde.143
+35,57,245,C,1,同余 › 同余子群,Congruence › subgroup,99–100,328,120,121,ix.cong.99 / ix.cong.100
+36,58,245,C,2,同余 › 同余子群 › 主同余子群,Congruence › subgroup › principal,99,328,120,,ix.princ.99
+37,59,245,C,1,同余 › 同余 ζ 函数,Congruence › zeta-function,51,328,59,,ix.congz.51
+37,60,245,C,1,同余 › 同余 ζ 函数,Congruence › zeta-function,52,328,60,,ix.congz.52
+38,61,245,C,2,同余 › 同余 ζ 函数 › 椭圆曲线的同余 ζ 函数,Congruence › zeta-function › of an elliptic curve,53,328,61,,ix.congze.53
+38,62,245,C,2,同余 › 同余 ζ 函数 › 椭圆曲线的同余 ζ 函数,Congruence › zeta-function › of an elliptic curve,59,328,69,,thm.II.2
+40,63,245,C,1,同余数及其问题 › 同余数,Congruent › number,1,328,1,,ix.cn.1
+40,64,245,C,1,同余数及其问题 › 同余数,Congruent › number,3,328,3,,ix.cn.3
+40,65,245,C,1,同余数及其问题 › 同余数,Congruent › number,5,328,5,,q.I.1.2
+40,66,245,C,1,同余数及其问题 › 同余数,Congruent › number,46,328,53,,prop.I.18
+40,67,245,C,1,同余数及其问题 › 同余数,Congruent › number,70,328,82,,ix.cn.70
+40,68,245,C,1,同余数及其问题 › 同余数,Congruent › number,92,328,112,,prop.II.12
+40,69,245,C,1,同余数及其问题 › 同余数,Congruent › number,221–222,328,277,278,criterion.IV.4 / ix.cn.222
+41,70,245,C,1,同余数及其问题 › 同余数问题,Congruent › number problem,1,328,1,,ix.cnp.1
+41,71,245,C,1,同余数及其问题 › 同余数问题,Congruent › number problem,2,328,2,,ix.cnp.2
+41,72,245,C,1,同余数及其问题 › 同余数问题,Congruent › number problem,4,328,4,,ix.cnp.4
+41,73,245,C,1,同余数及其问题 › 同余数问题,Congruent › number problem,221–222,328,277,278,fig.IV.1 / ix.cnp.222
+42,74,245,C,2,同余数及其问题 › 同余数问题 › 广义同余数问题,Congruent › number problem › generalized,8–9,328,10,10,q.I.2.3 / ix.gc.9
+42,75,245,C,2,同余数及其问题 › 同余数问题 › 广义同余数问题,Congruent › number problem › generalized,123–124,328,151,151,q.III.2.10 / ix.gc.124
+42,76,245,C,2,同余数及其问题 › 同余数问题 › 广义同余数问题,Congruent › number problem › generalized,223–224,328,279,280,h.I.2.3 / ix.gc.224
+43,77,245,C,0,坐标环,Coordinate ring,55,328,64,,q.II.1.14
+44,78,245,C,0,临界值,Critical value,90,328,109,,ix.critical.90
+44,79,245,C,0,临界值,Critical value,95–96,328,116,116,prop.II.13 / ix.critical.96
+44,80,245,C,0,临界值,Critical value,193,328,241,,ix.critical.193
+44,81,245,C,0,临界值,Critical value,215,328,269,,ix.critical.215
+44,82,245,C,0,临界值,Critical value,216,328,270,,ix.critical.216
+44,83,245,C,0,临界值,Critical value,217,328,271,,ix.critical.217
+45,84,245,C,0,密码学,Cryptography,vii,328,iv,,ix.crypto.vii
+46,85,245,C,0,尖点,Cusp,103,329,124,,ix.cusp.103
+46,86,245,C,0,尖点,Cusp,106,329,128,,ix.cusp.106
+46,87,245,C,0,尖点,Cusp,108,329,131,,q.III.1.16
+46,88,245,C,0,尖点,Cusp,126,329,153,,ix.cusp.126
+47,89,245,C,1,尖点 › 尖点条件,Cusp › condition,125–126,329,152,154,ix.ccond.125 / ix.ccond.126
+47,90,245,C,1,尖点 › 尖点条件,Cusp › condition,180–182,329,224,226,cusp.IV.1 / ix.ccond.182
+48,91,245,C,1,尖点 › 尖点形式,Cusp › form,108,329,132,,ix.cform.108
+48,92,245,C,1,尖点 › 尖点形式,Cusp › form,117–118,329,143,143,ix.cform.117 / ix.cform.118
+48,93,245,C,1,尖点 › 尖点形式,Cusp › form,125,329,152,,ix.cform.125
+48,94,245,C,1,尖点 › 尖点形式,Cusp › form,127,329,154,,ix.cform.127
+48,95,245,C,1,尖点 › 尖点形式,Cusp › form,155,329,193,,ix.cform.155
+48,96,245,C,1,尖点 › 尖点形式,Cusp › form,182,329,227,,def.IV.1
+49,97,246,C,1,尖点 › 非正则尖点,Cusp › irregular,144,329,177,,ix.irreg.144
+49,98,246,C,1,尖点 › 非正则尖点,Cusp › irregular,182,329,226,,reg.IV.1
+50,99,246,C,1,尖点 › 正则尖点,Cusp › regular,144,329,177,,ix.reg.144
+50,100,246,C,1,尖点 › 正则尖点,Cusp › regular,174,329,217,,err.E098
+50,101,246,C,1,尖点 › 正则尖点,Cusp › regular,182,329,226,,reg.IV.1
+51,102,246,C,0,分圆域,Cyclotomic fields,37,329,42,,ix.cyclo.37
+53,103,246,D,1,戴德金 › η 函数,Dedekind › eta-function,78,329,93,,q.II.4.7
+53,104,246,D,1,戴德金 › η 函数,Dedekind › eta-function,121,329,147,,ix.eta.121
+53,105,246,D,1,戴德金 › η 函数,Dedekind › eta-function,122,329,148,,prop.III.15
+54,106,246,D,1,戴德金 › ζ 函数,Dedekind › zeta-function,56,329,65,,ix.dz.56
+54,107,246,D,1,戴德金 › ζ 函数,Dedekind › zeta-function,88,329,105,,ix.dz.88
+54,108,246,D,1,戴德金 › ζ 函数,Dedekind › zeta-function,89,329,107,,ix.dz.89
+55,109,246,D,0,德利涅,"Deligne, P.",53,329,61,,ix.del.53
+55,110,246,D,0,德利涅,"Deligne, P.",122,329,148,,ix.del.122
+55,111,246,D,0,德利涅,"Deligne, P.",164,329,204,,ix.del.164
+56,112,246,D,0,Δ(z),,111–112,329,135,136,delta.III.2 / ix.delta.112
+56,113,246,D,0,Δ(z),,122,329,148,,prop.III.15
+56,114,246,D,0,Δ(z),,164,329,204,,ix.delta.164
+57,115,246,D,0,对角超曲面,Diagonal hypersurface,56,329,65,,ix.diag.56
+58,116,246,D,0,迹对偶分式理想（按原书释义）,Different,89,329,107,,ix.diff.89
+59,117,246,D,0,二重对数,Dilogarithm,76,329,90,,ix.dilog.76
+59,118,246,D,0,二重对数,Dilogarithm,78,329,92,,ix.dilog.78
+60,119,246,D,0,丢番图,Diophantus,1,329,1,,ix.diop.1
+62,120,246,D,1,狄利克雷 › L 级数,Dirichlet › L-series,75,329,89,,ix.dirL.75
+62,121,246,D,1,狄利克雷 › L 级数,Dirichlet › L-series,188,329,235,,prop.IV.5
+62,122,246,D,1,狄利克雷 › L 级数,Dirichlet › L-series,190,329,237,,ix.dirL.190
+62,123,246,D,1,狄利克雷 › L 级数,Dirichlet › L-series,193,329,241,,prop.IV.6
+63,124,246,D,1,狄利克雷 › 狄利克雷级数,Dirichlet › series,80,329,95,,ix.dir.80
+63,125,246,D,1,狄利克雷 › 狄利克雷级数,Dirichlet › series,141,329,173,,ix.dir.141
+64,126,246,D,2,狄利克雷 › 狄利克雷级数 › 与模形式,Dirichlet › series › and modular forms,140–143,329,172,176,ix.dirM.140 / ix.dirM.143
+65,127,246,D,1,狄利克雷 › 等差数列素数定理,Dirichlet › theorem on primes in arithmetic progressions,45,329,52,,ix.dirT.45
+65,128,246,D,1,狄利克雷 › 等差数列素数定理,Dirichlet › theorem on primes in arithmetic progressions,142,329,175,,ix.dirT.142
+67,129,246,D,1,判别式 › 判别式模形式,Discriminant › modular form,111–112,329,135,136,delta.III.2 / ix.delta.112
+67,130,246,D,1,判别式 › 判别式模形式,Discriminant › modular form,122,329,148,,prop.III.15
+67,131,246,D,1,判别式 › 判别式模形式,Discriminant › modular form,164,329,204,,ix.delta.164
+68,132,246,D,1,判别式 › 多项式的判别式,Discriminant › of a polynomial,26,329,29,,q.I.6.2
+69,133,246,D,0,双陪集,Double coset,165,329,205,,double.III.5
+69,134,246,D,0,双陪集,Double coset,204,329,255,,ix.dcos.204
+70,135,246,D,0,双周期,Doubly periodic,14,329,16,,ix.dper.14
+72,136,246,E,1,特征形式 › 赫克算子的特征形式,Eigenforms › for Hecke operators,163,329,203,,eigen.III.5
+72,137,246,E,1,特征形式 › 赫克算子的特征形式,Eigenforms › for Hecke operators,173–174,329,215,216,prop.III.51 / ix.eig.174
+72,138,246,E,1,特征形式 › 赫克算子的特征形式,Eigenforms › for Hecke operators,201,329,251,,ix.eig.201
+73,139,246,E,2,特征形式 › 赫克算子的特征形式 › 欧拉乘积,Eigenforms › for Hecke operators › Euler product,163,329,203,,ix.eige.163
+74,140,246,E,2,特征形式 › 赫克算子的特征形式 › 半整数权,Eigenforms › for Hecke operators › half integer weight,210–211,329,263,263,prop.IV.14 / ix.eigh.211
+74,141,246,E,2,特征形式 › 赫克算子的特征形式 › 半整数权,Eigenforms › for Hecke operators › half integer weight,214,329,268,,ix.eigh.214
+75,142,246,E,2,特征形式 › 赫克算子的特征形式 › 归一化,Eigenforms › for Hecke operators › normalized,163,329,203,,ix.eign.163
+76,143,246,E,1,特征形式 › M₂(Γ₀(4)) 上对合的特征形式,Eigenforms › for the involution,146,329,181,,ix.eigi.146
+77,144,246,E,0,艾森斯坦,"Eisenstein, F.",177,329,220,,ix.eisen.177
+78,145,246,E,0,艾森斯坦级数,Eisenstein series,109–110,329,132,133,eisen.III.2 / prop.III.6
+78,146,246,E,0,艾森斯坦级数,Eisenstein series,123,329,149,,q.III.2.3
+78,147,246,E,0,艾森斯坦级数,Eisenstein series,154,329,192,,ix.es.154
+78,148,246,E,0,艾森斯坦级数,Eisenstein series,164,329,203,,ix.es.164
+78,149,246,E,0,艾森斯坦级数,Eisenstein series,174,329,216,,ix.es.174
+78,150,246,E,0,艾森斯坦级数,Eisenstein series,185,329,231,,ix.es.185
+79,151,246,E,1,艾森斯坦级数 › 半整数权,Eisenstein series › of half integer weight,186–188,329,232,235,eisen.IV.2 / prop.IV.5
+79,152,246,E,1,艾森斯坦级数 › 半整数权,Eisenstein series › of half integer weight,193,329,241,,prop.IV.6
+80,153,246,E,2,艾森斯坦级数 › 半整数权 › 欧拉乘积,Eisenstein series › of half integer weight › Euler product,199–201,329,248,250,prop.IV.8 / ix.eshe.201
+81,154,246,E,1,艾森斯坦级数 › N 级,Eisenstein series › of level N,131–134,329,160,164,eisen.III.3 / prop.III.23
+82,155,246,E,1,艾森斯坦级数 › 相应的 L 函数,Eisenstein series › L-function,146,329,181,,q.III.3.16
+83,156,246,E,1,艾森斯坦级数 › 归一化,Eisenstein series › normalized,111,329,134,,ix.esnorm.111
+83,157,246,E,1,艾森斯坦级数 › 归一化,Eisenstein series › normalized,122,329,149,,q.III.2.1
+84,158,246,E,0,初等因子定理,Elementary divisor theorem,202,329,253,,ix.ediv.202
+86,159,246,E,1,椭圆 › 椭圆曲线,Elliptic › curve,9,329,10,,ix.ec.9
+86,160,246,E,1,椭圆 › 椭圆曲线,Elliptic › curve,11,329,12,,ix.ec.11
+87,161,246,E,2,椭圆 › 椭圆曲线 › 加法法则,Elliptic › curve › addition law,7,329,8,,ix.add.7
+87,162,246,E,2,椭圆 › 椭圆曲线 › 加法法则,Elliptic › curve › addition law,29–35,329,34,39,ix.add.29 / ix.add.35
+88,163,246,E,2,椭圆 › 椭圆曲线 › 加法退化,Elliptic › curve › additive degeneracy,36,329,41,,q.I.7.10
+89,164,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,42,329,49,,ix.cm.42
+89,165,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,50,329,57,,ix.cm.50
+89,166,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,92,329,111,,ix.cm.92
+89,167,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,124,329,151,,ix.cm.124
+89,168,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,143,329,176,,ix.cm.143
+89,169,246,E,2,椭圆 › 椭圆曲线 › 复乘,Elliptic › curve › complex multiplication,222,329,278,,ix.cm.222
+90,170,246,E,2,椭圆 › 椭圆曲线 › 有限域上的椭圆曲线,Elliptic › curve › over finite fields,40–41,329,45,46,ix.ecf.40 / ix.ecf.41
+90,171,246,E,2,椭圆 › 椭圆曲线 › 有限域上的椭圆曲线,Elliptic › curve › over finite fields,43,329,49,,ix.ecf.43
+91,172,246,E,2,椭圆 › 椭圆曲线 › 拐点,Elliptic › curve › inflection points,13,329,15,,q.I.3.7
+91,173,246,E,2,椭圆 › 椭圆曲线 › 拐点,Elliptic › curve › inflection points,35,329,40,,ix.inflect.35
+91,174,246,E,2,椭圆 › 椭圆曲线 › 拐点,Elliptic › curve › inflection points,41,329,46,,ix.inflect.41
+92,175,246,E,2,椭圆 › 椭圆曲线 › 勒让德形,Elliptic › curve › Legendre form,224,329,282,,ix.legform.224
+93,176,246,E,2,椭圆 › 椭圆曲线 › 乘法退化,Elliptic › curve › multiplicative degeneracy,36,329,41,,q.I.7.11
+94,177,246,E,2,椭圆 › 椭圆曲线 › N 阶点,Elliptic › curve › points of order N,21,329,23,,ix.npt.21
+94,178,246,E,2,椭圆 › 椭圆曲线 › N 阶点,Elliptic › curve › points of order N,36,329,42,,ix.npt.36
+94,179,246,E,2,椭圆 › 椭圆曲线 › N 阶点,Elliptic › curve › points of order N,38–40,329,43,45,ix.npt.38 / prop.I.15
+95,180,246,E,2,椭圆 › 椭圆曲线 › 秩,Elliptic › curve › rank,44,329,50,,ix.rank.44
+95,181,246,E,2,椭圆 › 椭圆曲线 › 秩,Elliptic › curve › rank,46,329,53,,prop.I.18
+95,182,246,E,2,椭圆 › 椭圆曲线 › 秩,Elliptic › curve › rank,51,329,59,,ix.rank.51
+95,183,246,E,2,椭圆 › 椭圆曲线 › 秩,Elliptic › curve › rank,91,329,110,,ix.rank.91
+96,184,246,E,2,椭圆 › 椭圆曲线 › 挠子群,Elliptic › curve › torsion subgroup,36,329,42,,ix.tors.36
+96,185,246,E,2,椭圆 › 椭圆曲线 › 挠子群,Elliptic › curve › torsion subgroup,43–44,329,50,50,ix.tors.43 / prop.I.17
+96,186,246,E,2,椭圆 › 椭圆曲线 › 挠子群,Elliptic › curve › torsion subgroup,49–50,329,57,57,q.I.9.7 / ix.tors.50
+97,187,246,E,2,椭圆 › 椭圆曲线 › 魏尔斯特拉斯标准形,Elliptic › curve › Weierstrass form,24,329,26,,ix.weierform.24
+97,188,246,E,2,椭圆 › 椭圆曲线 › 魏尔斯特拉斯标准形,Elliptic › curve › Weierstrass form,26,329,29,,ix.weierform.26
+97,189,246,E,2,椭圆 › 椭圆曲线 › 魏尔斯特拉斯标准形,Elliptic › curve › Weierstrass form,33,329,38,,ix.weierform.33
+97,190,246,E,2,椭圆 › 椭圆曲线 › 魏尔斯特拉斯标准形,Elliptic › curve › Weierstrass form,120,329,146,,prop.III.13
+98,191,246,E,1,椭圆 › 椭圆函数,Elliptic › functions,14–16,329,16,18,ix.ef.14 / prop.I.5
+98,192,246,E,1,椭圆 › 椭圆函数,Elliptic › functions,18,329,20,,prop.I.8
+98,193,246,E,1,椭圆 › 椭圆函数,Elliptic › functions,25,329,28,,ix.ef.25
+99,194,246,E,1,椭圆 › 椭圆积分,Elliptic › integrals,27–29,329,31,33,q.I.6.11 / ix.ei.29
+99,195,246,E,1,椭圆 › 椭圆积分,Elliptic › integrals,217,329,271,,period.IV.4
+100,196,246,E,1,椭圆 › 椭圆点,Elliptic › point,102,329,123,,ix.ep.102
+100,197,246,E,1,椭圆 › 椭圆点,Elliptic › point,146,329,181,,ix.ep.146
+101,198,246,E,0,η(z),,78,330,93,,q.II.4.7
+101,199,246,E,0,η(z),,121,330,147,,ix.eta.121
+101,200,246,E,0,η(z),,122,330,148,,prop.III.15
+102,201,246,E,0,欧几里得,Euclid,1,330,1,,ix.eucl.1
+103,202,246,F,0,整数分解,Factoring integers,vii,330,iv,,ix.factor.vii
+104,203,246,F,0,费马,Fermat,2,330,2,,ix.fer.2
+104,204,246,F,0,费马,Fermat,96,330,117,,ix.fer.96
+105,205,246,F,1,费马 › 费马曲线,Fermat › curve,56,330,66,,ix.ferc.56
+106,206,246,F,1,费马 › 费马大定理,Fermat › last theorem,2,330,2,,ix.ferlast.2
+106,207,246,F,1,费马 › 费马大定理,Fermat › last theorem,5,330,5,,ix.ferlast.5
+106,208,246,F,1,费马 › 费马大定理,Fermat › last theorem,144,330,176,,ix.ferlast.144
+108,209,246,F,1,域 › 分圆域,Fields › cyclotomic,37,330,42,,ix.cyclo.37
+109,210,246,F,1,域 › 等分点域,Fields › of division points,37,330,43,,prop.I.14
+110,211,246,F,1,域 › 有限域,Fields › finite,40,330,45,,ix.finite.40
+111,212,246,F,0,傅里叶变换,Fourier transform,71,330,84,,ix.fourier.71
+111,213,246,F,0,傅里叶变换,Fourier transform,83,330,99,,ix.fourier.83
+112,214,246,F,1,傅里叶变换 › 有限群上的傅里叶变换,Fourier transform › for a finite group,76,330,89,,ix.fourierg.76
+113,215,246,F,0,分式线性变换,Fractional linear transformation,98,330,119,,ix.frac.98
+113,216,246,F,0,分式线性变换,Fractional linear transformation,102,330,124,,prop.III.4
+114,217,246,F,0,弗雷,"Frey, G.",144,330,176,,ix.frey.144
+116,218,246,F,1,函数方程 › 戴德金 η 函数,Functional equation › Dedekind eta-function,78,330,93,,q.II.4.7
+116,219,246,F,1,函数方程 › 戴德金 η 函数,Functional equation › Dedekind eta-function,121,330,147,,prop.III.14
+117,220,246,F,1,函数方程 › 戴德金 ζ 函数,Functional equation › Dedekind zeta-function,88,330,105,,ix.fedz.88
+117,221,246,F,1,函数方程 › 戴德金 ζ 函数,Functional equation › Dedekind zeta-function,89,330,107,,ix.fedz.89
+118,222,246,F,1,函数方程 › 狄利克雷 L 级数,Functional equation › Dirichlet L-series,77–78,330,91,92,ix.fedir.77 / ix.fedir.78
+119,223,246,F,1,函数方程 › 哈塞–韦伊 L 级数,Functional equation › Hasse–Weil L-series,81,330,96,,ix.fehw.81
+119,224,246,F,1,函数方程 › 哈塞–韦伊 L 级数,Functional equation › Hasse–Weil L-series,84,330,100,,thm.II.5
+119,225,246,F,1,函数方程 › 哈塞–韦伊 L 级数,Functional equation › Hasse–Weil L-series,90,330,109,,ix.fehw.90
+119,226,246,F,1,函数方程 › 哈塞–韦伊 L 级数,Functional equation › Hasse–Weil L-series,91,330,109,,ix.fehw.91
+120,227,246,F,1,函数方程 › 模形式的 L 级数,Functional equation › L-series of modular forms,140–143,330,172,175,ix.fem.140 / ix.fem.143
+120,228,246,F,1,函数方程 › 模形式的 L 级数,Functional equation › L-series of modular forms,216,330,270,,ix.fem.216
+121,229,246,F,1,函数方程 › 黎曼 ζ 函数,Functional equation › Riemann zeta-function,73–74,330,87,88,thm.II.4 / ix.ferz.74
+122,230,246,F,1,函数方程 › θ 函数,Functional equation › theta-functions,73,330,86,,prop.II.7
+122,231,246,F,1,函数方程 › θ 函数,Functional equation › theta-functions,76–78,330,90,93,ix.feth.76 / ix.feth.78
+122,232,246,F,1,函数方程 › θ 函数,Functional equation › theta-functions,85,330,101,,ix.feth.85
+122,233,246,F,1,函数方程 › θ 函数,Functional equation › theta-functions,88–89,330,105,107,ix.feth.88 / ix.feth.89
+122,234,246,F,1,函数方程 › θ 函数,Functional equation › theta-functions,124,330,152,,ix.feth.124
+124,235,246,F,1,基本区域 › 基本域,Fundamental › domain,100,330,121,,ix.fund.100
+124,236,246,F,1,基本区域 › 基本域,Fundamental › domain,103,330,124,,ix.fund.103
+124,237,246,F,1,基本区域 › 基本域,Fundamental › domain,105–107,330,127,130,ix.fund.105 / q.III.1.9
+124,238,246,F,1,基本区域 › 基本域,Fundamental › domain,146,330,181,,q.III.3.17
+124,239,246,F,1,基本区域 › 基本域,Fundamental › domain,231–232,330,297,298,fig.A.1 / fig.A.2
+125,240,246,F,1,基本区域 › 基本平行四边形,Fundamental › parallelogram,14,330,16,,ix.fpara.14
+126,241,246,G,0,𝔊(λ),,107,330,130,,ix.gla.107
+126,242,246,G,0,𝔊(λ),,142,330,174,,ix.gla.142
+126,243,246,G,0,𝔊(λ),,148,330,184,,ix.gla.148
+127,244,246,G,0,伽罗瓦群在等分点上的作用,Galois action on division points,37–38,330,43,43,prop.I.14 / ix.gal.38
+127,245,246,G,0,伽罗瓦群在等分点上的作用,Galois action on division points,42,330,47,,q.I.8.4
+127,246,246,G,0,伽罗瓦群在等分点上的作用,Galois action on division points,50,330,57,,ix.gal.50
+128,247,246,G,0,伽马函数,Gamma-function,70–71,330,83,83,ix.gamma.70 / ix.gamma.71
+130,248,246,G,1,高斯 › 高斯引理（二次剩余）,Gauss › lemma on quadratic residues,136,330,167,,ix.gl.136
+131,249,246,G,1,高斯 › 高斯和,Gauss › sums,56,330,66,,gauss.II.2
+131,250,246,G,1,高斯 › 高斯和,Gauss › sums,62,330,72,,q.II.2.9
+131,251,246,G,1,高斯 › 高斯和,Gauss › sums,67–68,330,80,80,ix.gs.67 / prop.II.4
+131,252,246,G,1,高斯 › 高斯和,Gauss › sums,188,330,235,,ix.gs.188
+132,253,246,G,0,高斯整数,Gaussian integers,14,330,15,,ix.gaussi.14
+132,254,246,G,0,高斯整数,Gaussian integers,41,330,47,,ix.gaussi.41
+132,255,246,G,0,高斯整数,Gaussian integers,42,330,48,,q.I.8.8
+132,256,246,G,0,高斯整数,Gaussian integers,65,330,77,,ix.gaussi.65
+132,257,246,G,0,高斯整数,Gaussian integers,165,330,205,,ix.gaussi.165
+133,258,246,G,0,一般线性群,General linear group,38,330,43,,ix.glg.38
+133,259,246,G,0,一般线性群,General linear group,98,330,119,,ix.glg.98
+134,260,246,G,0,亏格,Genus,53–54,330,61,62,ix.genus.53 / fig.II.1
+135,261,246,G,0,戈德菲尔德,"Goldfeld, D.",91–92,330,111,111,ix.gold.91 / ix.gold.92
+136,262,246,G,0,好约化,Good reduction,43,330,49,,ix.good.43
+136,263,246,G,0,好约化,Good reduction,90,330,108,,ix.good.90
+137,264,246,G,0,格拉斯曼簇,Grassmannian,55,330,64,,q.II.1.12
+138,265,246,G,0,格林伯格,"Greenberg, R.",222,330,278,,ix.green.222
+139,266,246,G,0,格罗斯,"Gross, B. H.",93,330,112,,ix.gross.93
+139,267,246,G,0,格罗斯,"Gross, B. H.",222,330,278,,ix.gross.222
+140,268,246,H,0,哈代,"Hardy, G. H.",177,330,220,,ix.hardy.177
+141,269,246,H,0,哈塞–达文波特关系,Hasse–Davenport relation,60,330,70,,ix.hd.60
+141,270,246,H,0,哈塞–达文波特关系,Hasse–Davenport relation,62–63,330,73,74,ix.hd.62 / q.II.2.17
+141,271,246,H,0,哈塞–达文波特关系,Hasse–Davenport relation,70,330,82,,ix.hd.70
+142,272,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,3,330,3,,ix.hw.3
+142,273,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,61,330,71,,ix.hw.61
+142,274,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,64,330,76,,ix.hw.64
+142,275,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,75,330,89,,ix.hw.75
+142,276,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,79,330,94,,ix.hw.79
+142,277,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,81,330,96,,ix.hw.81
+142,278,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,84,330,100,,thm.II.5
+142,279,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,90,330,109,,ix.hw.90
+142,280,247,H,0,哈塞–韦伊 L 函数,Hasse–Weil L-function,141,330,173,,ix.hw.141
+143,281,247,H,1,哈塞–韦伊 L 函数 › 与模形式,Hasse–Weil L-function › and modular forms,143,330,175,,ix.hwm.143
+144,282,247,H,0,赫克,"Hecke, E.",88,330,105,,ix.hecke.88
+144,283,247,H,0,赫克,"Hecke, E.",141,330,174,,ix.hecke.141
+144,284,247,H,0,赫克,"Hecke, E.",142,330,174,,ix.hecke.142
+145,285,247,H,1,赫克 › 赫克特征标,"Hecke, E. › character",81,330,96,,ix.hc.81
+146,286,247,H,1,赫克 › 赫克 L 级数,"Hecke, E. › L-series",81,330,96,,ix.hl.81
+147,287,247,H,1,赫克 › 赫克算子,"Hecke, E. › operators",155,330,193,,hecke.III.5
+147,288,247,H,1,赫克 › 赫克算子,"Hecke, E. › operators",156,330,194,,prop.III.32
+147,289,247,H,1,赫克 › 赫克算子,"Hecke, E. › operators",158,330,197,,ix.ho.158
+147,290,247,H,1,赫克 › 赫克算子,"Hecke, E. › operators",167,330,207,,prop.III.43
+147,291,247,H,1,赫克 › 赫克算子,"Hecke, E. › operators",202,330,252,,ix.ho.202
+148,292,247,H,2,赫克 › 赫克算子 › 赫克算子代数,"Hecke, E. › operators › algebra",157,330,196,,ix.ha.157
+148,293,247,H,2,赫克 › 赫克算子 › 赫克算子代数,"Hecke, E. › operators › algebra",210,330,262,,ix.ha.210
+149,294,247,H,2,赫克 › 赫克算子 › 欧拉乘积,"Hecke, E. › operators › Euler product",158,330,196,,ix.he.158
+149,295,247,H,2,赫克 › 赫克算子 › 欧拉乘积,"Hecke, E. › operators › Euler product",160,330,200,,prop.III.36
+150,296,247,H,2,赫克 › 赫克算子 › 半整数权,"Hecke, E. › operators › in half integer weight",168,330,209,,ix.hh.168
+150,297,247,H,2,赫克 › 赫克算子 › 半整数权,"Hecke, E. › operators › in half integer weight",201,330,251,,ix.hh.201
+150,298,247,H,2,赫克 › 赫克算子 › 半整数权,"Hecke, E. › operators › in half integer weight",206–207,330,257,259,ix.hh.206 / prop.IV.13
+150,299,247,H,2,赫克 › 赫克算子 › 半整数权,"Hecke, E. › operators › in half integer weight",210,330,262,,ix.hh.210
+151,300,247,H,2,赫克 › 赫克算子 › 厄米性,"Hecke, E. › operators › Hermitian",168,331,209,,ix.hher.168
+151,301,247,H,2,赫克 › 赫克算子 › 厄米性,"Hecke, E. › operators › Hermitian",172,331,215,,prop.III.50
+152,302,247,H,2,赫克 › 赫克算子 › 对 q 展开的作用,"Hecke, E. › operators › on q-expansions",161,331,200,,prop.III.37
+152,303,247,H,2,赫克 › 赫克算子 › 对 q 展开的作用,"Hecke, E. › operators › on q-expansions",163,331,202,,prop.III.39
+152,304,247,H,2,赫克 › 赫克算子 › 对 q 展开的作用,"Hecke, E. › operators › on q-expansions",207,331,259,,prop.IV.13
+153,305,247,H,2,赫克 › 赫克算子 › 迹,"Hecke, E. › operators › trace",175,331,218,,ix.htr.175
+154,306,247,H,2,赫克 › 赫克算子 › 用双陪集定义,"Hecke, E. › operators › via double cosets",167,331,207,,defT.III.5
+154,307,247,H,2,赫克 › 赫克算子 › 用双陪集定义,"Hecke, E. › operators › via double cosets",168,331,209,,ix.hdc.168
+154,308,247,H,2,赫克 › 赫克算子 › 用双陪集定义,"Hecke, E. › operators › via double cosets",202,331,252,,ix.hdc.202
+155,309,247,H,0,黑格纳,"Heegner, K.",93,331,112,,ix.heeg.93
+156,310,247,H,0,齐次多项式,Homogeneous polynomial,10,331,11,,ix.hom.10
+156,311,247,H,0,齐次多项式,Homogeneous polynomial,12,331,13,,q.I.3.1
+156,312,247,H,0,齐次多项式,Homogeneous polynomial,52,331,60,,ix.hom.52
+157,313,247,H,0,赫尔维茨,"Hurwitz, A.",194,331,242,,ix.hur.194
+158,314,247,H,0,超几何级数,Hypergeometric series,29,331,33,,ix.hyp.29
+159,315,247,I,0,非正则尖点,Irregular cusp,144,331,177,,ix.irreg.144
+159,316,247,I,0,非正则尖点,Irregular cusp,182,331,226,,reg.IV.1
+160,317,247,I,0,稳定子群,Isotropy subgroup,102,331,123,,ix.iso.102
+161,318,247,J,0,雅可比,"Jacobi, K.",112,331,136,,ix.jac.112
+162,319,247,J,1,雅可比 › 雅可比形式,"Jacobi, K. › forms",194,331,242,,ix.jf.194
+163,320,247,J,1,雅可比 › 雅可比和,"Jacobi, K. › sums",56,331,65,,ix.js.56
+163,321,247,J,1,雅可比 › 雅可比和,"Jacobi, K. › sums",57,331,66,,jacobi.II.2
+163,322,247,J,1,雅可比 › 雅可比和,"Jacobi, K. › sums",61,331,71,,q.II.2.1
+164,323,247,J,1,雅可比 › 雅可比三重积公式,"Jacobi, K. › triple product",219,331,274,,ix.jt.219
+165,324,247,J,0,j 不变量,j-invariant,105,331,126,,ix.jinv.105
+165,325,247,J,0,j 不变量,j-invariant,119–120,331,144,145,j.III.2 / ix.jinv.120
+165,326,247,J,0,j 不变量,j-invariant,123–124,331,151,151,q.III.2.10 / ix.jinv.124
+166,327,247,K,0,科嫩,"Kohnen, W.",214,331,268,,ix.koh.214
+167,328,247,K,1,科嫩 › 加空间,"Kohnen, W. › plus-subspace",213–214,331,267,268,plus.IV.4 / ix.plus.214
+168,329,247,K,1,科嫩 › 科嫩–志村同构,"Kohnen, W. › Kohnen–Shimura isomorphism",201,331,251,,ix.ks.201
+168,330,247,K,1,科嫩 › 科嫩–志村同构,"Kohnen, W. › Kohnen–Shimura isomorphism",213–216,331,267,270,ix.ks.213 / ix.ks.216
+169,331,247,K,1,科嫩 › 科嫩–扎吉尔定理,"Kohnen, W. › Kohnen–Zagier theorem",216,331,270,,kz.IV.4
+170,332,247,K,0,科利瓦金,"Kolyvagin, V. A.",222,331,278,,ix.kol.222
+171,333,247,K,0,克罗内克,"Kronecker, L.",194,331,242,,ix.kr.194
+172,334,247,L,0,格,Lattice,14,331,15,,ix.lat.14
+172,335,247,L,0,格,Lattice,21,331,23,,q.I.5.1
+172,336,247,L,0,格,Lattice,89,331,107,,ix.lat.89
+172,337,247,L,0,格,Lattice,153,331,191,,ix.lat.153
+173,338,247,L,1,格 › 对偶格,Lattice › dual,89,331,107,,ix.ld.89
+175,339,247,L,1,勒让德 › 椭圆曲线的勒让德形,Legendre › form of elliptic curve,224,331,282,,ix.legform.224
+176,340,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,60,331,71,,ix.leg.60
+176,341,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,65,331,77,,ix.leg.65
+176,342,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,82,331,98,,ix.leg.82
+176,343,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,136,331,167,,prop.III.27
+176,344,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,147,331,183,,symbol.III.4
+176,345,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,178,331,222,,ix.leg.178
+176,346,247,L,1,勒让德 › 勒让德符号,Legendre › symbol,187–188,331,234,234,ix.leg.187 / ix.leg.188
+177,347,247,L,0,伦斯特拉,"Lenstra, H. W., Jr.",vii,331,iv,,ix.len.vii
+178,348,247,L,0,级,Level,99,331,120,,ix.level.99
+180,349,247,L,1,L 函数 › 狄利克雷 L 函数,L-function › Dirichlet,75,331,89,,ix.dirL.75
+180,350,247,L,1,L 函数 › 狄利克雷 L 函数,L-function › Dirichlet,77–78,331,91,92,q.II.4.4 / ix.dirL.78
+180,351,247,L,1,L 函数 › 狄利克雷 L 函数,L-function › Dirichlet,188,331,235,,prop.IV.5
+180,352,247,L,1,L 函数 › 狄利克雷 L 函数,L-function › Dirichlet,190,331,237,,ix.dirL.190
+180,353,247,L,1,L 函数 › 狄利克雷 L 函数,L-function › Dirichlet,193,331,241,,prop.IV.6
+181,354,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,3,331,3,,ix.hw.3
+181,355,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,61,331,71,,ix.hw.61
+181,356,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,64,331,76,,ix.hw.64
+181,357,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,75,331,89,,ix.hw.75
+181,358,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,79,331,94,,ix.hw.79
+181,359,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,81,331,96,,ix.hw.81
+181,360,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,84,331,100,,thm.II.5
+181,361,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,90,331,109,,ix.hw.90
+181,362,247,L,1,L 函数 › 哈塞–韦伊 L 函数,L-function › Hasse–Weil,141,331,173,,ix.hw.141
+182,363,247,L,1,L 函数 › 模形式的 L 函数,L-function › of a modular form,140–143,331,172,175,ix.fem.140 / ix.fem.143
+182,364,247,L,1,L 函数 › 模形式的 L 函数,L-function › of a modular form,216,331,270,,ix.fem.216
+184,365,247,L,1,线性群 › 一般线性群,Linear group › general,38,331,43,,ix.glg.38
+184,366,247,L,1,线性群 › 一般线性群,Linear group › general,98,331,119,,ix.glg.98
+185,367,247,L,1,线性群 › 特殊线性群,Linear group › special,98,331,119,,ix.slg.98
+186,368,247,L,0,无穷远直线,Line at infinity,11,331,11,,ix.linf.11
+187,369,247,L,0,刘维尔定理,Liouville's theorem,15,331,17,,ix.liou.15
+188,370,247,M,0,梅林变换,Mellin transform,71,331,84,,ix.mel.71
+188,371,247,M,0,梅林变换,Mellin transform,84,331,100,,ix.mel.84
+188,372,247,M,0,梅林变换,Mellin transform,85,331,101,,ix.mel.85
+188,373,247,M,0,梅林变换,Mellin transform,139,331,171,,mellin.III.3
+189,374,247,M,1,梅林变换 › 逆变换,Mellin transform › inverse,142,331,174,,ix.melinv.142
+190,375,247,M,0,莫比乌斯函数,Möbius function,188,331,235,,ix.mob.188
+192,376,247,M,1,模 › 模曲线,Modular › curve,91,331,109,,ix.mcurve.91
+193,377,247,M,1,模 › 模形式,Modular › form,97,331,117,,ix.mf.97
+193,378,247,M,1,模 › 模形式,Modular › form,108–109,331,132,132,ix.mf.108 / ix.mf.109
+193,379,247,M,1,模 › 模形式,Modular › form,117–118,331,143,144,prop.III.9 / prop.III.10
+193,380,247,M,1,模 › 模形式,Modular › form,125,331,152,,ix.mf.125
+193,381,247,M,1,模 › 模形式,Modular › form,127,331,154,,ix.mf.127
+193,382,247,M,1,模 › 模形式,Modular › form,155,331,193,,ix.mf.155
+194,383,247,M,2,模 › 模形式 › 带特征标,Modular › form › with character,127,331,155,,char.III.3
+194,384,247,M,2,模 › 模形式 › 带特征标,Modular › form › with character,136–139,331,167,170,ix.mfc.136 / ix.mfc.139
+194,385,247,M,2,模 › 模形式 › 带特征标,Modular › form › with character,183,331,227,,ix.mfc.183
+195,386,247,M,2,模 › 模形式 › 与狄利克雷级数,Modular › form › and Dirichlet series,140–143,331,172,176,ix.dirM.140 / ix.dirM.143
+196,387,247,M,2,模 › 模形式 › 欧拉乘积,Modular › form › Euler product,163,331,203,,ix.eige.163
+197,388,247,M,2,模 › 模形式 › 半整数权,Modular › form › of half integer weight,3,331,3,,ix.mfh.3
+197,389,247,M,2,模 › 模形式 › 半整数权,Modular › form › of half integer weight,176,331,219,,ix.mfh.176
+197,390,247,M,2,模 › 模形式 › 半整数权,Modular › form › of half integer weight,178,331,222,,ix.mfh.178
+197,391,247,M,2,模 › 模形式 › 半整数权,Modular › form › of half integer weight,182,331,227,,def.IV.1
+198,392,247,M,2,模 › 模形式 › 1 权,Modular › form › weight one,165,332,205,,ix.one.165
+199,393,247,M,1,模 › 模函数,Modular › function,108,332,131,,ix.mfun.108
+199,394,247,M,1,模 › 模函数,Modular › function,119,332,145,,prop.III.12
+199,395,247,M,1,模 › 模函数,Modular › function,125,332,152,,def.III.3
+199,396,247,M,1,模 › 模函数,Modular › function,127,332,155,,ix.mfun.127
+199,397,247,M,1,模 › 模函数,Modular › function,155,332,193,,ix.mfun.155
+199,398,247,M,1,模 › 模函数,Modular › function,182,332,227,,def.IV.1
+200,399,247,M,1,模 › 模群 SL₂(ℤ),Modular › group,99,332,120,,ix.modg.99
+201,400,247,M,1,模 › 模点,Modular › point,153,332,190,,modpoint.III.5
+202,401,247,M,0,莫德尔定理,Mordell theorem,43–44,332,50,50,mordell / ix.mor.44
+203,402,247,M,1,莫德尔定理 › 莫德尔–韦伊定理,Mordell theorem › Mordell–Weil theorem,44,332,50,,ix.mw.44
+204,403,247,M,0,重数一,Multiplicity one,173–174,332,216,216,ix.multi.173 / ix.multi.174
+204,404,247,M,0,重数一,Multiplicity one,214,332,268,,ix.multi.214
+205,405,247,N,0,新形式,New form,174,332,216,,ix.new.174
+206,406,247,N,0,丹羽,"Niwa, S.",212,332,265,,ix.niwa.212
+206,407,247,N,0,丹羽,"Niwa, S.",214,332,268,,ix.niwa.214
+206,408,247,N,0,丹羽,"Niwa, S.",215,332,269,,ix.niwa.215
+207,409,247,P,0,五边形数定理,Pentagonal number theorem,123,332,150,,ix.pent.123
+208,410,247,P,0,彼得松内积,Petersson scalar product,168,332,209,,petersson.III.5
+208,411,247,P,0,彼得松内积,Petersson scalar product,169–170,332,211,211,inner.III.5 / prop.III.45
+208,412,247,P,0,彼得松内积,Petersson scalar product,216,332,270,,ix.peter.216
+209,413,247,P,0,无穷远点,Points at infinity,10,332,10,,ix.pinf.10
+209,414,247,P,0,无穷远点,Points at infinity,11,332,11,,ix.pinf.11
+209,415,247,P,0,无穷远点,Points at infinity,13,332,14,,q.I.3.3
+209,416,247,P,0,无穷远点,Points at infinity,103,332,124,,ix.pinf.103
+210,417,247,P,1,无穷远点 › 椭圆曲线的无穷远点,Points at infinity › on an elliptic curve,11,332,12,,ix.einf.11
+210,418,247,P,1,无穷远点 › 椭圆曲线的无穷远点,Points at infinity › on an elliptic curve,12,332,13,,ix.einf.12
+211,419,247,P,0,泊松求和,Poisson summation,72,332,85,,prop.II.6
+211,420,247,P,0,泊松求和,Poisson summation,83,332,99,,prop.II.10
+213,421,247,P,1,射影 › 曲线的射影完备化,Projective › completion of a curve,11,332,12,,ix.pcomp.11
+214,422,247,P,1,射影 › 射影直线,Projective › line,11,332,11,,ix.pline.11
+214,423,247,P,1,射影 › 射影直线,Projective › line,12,332,14,,q.I.3.2
+214,424,247,P,1,射影 › 射影直线,Projective › line,98,332,119,,ix.pline.98
+214,425,247,P,1,射影 › 射影直线,Projective › line,105,332,126,,ix.pline.105
+215,426,247,P,1,射影 › 射影平面,Projective › plane,10,332,11,,ix.pplane.10
+216,427,247,P,2,射影 › 射影平面 › 对偶平面,Projective › plane › dual plane,12,332,14,,q.I.3.2
+217,428,247,P,1,射影 › 射影空间,Projective › space,11,332,12,,ix.psp.11
+218,429,247,P,1,射影 › 射影簇,Projective › variety,52,332,60,,ix.pv.52
+219,430,247,P,0,毕达哥拉斯,Pythagoras,1,332,1,,ix.pyth.1
+220,431,247,P,0,勾股数组,Pythagorean triple,1–2,332,1,2,ix.pytt.1 / ix.pytt.2
+220,432,247,P,0,勾股数组,Pythagorean triple,3,332,4,,ix.pytt.3
+220,433,247,P,0,勾股数组,Pythagorean triple,5,332,5,,q.I.1.1
+220,434,247,P,0,勾股数组,Pythagorean triple,8,332,9,,ix.pytt.8
+221,435,247,P,1,勾股数组 › 本原勾股数组,Pythagorean triple › primitive,5,332,5,,q.I.1.1
+221,436,247,P,1,勾股数组 › 本原勾股数组,Pythagorean triple › primitive,6–7,332,7,8,ix.pytp.6 / ix.pytp.7
+222,437,247,Q,0,q 展开,q-expansion,104,332,125,,ix.qexp.104
+222,438,247,Q,0,q 展开,q-expansion,109,332,132,,ix.qexp.109
+222,439,247,Q,0,q 展开,q-expansion,125,332,153,,ix.qexp.125
+222,440,247,Q,0,q 展开,q-expansion,126,332,154,,ix.qexp.126
+224,441,247,Q,1,二次 › 二次特征标,Quadratic › character,82,332,98,,ix.charq.82
+224,442,247,Q,1,二次 › 二次特征标,Quadratic › character,176,332,219,,ix.charq.176
+224,443,247,Q,1,二次 › 二次特征标,Quadratic › character,187–188,332,234,235,quadratic.IV.2 / ix.charq.188
+224,444,247,Q,1,二次 › 二次特征标,Quadratic › character,191–192,332,239,239,ix.charq.191 / ix.charq.192
+225,445,247,Q,1,二次 › 二次型,Quadratic › form,176–177,332,219,220,ix.qform.176 / ix.qform.177
+225,446,247,Q,1,二次 › 二次型,Quadratic › form,221,332,277,,criterion.IV.4
+226,447,247,Q,1,二次 › 二次互反律,Quadratic › reciprocity,66,332,78,,ix.qrec.66
+226,448,247,Q,1,二次 › 二次互反律,Quadratic › reciprocity,82,332,97,,ix.qrec.82
+226,449,247,Q,1,二次 › 二次互反律,Quadratic › reciprocity,153,332,190,,q.III.4.1
+227,450,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,60,332,71,,ix.leg.60
+227,451,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,65,332,77,,ix.leg.65
+227,452,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,82,332,98,,ix.leg.82
+227,453,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,136,332,167,,prop.III.27
+227,454,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,147,332,183,,symbol.III.4
+227,455,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,178,332,222,,ix.leg.178
+227,456,247,Q,1,二次 › 二次剩余符号,Quadratic › residue symbol,187–188,332,234,234,ix.leg.187 / ix.leg.188
+228,457,248,R,0,拉马努金,"Ramanujan, S.",122,332,148,,tau.III.2
+229,458,248,R,1,拉马努金 › 拉马努金猜想,"Ramanujan, S. › conjecture",122,332,148,,ix.ramc.122
+229,459,248,R,1,拉马努金 › 拉马努金猜想,"Ramanujan, S. › conjecture",164,332,204,,ix.ramc.164
+230,460,248,R,1,拉马努金 › 拉马努金–彼得松猜想,"Ramanujan, S. › Ramanujan–Petersson conjecture",164,332,204,,ix.rp.164
+231,461,248,R,1,拉马努金 › τ(n),"Ramanujan, S. › ",122,332,148,,tau.III.2
+231,462,248,R,1,拉马努金 › τ(n),"Ramanujan, S. › ",123,332,149,,ix.tau.123
+231,463,248,R,1,拉马努金 › τ(n),"Ramanujan, S. › ",164,332,204,,ix.tau.164
+232,464,248,R,0,分歧指数,Ramification index,144,332,177,,ix.rami.144
+233,465,248,R,0,椭圆曲线的秩,Rank of an elliptic curve,44,332,50,,ix.rank.44
+233,466,248,R,0,椭圆曲线的秩,Rank of an elliptic curve,46,332,53,,prop.I.18
+233,467,248,R,0,椭圆曲线的秩,Rank of an elliptic curve,51,332,59,,ix.rank.51
+233,468,248,R,0,椭圆曲线的秩,Rank of an elliptic curve,91,332,110,,ix.rank.91
+234,469,248,R,0,模 p 约化,Reduction mod p,43,332,49,,ix.red.43
+235,470,248,R,0,正则尖点,Regular cusp,144,332,177,,ix.reg.144
+235,471,248,R,0,正则尖点,Regular cusp,174,332,217,,err.E098
+235,472,248,R,0,正则尖点,Regular cusp,182,332,226,,reg.IV.1
+236,473,248,R,0,表示,Representation,137,332,168,,ix.rep.137
+236,474,248,R,0,表示,Representation,165,332,205,,ix.rep.165
+237,475,248,R,1,表示 › 表示论,Representation › theory,215,332,269,,ix.rept.215
+239,476,248,R,1,剩余与留数 › 剩余域,Residue › field,43,332,49,,ix.resf.43
+239,477,248,R,1,剩余与留数 › 剩余域,Residue › field,55–56,332,64,65,ix.resf.55 / ix.resf.56
+240,478,248,R,1,剩余与留数 › 留数定理,Residue › theorem,15,332,17,,ix.res.15
+240,479,248,R,1,剩余与留数 › 留数定理,Residue › theorem,30,332,35,,ix.res.30
+240,480,248,R,1,剩余与留数 › 留数定理,Residue › theorem,116,332,141,,ix.res.116
+241,481,248,R,0,里贝,"Ribet, K.",144,332,176,,ix.rib.144
+243,482,248,R,1,黎曼 › 广义黎曼假设,"Riemann › hypothesis, generalized",92,332,111,,ix.grh.92
+244,483,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,10,332,11,,ix.sphere.10
+244,484,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,21,332,24,,ix.sphere.21
+244,485,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,98,332,119,,ix.sphere.98
+244,486,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,105,332,126,,ix.sphere.105
+244,487,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,119,332,145,,prop.III.11
+244,488,248,R,1,黎曼 › 黎曼球面,Riemann › sphere,120,332,145,,ix.sphere.120
+245,489,248,R,1,黎曼 › 黎曼曲面,Riemann › surface,53,332,61,,ix.surf.53
+245,490,248,R,1,黎曼 › 黎曼曲面,Riemann › surface,54,332,62,,fig.II.1
+245,491,248,R,1,黎曼 › 黎曼曲面,Riemann › surface,143,332,176,,ix.surf.143
+246,492,248,R,1,黎曼 › 黎曼 ζ 函数,Riemann › zeta-function,27,332,30,,q.I.6.6
+246,493,248,R,1,黎曼 › 黎曼 ζ 函数,Riemann › zeta-function,51,332,59,,ix.rz.51
+246,494,248,R,1,黎曼 › 黎曼 ζ 函数,Riemann › zeta-function,64,332,76,,ix.rz.64
+246,495,248,R,1,黎曼 › 黎曼 ζ 函数,Riemann › zeta-function,70,332,83,,ix.rz.70
+246,496,248,R,1,黎曼 › 黎曼 ζ 函数,Riemann › zeta-function,73,332,87,,thm.II.4
+247,497,248,R,0,根数,Root number,70,332,82,,ix.root.70
+247,498,248,R,0,根数,Root number,84,332,100,,ix.root.84
+247,499,248,R,0,根数,Root number,92,332,112,,ix.root.92
+247,500,248,R,0,根数,Root number,97,332,118,,q.II.6.2
+248,501,248,R,0,鲁宾,"Rubin, K.",222,332,278,,ix.rub.222
+249,502,248,S,0,塞尔,"Serre, J.-P.",144,332,176,,ix.ser.144
+250,503,248,S,0,志村,"Shimura, G.",177,332,220,,ix.shim.177
+250,504,248,S,0,志村,"Shimura, G.",215,332,269,,ix.shim.215
+251,505,248,S,1,志村 › 志村映射,"Shimura, G. › map",200–201,332,250,251,ix.shmap.200 / shimap.IV.2
+251,506,248,S,1,志村 › 志村映射,"Shimura, G. › map",213–215,332,266,269,ix.shmap.213 / ix.shmap.215
+252,507,248,S,1,志村 › 志村定理,"Shimura, G. › theorem",212–213,332,265,265,shimura.IV.4 / ix.sht.213
+252,508,248,S,1,志村 › 志村定理,"Shimura, G. › theorem",215,332,269,,ix.sht.215
+253,509,248,S,0,新谷,"Shintani, T.",215,332,269,,ix.shin.215
+254,510,248,S,0,光滑曲线,Smooth curve,9,333,10,,ix.smooth.9
+254,511,248,S,0,光滑曲线,Smooth curve,13,333,14,,ix.smooth.13
+254,512,248,S,0,光滑曲线,Smooth curve,52–53,333,60,60,ix.smooth.52 / ix.smooth.53
+255,513,248,S,0,特殊线性群,Special linear group,98,333,119,,ix.slg.98
+256,514,248,T,0,相切阶,"Tangency, order of",13,333,15,,ix.tang.13
+257,515,248,T,0,谷山,"Taniyama, Y.",91,333,109,,ix.tani.91
+257,516,248,T,0,谷山,"Taniyama, Y.",143,333,176,,ix.tani.143
+258,517,248,T,1,谷山 › 谷山–韦伊猜想,"Taniyama, Y. › Taniyama–Weil conjecture",91,333,109,,ix.tw.91
+258,518,248,T,1,谷山 › 谷山–韦伊猜想,"Taniyama, Y. › Taniyama–Weil conjecture",143,333,176,,ix.tw.143
+259,519,248,T,0,泰特,"Tate, J.",88,333,105,,ix.tate.88
+260,520,248,T,1,泰特 › 泰特–沙法列维奇群,"Tate, J. › Tate–Shafarevich group",218,333,273,,sha.IV.4
+260,521,248,T,1,泰特 › 泰特–沙法列维奇群,"Tate, J. › Tate–Shafarevich group",222,333,278,,ix.sha.222
+261,522,248,T,0,τ(n),,122,333,148,,tau.III.2
+261,523,248,T,0,τ(n),,123,333,149,,ix.tau.123
+261,524,248,T,0,τ(n),,164,333,204,,ix.tau.164
+262,525,248,T,0,θ 函数,Theta-functions,72,333,86,,ix.theta.72
+262,526,248,T,0,θ 函数,Theta-functions,76–78,333,90,93,ix.theta.76 / q.II.4.6
+262,527,248,T,0,θ 函数,Theta-functions,84,333,100,,ix.theta.84
+262,528,248,T,0,θ 函数,Theta-functions,88–89,333,105,107,ix.theta.88 / ix.theta.89
+262,529,248,T,0,θ 函数,Theta-functions,97,333,117,,ix.theta.97
+262,530,248,T,0,θ 函数,Theta-functions,124,333,151,,ix.theta.124
+262,531,248,T,0,θ 函数,Theta-functions,176–177,333,219,220,ix.theta.176 / ix.theta.177
+263,532,248,T,1,θ 函数 › 赫克变换公式,Theta-functions › Hecke transformation formula,148,333,184,,thm.III.4
+264,533,248,T,0,挠子群,Torsion subgroup,36–37,333,42,42,ix.tors.36 / ix.tors.37
+264,534,248,T,0,挠子群,Torsion subgroup,43–44,333,50,50,ix.tors.43 / prop.I.17
+265,535,248,T,0,环面,Torus,14,333,16,,ix.tor.14
+265,536,248,T,0,环面,Torus,15,333,16,,fig.I.7
+265,537,248,T,0,环面,Torus,21,333,24,,ix.tor.21
+265,538,248,T,0,环面,Torus,24,333,26,,ix.tor.24
+266,539,248,T,0,滕内尔,"Tunnell, J.",1,333,1,,ix.tun.1
+266,540,248,T,0,滕内尔,"Tunnell, J.",200,333,250,,ix.tun.200
+266,541,248,T,0,滕内尔,"Tunnell, J.",217,333,272,,tunnell.IV.4
+266,542,248,T,0,滕内尔,"Tunnell, J.",219,333,273,,ix.tun.219
+267,543,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",1,333,1,,ix.tt.1
+267,544,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",3,333,3,,tunnell.I
+267,545,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",4,333,4,,ix.tt.4
+267,546,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",6,333,6,,q.I.1.6
+267,547,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",193,333,241,,ix.tt.193
+267,548,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",217,333,272,,tunnell.IV.4
+267,549,248,T,1,滕内尔 › 滕内尔定理,"Tunnell, J. › theorem",219–222,333,275,278,preimage.IV.4 / ix.tt.222
+268,550,248,T,0,扭转,Twisting,81,333,97,,ix.twist.81
+268,551,248,T,0,扭转,Twisting,127,333,155,,ix.twist.127
+268,552,248,T,0,扭转,Twisting,142,333,174,,ix.twist.142
+268,553,248,T,0,扭转,Twisting,176,333,219,,ix.twist.176
+269,554,248,T,0,有限阿贝尔群的型,Type of a finite abelian group,40,333,46,,ix.type.40
+270,555,248,U,0,上半平面,Upper half-plane,99,333,120,,ix.uhp.99
+272,556,248,V,1,簇 › 仿射簇,Variety › affine,52,333,59,,ix.aff.52
+273,557,248,V,1,簇 › 射影簇,Variety › projective,52,333,60,,ix.pv.52
+274,558,248,W,0,瓦尔德斯普格,"Waldspurger, J.-L.",215,333,269,,ix.wald.215
+275,559,248,W,1,瓦尔德斯普格 › 瓦尔德斯普格定理,"Waldspurger, J.-L. › theorem",193,333,241,,ix.wt.193
+275,560,248,W,1,瓦尔德斯普格 › 瓦尔德斯普格定理,"Waldspurger, J.-L. › theorem",200,333,250,,ix.wt.200
+275,561,248,W,1,瓦尔德斯普格 › 瓦尔德斯普格定理,"Waldspurger, J.-L. › theorem",215,333,269,,ix.wt.215
+275,562,248,W,1,瓦尔德斯普格 › 瓦尔德斯普格定理,"Waldspurger, J.-L. › theorem",220,333,275,,ix.wt.220
+277,563,248,W,1,魏尔斯特拉斯 › ℘ 函数,Weierstrass › ℘-function,16–18,333,18,20,ix.wp.16 / prop.I.8
+277,564,248,W,1,魏尔斯特拉斯 › ℘ 函数,Weierstrass › ℘-function,21,333,24,,q.I.5.4
+277,565,248,W,1,魏尔斯特拉斯 › ℘ 函数,Weierstrass › ℘-function,134,333,165,,ix.wp.134
+278,566,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 导数,Weierstrass › ℘-function › derivatives,17,333,19,,ix.wpd.17
+278,567,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 导数,Weierstrass › ℘-function › derivatives,18,333,20,,prop.I.8
+278,568,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 导数,Weierstrass › ℘-function › derivatives,20,333,22,,ix.wpd.20
+278,569,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 导数,Weierstrass › ℘-function › derivatives,21,333,24,,q.I.5.5
+278,570,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 导数,Weierstrass › ℘-function › derivatives,22,333,24,,ix.wpd.22
+279,571,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 微分方程,Weierstrass › ℘-function › differential equation,21,333,22,,ix.wpde.21
+279,572,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 微分方程,Weierstrass › ℘-function › differential equation,22,333,24,,ix.wpde.22
+279,573,248,W,2,魏尔斯特拉斯 › ℘ 函数 › 微分方程,Weierstrass › ℘-function › differential equation,24,333,26,,ix.wpde.24
+280,574,248,W,1,魏尔斯特拉斯 › 椭圆曲线的标准形,Weierstrass › form of an elliptic curve,24,333,26,,ix.weierform.24
+280,575,248,W,1,魏尔斯特拉斯 › 椭圆曲线的标准形,Weierstrass › form of an elliptic curve,26,333,29,,ix.weierform.26
+280,576,248,W,1,魏尔斯特拉斯 › 椭圆曲线的标准形,Weierstrass › form of an elliptic curve,33,333,38,,ix.weierform.33
+280,577,248,W,1,魏尔斯特拉斯 › 椭圆曲线的标准形,Weierstrass › form of an elliptic curve,120,333,146,,prop.III.13
+281,578,248,W,0,权,Weight,108,333,131,,def.III.2
+281,579,248,W,0,权,Weight,153–154,333,191,191,ix.weight.153 / ix.weight.154
+282,580,248,W,1,权 › 半整数权,Weight › half integer,176,333,219,,ix.mfh.176
+283,581,248,W,1,权 › 1 权,Weight › one,165,333,205,,ix.one.165
+284,582,248,W,1,权 › 多项式的权,Weight › of a polynomial,183,333,228,,ix.wpoly.183
+285,583,248,W,0,韦伊,"Weil, A.",44,333,50,,ix.weil.44
+285,584,248,W,0,韦伊,"Weil, A.",91,333,109,,ix.weil.91
+285,585,248,W,0,韦伊,"Weil, A.",141,333,174,,ix.weil.141
+285,586,248,W,0,韦伊,"Weil, A.",142,333,175,,weil.III.3
+285,587,248,W,0,韦伊,"Weil, A.",143,333,176,,ix.weil.143
+286,588,248,W,1,韦伊 › 韦伊猜想,"Weil, A. › conjectures",53–54,333,61,62,weil.II.1 / ix.wc.54
+286,589,248,W,1,韦伊 › 韦伊猜想,"Weil, A. › conjectures",91,333,110,,ix.wc.91
+286,590,248,W,1,韦伊 › 韦伊猜想,"Weil, A. › conjectures",122,333,148,,ix.wc.122
+286,591,248,W,1,韦伊 › 韦伊猜想,"Weil, A. › conjectures",139,333,171,,ix.wc.139
+286,592,248,W,1,韦伊 › 韦伊猜想,"Weil, A. › conjectures",164,333,204,,ix.wc.164
+287,593,248,W,1,韦伊 › 韦伊参数化,"Weil, A. › parametrization",91,333,109,,ix.wpar.91
+288,594,248,W,1,韦伊 › 韦伊–谷山猜想,"Weil, A. › Weil–Taniyama conjecture",91,333,109,,ix.tw.91
+288,595,248,W,1,韦伊 › 韦伊–谷山猜想,"Weil, A. › Weil–Taniyama conjecture",143,333,176,,ix.tw.143
+289,596,248,W,1,韦伊 › 韦伊定理,"Weil, A. › theorem",142–143,333,175,175,weil.III.3 / ix.wth.143
+289,597,248,W,1,韦伊 › 韦伊定理,"Weil, A. › theorem",215,333,269,,ix.wth.215
+290,598,248,W,0,怀尔斯,"Wiles, A.",92,333,111,,ix.wiles.92
+291,599,248,Z,0,扎吉尔,"Zagier, D.",93,333,112,,ix.zag.93
+291,600,248,Z,0,扎吉尔,"Zagier, D.",194,333,242,,ix.zag.194
+291,601,248,Z,0,扎吉尔,"Zagier, D.",222,333,278,,ix.zag.222
+293,602,248,Z,1,ζ 函数 › 同余 ζ 函数,Zeta-function › congruence,51,333,59,,ix.congz.51
+293,603,248,Z,1,ζ 函数 › 同余 ζ 函数,Zeta-function › congruence,52,333,60,,ix.congz.52
+294,604,248,Z,1,ζ 函数 › 戴德金 ζ 函数,Zeta-function › Dedekind,56,333,65,,ix.dz.56
+294,605,248,Z,1,ζ 函数 › 戴德金 ζ 函数,Zeta-function › Dedekind,88,333,105,,ix.dz.88
+294,606,248,Z,1,ζ 函数 › 戴德金 ζ 函数,Zeta-function › Dedekind,89,333,107,,ix.dz.89
+295,607,248,Z,1,ζ 函数 › 部分 ζ 函数,Zeta-function › partial,132,333,161,,ix.zpart.132
+296,608,248,Z,1,ζ 函数 › 黎曼 ζ 函数,Zeta-function › Riemann,27,333,30,,q.I.6.6
+296,609,248,Z,1,ζ 函数 › 黎曼 ζ 函数,Zeta-function › Riemann,51,333,59,,ix.rz.51
+296,610,248,Z,1,ζ 函数 › 黎曼 ζ 函数,Zeta-function › Riemann,64,333,76,,ix.rz.64
+296,611,248,Z,1,ζ 函数 › 黎曼 ζ 函数,Zeta-function › Riemann,70,333,83,,ix.rz.70
+296,612,248,Z,1,ζ 函数 › 黎曼 ζ 函数,Zeta-function › Riemann,73,333,87,,thm.II.4
